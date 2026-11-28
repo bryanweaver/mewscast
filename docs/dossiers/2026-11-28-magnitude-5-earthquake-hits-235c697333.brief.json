@@ -1,0 +1,116 @@
+{
+  "story_id": "2026-11-28-magnitude-5-earthquake-hits-235c697333",
+  "headline_seed": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
+  "brief": {
+    "story_id": "2026-11-28-magnitude-5-earthquake-hits-235c697333",
+    "consensus_facts": [
+      "A preliminary magnitude-5.0 earthquake struck off the coast near Manhattan Beach, Los Angeles County, at about 9:30 a.m. PT on Saturday, November 28, 2026, according to the USGS.",
+      "Multiple aftershocks followed the initial quake, including a preliminary magnitude-4.5 quake at approximately 11:41 a.m. PT (CNN and CBS News).",
+      "The Los Angeles Fire Department reported no significant structural damage or injuries and activated/deactivated its 'earthquake mode' following the quake (CNN, CBS News, NBC News).",
+      "The National Tsunami Warning Center said there was no tsunami threat from the earthquake (CNN, CBS News, NBC News).",
+      "The Manhattan Beach Pier was closed as a precaution following the earthquake (CNN, CBS News, NBC News).",
+      "Los Angeles Mayor Karen Bass said there were no reports of major damage and urged residents to prepare for aftershocks (CNN, CBS News, NBC News).",
+      "This was the strongest earthquake to hit the Los Angeles area since 2014 (CNN and NBC News).",
+      "Damage at Los Angeles International Airport included fallen/shifted ceiling tiles and shattered glass/windows in a terminal (CNN, CBS News, NBC News)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Depth of the initial quake",
+        "positions": {
+          "CNN": "About 7.6 miles deep (approximately 12 kilometers), described as 'on the deeper side'",
+          "CBS News": "About 5.6 miles deep"
+        }
+      },
+      {
+        "topic": "Distance of epicenter from Manhattan Beach",
+        "positions": {
+          "CNN": "About 3.7 miles west-southwest of Manhattan Beach",
+          "CBS News": "About 6 miles off the coast of Manhattan Beach"
+        }
+      },
+      {
+        "topic": "Location of the 4.5 aftershock",
+        "positions": {
+          "CNN": "Felt in Redondo Beach; set off car alarms in a Vons parking lot (location of epicenter not specified)",
+          "CBS News": "About 5 miles off the coast of Hermosa Beach"
+        }
+      },
+      {
+        "topic": "Number of aftershocks",
+        "positions": {
+          "CNN": "At least four aftershocks ranging from magnitude 2.5 to 3.7 within the first 45 minutes",
+          "CBS News": "More than 40 total aftershocks of differing size, per seismologist Lucy Jones",
+          "NBC News": "Several magnitude-3 or greater aftershocks, per the California Geological Survey"
+        }
+      },
+      {
+        "topic": "Nature of LAX damage",
+        "positions": {
+          "CNN": "Ceiling tiles fell and shifted out of place",
+          "CBS News": "Some glass was shattered inside a terminal",
+          "NBC News": "Windows shattered in Terminal 7, blocking part of a walkway"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg": "Headline-only in this dossier ('Los Angeles Area Rattled by 5.0 Magnitude Earthquake'); body text is a bot-check/paywall page with no reporting. Framing cannot be assessed beyond the wire-neutral headline verb 'rattled.'",
+      "CNN": "Most detailed and scene-driven account. Leads with aftershocks and Ring/home video of the shaking, emphasizing the human experience (people fleeing Santa Monica stores, ducking under tables at LAX, a Delta plane aborting landing). Heavily sources geophysicists (Lucy Jones, Elizabeth Cochran, Allen Husker) to contextualize why shaking/damage was limited (deep and offshore). Adds a Thanksgiving-weekend angle and a sports hook (Rose Bowl UCLA-USC game). Notes recent foreshocks and a separate Nov. 20 Commerce quake.",
+      "CBS News": "Straightforward local-news framing. Leads with the quake facts and timeline, emphasizes reassurance \u2014 quotes Lucy Jones saying significant damage is 'highly improbable' and describes a 'robust aftershock sequence.' Reports concrete minor damage (shattered glass at LAX, picture frames falling in South Bay/South LA). Provides the lowest depth figure (5.6 miles) and a specific 40-plus aftershock count.",
+      "NBC News": "Leads on aftershocks and the 'strongest since 2014' framing. Emphasizes official safety guidance ('Drop, Cover, and Hold on') and eyewitness drama \u2014 a visitor saying 'everything was moving violently,' security footage of a shaking home with a screaming woman, and an air traffic controller audio clip. Specifies Terminal 7 window damage. Page is cluttered with unrelated 'For Subscribers' promotional links interleaved in the body.",
+      "The Washington Post": "Headline-only in this dossier ('5.0-magnitude earthquake shakes Southern California'). No body text retrievable; framing cannot be assessed beyond the neutral headline.",
+      "USA Today": "Headline-only in this dossier ('Magnitude 5.0 earthquake hits near Los Angeles'). No body text retrievable; framing cannot be assessed.",
+      "The New York Times": "Headline-only in this dossier ('Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles'). No body text retrievable, but the headline signals a maps/visual-explainer treatment emphasizing the offshore epicenter."
+    },
+    "primary_source_alignment": [
+      "No primary source (e.g., the USGS event page or CGS statement) was included in the dossier. All quake parameters are reported secondhand via outlets citing the USGS, which is why figures like depth and epicenter distance diverge between CNN and CBS News. These discrepancies likely reflect preliminary USGS revisions rather than outlet error, but this cannot be verified without the primary USGS record."
+    ],
+    "missing_context": [
+      "No primary source (USGS event page, California Geological Survey statement, or National Tsunami Warning Center bulletin) was provided, so divergent numbers on depth, epicenter distance, and aftershock counts cannot be reconciled against an authoritative document.",
+      "All magnitude figures are labeled 'preliminary'; no outlet provides a finalized/revised magnitude, which commonly changes after initial reporting.",
+      "Three of seven outlets (The Washington Post, USA Today, The New York Times) and Bloomberg are headline-only here, so this brief's body-level consensus rests on three full-text outlets (CNN, CBS News, NBC News), all in the lean-left slant band \u2014 the dossier lacks any full-text coverage from the wire or right-leaning outlets.",
+      "No outlet quantifies the dollar value or full extent of damage beyond anecdotal items (ceiling tiles, shattered glass, fallen picture frames); the full damage assessment was still ongoing at publication time.",
+      "No outlet reported whether the Rose Bowl UCLA-USC game proceeded as scheduled or was affected (CNN raised the question but the story was still developing).",
+      "No apparent instruction-injection attempts were detected in any article body; the Bloomberg body was a routine bot-check/paywall page, not an injection."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three full-text outlets (CNN, CBS News, NBC News) corroborate the same core event with largely consistent framing and only minor numerical discrepancies typical of preliminary quake data; this is a straightforward multi-outlet confirmation rather than a case of materially divergent framing or a primary-source conflict.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlJsN0JMTmhycjFPOEZvaGo0aXpxem9sZ1RzU0ZoUXJvdlZXSTIxTDFjNzdVdkljOFNmRHZNempORWRXcTExM3NYeVItQk9zcEJnSVRjWlpORGZ5c2drUm5NbWViaDNzeGlmYjluOXdlTU1taTdQVFZHVUVjWUloaHdyZ0ZfNzBaUk5GNTN4YWFsbklISndIcTI1OUlzaDFoN25sUWFB?oc=5",
+      "title": "Los Angeles Area Rattled by 5.0 Magnitude Earthquake - Bloomberg.com"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles - CNN"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbmU3X2tKUlBBVzM4NU9UYU9mcWpvLS1VYmZ3c05lak9IcWFVdmd0ZllqTDlaNnJabk1tb1l0MVVnY0ZPVG96bmhGazJvWFJGR0xzOFJnek8wbTNYcXkxS0xRX1djZU9oS1hGVXNzY2U1Mk1nb2gtWTBRQQ?oc=5",
+      "title": "Los Angeles hit by 5.0 magnitude earthquake, tremors felt across Southern California - CBS Los Angeles - CBS News"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "title": "5-magnitude earthquake hits Manhattan Beach; no immediate reports of injuries - NBC News"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDhzVXhocFF5UVFmczRCSm1EMHlIZHNBQndkMzN2TDhJenhQVzdsejRna3I1enBhTWxRUXhXa3lyWkZTY01mUm05bnBvbVZ5dXZHODFCa25ENHM2ajBXcDZFTmIwMUJsYnRqanNkYXlQSVllTU1hODlLTnJoaDg0V3NyZTdOSkVsWHg3bkJWaUU5bXRuTkVxWVpMZjRJMXI5R3c?oc=5",
+      "title": "5.0-magnitude earthquake shakes Southern California - The Washington Post"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE4xLWczNzhIMHlHbE1jZEJYemE5eEtTMUhPeUtHVEFBRGk1Y2dsYlZsSnRnZkFRRlZCZnpQQko3QnQwbzZfRThBUU40OTh1TVJITnVsV1RKRC12RmJYVGlfVUlaZEpJMmJzVDRoYjdHUU43c1RMczBlMDF2bUhScWpzN295V1dSRXdvMmVyYS1CTlhKa2dKbg?oc=5",
+      "title": "Magnitude 5.0 earthquake hits near Los Angeles - USA Today"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLWW1Sbm94YWwzWk9pekdfamUtY250Ymc0WVF1VDdTaWJjVVNaZG55RzMyT0xZTkNRWnBzbFRvZ2FYZTJTTnloYzVnSmhrSjkybFBWT1hCYkxoTUNwYWowdk5veXNkRmV0WldpTk9TVl81VU5Hdjl6RkZuYXJIWV94Yw?oc=5",
+      "title": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles - The New York Times"
+    }
+  ]
+}
