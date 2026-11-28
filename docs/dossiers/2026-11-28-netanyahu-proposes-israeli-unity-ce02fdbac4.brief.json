@@ -1,0 +1,115 @@
+{
+  "story_id": "2026-11-28-netanyahu-proposes-israeli-unity-ce02fdbac4",
+  "headline_seed": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first - BBC",
+  "brief": {
+    "story_id": "2026-11-28-netanyahu-proposes-israeli-unity-ce02fdbac4",
+    "consensus_facts": [
+      "On Saturday, Benjamin Netanyahu publicly offered to let rival Gadi Eisenkot serve first as prime minister in a rotating national unity government, with Netanyahu serving as alternate prime minister (BBC, CNBC, CNN).",
+      "Netanyahu justified the offer by citing the 'magnitude of the existential danger/threat' and the possibility that a government might be formed unable to deal with it, saying his responsibility as a leader required him to set everything aside (BBC, CNBC, CNN).",
+      "Eisenkot was tasked by Israel's President Isaac Herzog with trying to form a government following the inconclusive October 27 election (BBC, CNBC, CNN).",
+      "Netanyahu's Likud/bloc emerged as the largest party but fell short of a majority in the 120-seat Knesset; neither Netanyahu nor Eisenkot had a clear path to power (BBC, CNBC, CNN).",
+      "Eisenkot signed coalition deals with the right-wing Yisrael Beiteinu party and the left-wing Democrats, moving him closer to a governing majority (BBC, CNN).",
+      "Eisenkot had earlier accused Netanyahu's Likud of stalling and refusing to put concrete proposals on the table over roughly two weeks (BBC, CNN).",
+      "In response to Netanyahu's offer, Eisenkot invited Netanyahu to immediate, genuine and accelerated negotiations, while noting he had already sent a detailed proposal to which Netanyahu had not responded (BBC, CNN).",
+      "Former PM Naftali Bennett supported the idea of a unity government with Netanyahu under Eisenkot serving first, calling it the right decision (BBC, CNN)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Deadline for Eisenkot to form a government",
+        "positions": {
+          "BBC": "References a 6 December deadline (and earlier notes a 28-day window from Herzog)",
+          "CNN": "States Eisenkot has until December 20 if he requests a two-week extension, but has vowed to bring a government to a vote as early as next week"
+        }
+      },
+      {
+        "topic": "Seat counts / election results detail",
+        "positions": {
+          "BBC": "Eisenkot's bloc of four Jewish opposition parties won 48 seats; Netanyahu's bloc won 53; two Arab-led alliances won an unprecedented 19 seats",
+          "CNBC": "Does not provide specific seat counts, only that neither had a clear path",
+          "CNN": "Does not provide specific seat counts, states Likud was largest but coalition fell well short"
+        }
+      },
+      {
+        "topic": "Reaction of Eisenkot's camp to the offer",
+        "positions": {
+          "BBC": "Focuses on Eisenkot's measured response and Bennett's endorsement; does not report allies calling it a bluff",
+          "CNN": "Reports several Eisenkot allies dismissed the offer as a bluff/stunt \u2014 Yair Golan ('Enough with the stunts') and Yair Lapid ('transparent con by a serial fraudster')",
+          "CNBC": "Reports Yashar spokesperson did not immediately respond to a request for comment"
+        }
+      },
+      {
+        "topic": "Characterization of the offer in headlines",
+        "positions": {
+          "Reuters": "Headline frames it as Netanyahu 'at risk of losing power' making a unity appeal",
+          "CNBC": "Headline adds 'long-shot' to the unity appeal",
+          "CNN": "Headline frames Netanyahu as 'running out of options'",
+          "Bloomberg": "Headline frames it as Netanyahu offering to 'step aside'",
+          "BBC": "Headline neutrally describes the proposal with Eisenkot becoming PM first",
+          "The Washington Post": "One headline frames Eisenkot as 'racing to unseat Netanyahu'; another neutrally describes the power-sharing offer"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier. Frames the story around Netanyahu's vulnerability ('At risk of losing power') and casts the offer as an 'appeal' to a rival. No body text available to assess lead/burial.",
+      "The Washington Post": "Headline-only (two entries). One headline centers Eisenkot's momentum and ambition ('As he races to unseat Netanyahu') and pairs it with a left-wing-party coalition deal; the other is a neutral descriptive headline about the power-sharing offer. No body text available to assess framing in depth.",
+      "BBC News": "Full body text. Leads on the mechanics of the proposal (rotation, Netanyahu as 'alternate PM') and gives the most detailed electoral arithmetic (48 vs 53 seats, 19 Arab seats as potential kingmakers). Emphasizes the procedural timeline and Bennett's endorsement. Notably omits the skeptical 'bluff' reactions from Eisenkot's allies and the 2020 Gantz precedent. Neutral, procedural tone.",
+      "CNBC": "Full body text. Frames the offer as a 'long-shot' and emphasizes Netanyahu being 'under pressure' as 'Israel's longest-serving leader.' Leads on the power dynamic \u2014 Eisenkot closing in on a majority. Notes the Yashar spokesperson did not respond for comment. Lighter on reaction and historical context than CNN. Closes with a promotional 'choose CNBC' line.",
+      "Bloomberg": "Headline-only; body text was a bot-check/paywall block. Headline frames the move as Netanyahu offering to 'step aside,' the most concessionary framing of the group. No reportable body content.",
+      "CNN": "Full body text and the most detailed. Frames Netanyahu as 'running out of options.' Uniquely surfaces the skepticism from Eisenkot's camp (Golan's 'stunts and tricks,' Lapid's 'serial fraudster'), the 2020 Netanyahu-Gantz unity-government precedent that collapsed when Netanyahu refused to pass a budget, Bennett's 'stunning reversal,' the role of confidant Ron Dermer, the Arab-party (Raam/Mansour Abbas) dynamics and Eisenkot's condition on declaring Hamas a terrorist organization, and a closing note on Palestinian Authority election delays. Most context-rich and most skeptical in tone.",
+      "Reuters (note)": "Listed once; treated above."
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. Netanyahu's own statement was posted on X/social media and quoted secondhand by BBC, CNBC and CNN, but the full text was not provided in the dossier for direct comparison.",
+      "The three full-text outlets quote Netanyahu's statement consistently on the core phrasing (setting everything aside, existential danger, alternate PM role), suggesting faithful transcription, but this cannot be verified against the original post."
+    ],
+    "missing_context": [
+      "No outlet reports the agreed or proposed length of Eisenkot's initial term in the rotation \u2014 CNN explicitly notes Netanyahu 'did not say how long.' This is material given Israel's history of broken rotation deals.",
+      "Only CNN provides the crucial 2020 precedent in which Netanyahu entered a rotation with Benny Gantz, then triggered new elections rather than hand over power \u2014 essential context for assessing the offer's credibility, absent from BBC and CNBC.",
+      "The deadline date is inconsistent across sources (BBC: 6 December; CNN: December 20 with extension) and no outlet reconciles the discrepancy or explains the extension mechanism clearly.",
+      "Only CNN addresses the Arab-party pathway (Raam, Mansour Abbas, the Hamas-terrorist-designation condition) that most reports agree is necessary for Eisenkot's majority; BBC mentions the 19 Arab seats but notes the pre-election pledges against cooperation without resolving how Eisenkot overcomes them.",
+      "No outlet provides independent verification of the 'secret channel' detailed proposal Eisenkot claims to have sent, nor Likud's side of the stalling accusation beyond the statement that they agreed to meet Sunday.",
+      "The dossier is dominated by headline-only entries (Reuters, Bloomberg, and both Washington Post items); only BBC, CNBC and CNN have retrievable body text. Several wire framings cannot be substantiated at the body level.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three outlets with full body text (BBC, CNBC, CNN) reported the same event with materially different framing and context depth \u2014 CNN surfaces skeptical reactions and the 2020 rotation precedent that BBC and CNBC omit \u2014 making this a coverage-comparison story rather than a straight REPORT.",
+    "confidence": 0.7
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+      "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkx0dktMeUprbGh5YnBtY1ZfZFowUG9zVDhMT1VUMEdySTBZU2RhOVBhQ1RCc21Tbnc1OWllalBBajFDUUQ4U0RUdVNOXzhfeWc2RTNmWWFZbmJDLTlIellQR3pOU21HNnlLSTdWWHNNRDFwVG9wem9WcFc5VzYwczFISWk5R08xU0xSZXZscmptVTZKUUZPc200Tzk0TFNnX093dkt2RE5IVFhrN3VncDBJQlJHR2FM?oc=5",
+      "title": "As he races to unseat Netanyahu, Eisenkot reaches deal with left-wing party - The Washington Post"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVUZaMmQ0ZUVkTUxYeF9SOFYzWEtGcnlqU29KS3JES2djRVg3a29WQUxxQ2ZNaDVrZ1UzWkJmRmwyRkdZMG5IT21jejVzaUhITFhvRmZZVzUxMnc?oc=5",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first - BBC"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bkp6X1Q0MUNSTzBkNU9LNTNzc1hFM1c4b0NINUwtNmluWUVwSHdsR25qWTJ2cXRUUkpVRXl4Y0hWcHhuYlh3czZ6cjZ1UHFBVUFwdlp6b2NHXzVLNFRwb3FYWV9Ib05CVUx6Y1pmUdIBdEFVX3lxTE5ETW1lbS16Q01Gb3ZsYVZDdkdXSEtKd0pNSHI5akZQWWxjY2JBMEhXUGQyVU50OUdNWEdVQzIyWDdrOGZPb3VvVURRNmhjeHlDaHQ2TW14SG8ybXoyLWpnYkc2N2FPN0hUTkpCUkdiOHBMTy12?oc=5",
+      "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot - CNBC"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWIzN3JNbXgyQlMwNklZNG0wTVltZWhfcGZ2R0k3bks2RE94Mmw1a18tYUxUMGJEQWZRRGM5cEdlQzRxaVJvODNGVkhIQjJ4QWJPNF9BUkJOT21rUzQ2eU5veUk3b1QzRmRVTXgxWjc3NnptYjJ3UWRCVnpIZlZuZnVsZTFZT0EzRkk1TTRmWmxJRklvQVNvVTdxRzR3dFJTWTF5M2lGYzBidEF6d0ZJNVE3dFo?oc=5",
+      "title": "Netanyahu Offers to Step Aside in Unity Deal with Eisenkot - Bloomberg"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbXZlRDQ5YUU3RFQ0QXVSZzVxeGNlcXZTMVZiT3FqV01qcVBHelp1aE9RU1VZcGIzd0l2V1NraHBhTGpQbmx3T084Zk1LeDdEbDBSRWtQRUJRaWhFRXJORS1wY29OZEl5eXlIYktmcnVUX1R4Zjh5Y19WeDE?oc=5",
+      "title": "Running out of options, Israel\u2019s Netanyahu offers power sharing deal to main rival Eisenkot - CNN"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5",
+      "title": "Israel\u2019s Netanyahu offers to let Eisenkot lead first in power-sharing government - The Washington Post"
+    }
+  ]
+}
