@@ -1,0 +1,58 @@
+{
+  "story_id": "2026-11-29-college-board-says-hackers-0ae62aa79a",
+  "headline_seed": "College Board says hackers likely used AI to access student accounts - NPR",
+  "brief": {
+    "story_id": "2026-11-29-college-board-says-hackers-0ae62aa79a",
+    "consensus_facts": [
+      "The College Board, which administers the SAT and oversees AP testing and a financial aid service, disclosed a cyberattack affecting user accounts.",
+      "The breach affected systems used to create new accounts and submit financial aid applications, prompting the organization to temporarily halt new account registrations.",
+      "The intrusion exposed basic user information such as names and email addresses, and in some cases enabled password resets on affected accounts."
+    ],
+    "disagreements": [
+      {
+        "topic": "Role of AI in the attack",
+        "positions": {
+          "The Independent": "Spokesperson Massie Ritsch said preliminary findings indicate hackers used ARTEX, an open-source AI program the FBI warned last week has been used in cyberattacks since August.",
+          "Reuters (headline cluster)": "Headlines from NPR and The Washington Post characterize the AI involvement as 'likely' or an 'investigation into a possible AI hack' \u2014 framed as uncertain rather than confirmed.",
+          "ABC News": "Headline frames the entire event as a 'potential cyberattack' \u2014 no confirmation of AI or breach in retrievable text."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Only a Google News RSS aggregation list of headlines was retrievable, not Reuters body text. The headline cluster emphasizes 'exposed user data' and frames it as an organizational disclosure ('organization says'). The cluster spans outlets ranging from CBS and NPR to Fox News, Mashable, BleepingComputer and Chosunbiz; NPR and WaPo headlines foreground the AI angle, while BleepingComputer foregrounds 'unauthorized password changes' as the technical hook.",
+      "ABC News": "Headline-only, no usable body text (only site navigation and notification boilerplate retrieved). Frames the event as 'investigating potential cyberattack' \u2014 the most hedged framing in the dossier, treating the breach itself as unconfirmed.",
+      "The Independent": "The only outlet with substantive body text. Leads on student financial aid data being 'at risk' and the sensitivity of CSS Profile records (household income, tax filings). Attributes specifics to spokesperson Massie Ritsch: a 'small subset' of millions of accounts affected, no evidence of improper access to test scores. Names ARTEX, an open-source AI program flagged by the FBI, as the suspected tool. Situates the breach within a broader surge of attacks (US Air Force cloud platform, FIFA) and notes government/insurer warnings that AI is escalating cyber risk."
+    },
+    "primary_source_alignment": [
+      "No primary source (College Board statement, FBI advisory, or press release) was located in the dossier. All details trace to The Independent's reporting and headline labels; the underlying College Board statement could not be independently verified here."
+    ],
+    "missing_context": [
+      "Only one article (The Independent) had retrievable body text longer than ~500 characters; the Reuters entry is a Google News headline aggregation and ABC News returned only site boilerplate. Key details \u2014 the 'small subset' size, the ARTEX attribution, and the CSS Profile impact \u2014 are single-source (The Independent / spokesperson Massie Ritsch) and should not be treated as multi-outlet consensus.",
+      "No outlet in the retrievable text quantifies how many accounts were affected beyond 'small subset' of 'millions' \u2014 no hard number is given.",
+      "The College Board's original statement is not included as a primary source, so the exact wording of its disclosure and remediation steps cannot be verified.",
+      "No reporting on whether affected users were notified, what remediation (e.g., mandatory password resets, credit monitoring) is being offered, or regulatory/notification obligations triggered.",
+      "The claim that ARTEX was used rests on 'preliminary findings' per a single spokesperson; the FBI advisory referenced is not reproduced, so its specifics cannot be checked.",
+      "No independent cybersecurity or law-enforcement source is quoted in the retrievable text to corroborate the AI-tool attribution."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Only one outlet provided substantive body text and no primary source was located, so this is a straightforward single-source-dominant report rather than a META coverage comparison; the core facts (breach, exposed basic data, halted registrations) are supportable but the AI-attribution and scale details are single-source and must be hedged.",
+    "confidence": 0.45
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+      "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NQ1Q0WGNOeXNteDZkenFUc3J0aktLUWFiZUtMYmpVbmtKU3dzcERkU2F3UHlqSjltT2cwcEhwWDlQS0pfdjgzVlVxZk8?oc=5",
+      "title": "College Board investigating potential cyberattack - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHR5cnZjMldvR1ZHcUotaTEwOV83U1Zua0ZPTXJSXzRwcUxscFo1a1M3cEtkTGJBNC1nSXNUeUdlcmRfeTYydm1ITkxFZUZqdlpkV0hiSWo0eGY5UWdPcW5yeFRrUXoyTjltWERTTjdvNW1IMVprQmNySDNvYVJ6Q0NraGhnTXZ6YmZsakc0d0FkSjlBb3VWSWdqQko5WnB5am1rUkZYMUVBSnJDQi1PRGRrMA?oc=5",
+      "title": "SAT College Board cyberattack leaves student financial aid info at risk - The Independent"
+    }
+  ]
+}
