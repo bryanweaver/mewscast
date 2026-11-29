@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-11-28T04:22:34.306998+00:00",
+  "last_updated": "2026-11-29T03:21:22.346872+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2126812553493848103",
+      "post_type": "REPORT",
+      "posted_at": "2026-11-28T22:56:42.119594+00:00",
+      "created_at": "2026-11-28T22:56:41+00:00",
+      "topic": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first - BBC",
+      "dossier_id": "2026-11-28-netanyahu-proposes-israeli-unity-ce02fdbac4",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 8
+    },
+    {
+      "x_tweet_id": "2126787170035773868",
+      "post_type": "REPORT",
+      "posted_at": "2026-11-28T21:15:50.225989+00:00",
+      "created_at": "2026-11-28T21:15:49+00:00",
+      "topic": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
+      "dossier_id": "2026-11-28-magnitude-5-earthquake-hits-235c697333",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 19
+    },
+    {
+      "x_tweet_id": "2126555243756351594",
+      "post_type": "REPORT",
+      "posted_at": "2026-11-28T05:54:14.673002+00:00",
+      "created_at": "2026-11-28T05:54:14+00:00",
+      "topic": "Trump officials to speed president’s projects with special meeting before new Congress - The Washington Post",
+      "dossier_id": "2026-11-28-trump-officials-to-speed-5d2d2472b7",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 5
+    },
     {
       "x_tweet_id": "2126476124939309399",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 16
+      "impressions": 20
     },
     {
       "x_tweet_id": "2126198052302000530",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 42
+      "impressions": 43
     },
     {
       "x_tweet_id": "2126081804419334220",
@@ -118,7 +157,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 8
+      "impressions": 9
     },
     {
       "x_tweet_id": "2125137015511363640",
@@ -431,71 +470,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 20
-    },
-    {
-      "x_tweet_id": "2121720204648645010",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-14T21:41:31.459225+00:00",
-      "created_at": "2026-11-14T21:41:31+00:00",
-      "topic": "'Miracle on Mississippi' - All passengers rescued after New Orleans cruise ship collision - BBC",
-      "dossier_id": "2026-11-14-miracle-on-mississippi-all-df02ee201c",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 6
-    },
-    {
-      "x_tweet_id": "2121677273573064924",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-14T18:50:55.966365+00:00",
-      "created_at": "2026-11-14T18:50:55+00:00",
-      "topic": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says - BBC",
-      "dossier_id": "2026-11-14-us-has-floated-ukraine-50cbf3a61e",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 20
-    },
-    {
-      "x_tweet_id": "2121461215532630441",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-11-14T04:32:23.933827+00:00",
-      "created_at": "2026-11-14T04:32:23+00:00",
-      "topic": "Trump-backed Maga firebrand Lauren Boebert defeated in Colorado congressional race - The Guardian",
-      "dossier_id": "2026-11-13-trump-backed-maga-firebrand-917d6f2033",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 41
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 29,
-      "likes": 0.21,
+      "count": 30,
+      "likes": 0.17,
       "reposts": 0.07,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 31.83
+      "impressions": 31.17
     },
     "BULLETIN": {
-      "count": 7,
+      "count": 6,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 13.57
+      "impressions": 9.0
     },
     "ALL": {
       "count": 36,
-      "likes": 0.17,
+      "likes": 0.14,
       "reposts": 0.06,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 28.28
+      "impressions": 27.47
     }
   }
 }
