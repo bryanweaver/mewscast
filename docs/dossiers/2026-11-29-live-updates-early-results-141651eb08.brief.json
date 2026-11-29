@@ -1,0 +1,71 @@
+{
+  "story_id": "2026-11-29-live-updates-early-results-141651eb08",
+  "headline_seed": "Live Updates: Early Results Show Right-Wing Bloc Ahead in Spanish Elections - The New York Times",
+  "brief": {
+    "story_id": "2026-11-29-live-updates-early-results-141651eb08",
+    "consensus_facts": [
+      "The US Army detonated roughly five tons of deteriorating lead azide on Wednesday, Nov. 25, 2026, at the Iowa Army Ammunition Plant in Middletown, Iowa (reported by CBS News and CNN).",
+      "The EPA announced on Saturday that it found no lead in the 38 water samples taken post-detonation at public water supplies, including finished treated drinking water and untreated water at the intake (reported by CBS News and CNN).",
+      "The EPA collected more than 1,600 air, water, soil and dust samples before the detonation and a comparable number after, at more than 180 structures including homes, schools, daycare centers and churches (reported by CBS News and CNN).",
+      "No airborne lead was detected in the region following the detonation (reported by CBS News and CNN).",
+      "Environmental groups sued to block the detonation and were temporarily granted a stay, but an appeals court ultimately allowed the explosion to proceed (reported by CBS News and CNN)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Total sample count",
+        "positions": {
+          "CBS News": "States 1,632 samples collected ahead of the detonation and 1,607 after.",
+          "CNN": "Refers to 'over 3,200 air, soil, dust and water samples (collected pre and post detonation)' and separately cites 'over 1,600' post-detonation samples."
+        }
+      },
+      {
+        "topic": "How long the degraded material was known to be dangerous",
+        "positions": {
+          "CBS News": "Says the lead azide had degraded over the last 20 years it had been in storage.",
+          "CNN": "Says the Army had been aware of the danger since at least March of this year, and that ATF indicated the materials may have been known to be degraded as far back as 2009."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in the dossier. Headline \u2014 'EPA water tests after Iowa blast show no lead contamination of drinking supplies' \u2014 frames the result reassuringly and matches the body-text consensus of CBS and CNN. No body text available to assess lead, burial, or omissions.",
+      "The Washington Post": "The dossier entry attributed to The Washington Post is actually a headline-only Washington Times item about Swiss voters approving looser arms export rules \u2014 an entirely different story unrelated to the Iowa detonation. It provides no coverage of this story and cannot be assessed for framing.",
+      "CBS News": "Leads on the reassuring 'no increase in lead' finding and the EPA press release, then provides substantial background on the lead azide's degradation and the court fight. Notably surfaces political framing absent elsewhere: reports the matter 'reached the White House, prompting questions within the Trump administration about what went wrong and who was to blame,' and quotes Trump calling the detonation as having 'exceeded expectations.' Emphasizes institutional process and accountability.",
+      "CNN": "Leads on the reassuring preliminary results but foregrounds expert caution more heavily than CBS. Quotes University of Iowa professor David Cwiertny, who calls the results 'encouraging' but stresses longer analyses are still needed. Highlights an independent, non-EPA testing team as a check on the government's data, and emphasizes the timeline of what the Army knew and when (March 2026, possibly back to 2009), framing the story around transparency and residual uncertainty."
+    },
+    "primary_source_alignment": [
+      "No primary source (EPA press releases, court filings, or roll-call documents) was located for this story. Both CBS News and CNN quote directly from EPA press releases and X posts, but the underlying documents themselves were not provided in the dossier, so direct alignment against the primary record cannot be verified."
+    ],
+    "missing_context": [
+      "No primary source (the EPA press releases quoted by both outlets, or the 8th Circuit Court of Appeals ruling) was included in the dossier, so the brief relies entirely on outlet characterizations of those documents.",
+      "Only two of the four dossier articles (CBS News and CNN) contained full body text; Reuters and the Washington Post/Washington Times entries were headline-only, and the latter concerns an unrelated Swiss arms-export vote.",
+      "Both CBS and CNN note results are preliminary and that the majority of lab results (for soil and dust in particular) had not yet returned; no outlet reports final soil/dust lead findings, which are the samples experts flagged as slowest and most important.",
+      "No outlet quantifies what 'no lead' means in terms of detection thresholds or regulatory limits, leaving unclear whether 'no lead' means literally none or below a reporting limit.",
+      "The story ID and headline seed ('Live Updates: Early Results Show Right-Wing Bloc Ahead in Spanish Elections') do not match the contents of any retrievable article in the dossier; the actual full-text coverage is about the Iowa lead azide detonation, indicating a mismatch between the assigned story seed and the gathered dossier."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Two outlets (CBS News and CNN) independently confirm the core facts with no major framing divergence \u2014 both lead on the reassuring EPA findings and both flag that results are preliminary \u2014 making this a straightforward REPORT rather than a coverage-conflict META. The absence of a primary source and only minor numeric/timeline discrepancies keep it below the META threshold.",
+    "confidence": 0.55
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
+      "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjVoOHBUczlzc0NLcHdXQzA2Ni1BYUs0OHNsMG90RmtmTS00Sk1ZNW1BQmxQMHhzZnpEckQzWWFwRmxlNDFjZU4yNUZDMUtoYkdUREs0STFpWGhfQnJzV05sOXBmdkN3QkE1TWJHT2FZcllKNkJNUHhMOFZGS051ZlZsRlYwY2JPVGY0Rzd0a3VJaDJsVnc1aC1iX2daSTY1T2pLVl8tNU5NSmVDV0d6cHM5RTlNQQ?oc=5",
+      "title": "Swiss voters on track to approve looser arms export rules, early results show - Washington Times"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVNCemw4b21wZ042bE9wVF9GS0ROMzVueVNlVWNHd2xlQlR0NjU3bGJxWEYwZDRubTlTenVVS2RRTnRvTHdxY3RfWW9feXBBdHB5QlFGUVlaQVJJSTNQckhCZU93emRJZUJyOGp1S2hKNmNUbjJHQjZVcENNQTRJYw?oc=5",
+      "title": "Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says - CBS News"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWlIzS21RN05PWUV2Ml82MmRhVktsTGplT2x0ZzNDejNtS2d3MjVfMXVzMUM1QUREWU1aRUk3UVNTdWl4Zk5oN1B5MHZsS1ZUem9ZakctSU9FdWc0LWlFLXROenEwSC1pZXZ6b2xyb1l1ZUt3bDhubFVNNA?oc=5",
+      "title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says - CNN"
+    }
+  ]
+}
