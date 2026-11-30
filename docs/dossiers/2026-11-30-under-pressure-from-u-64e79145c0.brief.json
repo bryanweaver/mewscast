@@ -1,0 +1,110 @@
+{
+  "story_id": "2026-11-30-under-pressure-from-u-64e79145c0",
+  "headline_seed": "Under pressure from U.S., Israel approves Gaza peace force deployment - Axios",
+  "brief": {
+    "story_id": "2026-11-30-under-pressure-from-u-64e79145c0",
+    "consensus_facts": [
+      "Israel's security cabinet decided on Sunday to allow an initial 'pilot' entry of the US-backed International Stabilization Force (ISF) into Gaza.",
+      "The stated goal of the deployment, according to Israeli officials, is the disarmament of Hamas.",
+      "The decision came after months of US pressure on Israel's government over the Gaza ceasefire that took effect in October 2025.",
+      "Israel's position is that no reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized.",
+      "The ISF is a central component of the US-brokered ceasefire/peace plan and is overseen by the US-created Board of Peace.",
+      "The Israeli cabinet had previously approved the ISF deployment in July 2026, but that approval was subsequently suspended/withdrawn.",
+      "Board of Peace high representative Nickolay Mladenov welcomed the announcement, calling it 'a critical and meaningful step on the long and difficult road ahead.'",
+      "The first contingent is expected to include troops from Morocco and Uganda.",
+      "The announcement was issued by Israel's caretaker/Netanyahu government amid ongoing coalition talks following recent elections."
+    ],
+    "disagreements": [
+      {
+        "topic": "Reason the July approval was suspended",
+        "positions": {
+          "Al Jazeera English": "Netanyahu withdrew the July approval within weeks under pressure from far-right ministers Bezalel Smotrich and Orit Strock.",
+          "Axios": "The July approval was suspended because the Board of Peace agreed to a 15-point plan with Hamas that, per an Israeli official, contradicted secret US-Israel understandings, prompting Israel to halt the deployment."
+        }
+      },
+      {
+        "topic": "Netanyahu's political future and US motives",
+        "positions": {
+          "Axios": "Netanyahu could be ousted within days as opponent Gadi Eisenkot moves toward swearing in a new government; US officials wanted Netanyahu's approval secured now so he won't attack the decision from opposition.",
+          "Al Jazeera English": "Notes only that the announcement comes from a caretaker government amid coalition talks after last month's elections.",
+          "Politico": "References the Nov. 10, 2026 Knesset swearing-in and Eisenkot via photo caption but does not discuss an ouster timeline."
+        }
+      },
+      {
+        "topic": "Sequencing / preconditions for disarmament",
+        "positions": {
+          "Axios": "Per the 15-point plan, disarming Hamas begins only after a two-week ceasefire, which Israel has so far refused to agree to.",
+          "Al Jazeera English": "Hamas says it remains committed to the ceasefire roadmap and that the weapons file should be addressed per the agreed roadmap; move should not divert from Israel's own commitments."
+        }
+      },
+      {
+        "topic": "Cabinet dissent",
+        "positions": {
+          "Al Jazeera English": "National Security Minister Itamar Ben-Gvir was the only minister to vote against, arguing foreign forces should not enter before Hamas gives up its weapons.",
+          "Axios": "Does not mention the dissenting vote; emphasizes Netanyahu's skepticism that Hamas will ever demilitarize.",
+          "Politico": "Does not mention any dissent."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier ('Israel approves limited International Stabilization Force mission to enter Gaza'). Emphasizes the 'limited' nature of the mission. No body text available to assess framing.",
+      "Al Jazeera English": "Most detailed Gaza-skeptical framing. Places 'ceasefire' and 'disarming Hamas' in scare quotes, foregrounds Hamas's response and its counter-claim that Israel is diverting attention from its own commitments, highlights Ben-Gvir's dissent, and closes with casualty figures (at least 1,720 Palestinians killed since the ceasefire) and the MSF clinic strike. Frames the ISF within a broader narrative of continued Israeli attacks and a ceasefire 'in name only.'",
+      "Axios": "Reported by Barak Ravid. Leads on US pressure and White House/Board of Peace leverage over Netanyahu. Emphasizes internal Israeli-US diplomacy, 'secret understandings,' Netanyahu's imminent potential ouster, and the gap between the 15-point plan's sequencing (two-week ceasefire first) and Israel's refusal. Strongest on process and political mechanics; cites unnamed sources with knowledge.",
+      "Politico": "Runs an Associated Press wire story. Spare, neutral framing with 'few details' acknowledged. Leads on the force as a key part of Trump's ceasefire plan and notes next steps including reconstruction are 'largely stalled.' Emphasizes Israel's precondition that Hamas be disarmed first. No casualty context, no dissent, no Hamas response.",
+      "Times of Israel": "Headline-only in this dossier ('Israel approves initial deployment of international force in Gaza after US pressure'). Headline foregrounds both the 'initial' scope and the US-pressure causation. No body text available to assess framing."
+    },
+    "primary_source_alignment": [
+      "No primary source (cabinet decision text, UNSC Resolution 2803 text, or the Israeli MFA/PMO statement in full) was located in this dossier. Outlets paraphrase the Israeli Foreign Ministry's X post and the prime minister's office statement; the underlying documents could not be independently checked.",
+      "Key quoted language ('one clearly defined mission: to disarm Hamas'; 'no reconstruction... before Hamas is disarmed and the entire strip is demilitarized') appears consistently across Axios, Al Jazeera English, and Politico, but all trace to the same Israeli government statements rather than to independently verified primary text."
+    ],
+    "missing_context": [
+      "No exact timeline for when the pilot deployment actually begins \u2014 all outlets with body text note the announcement did not specify a start date.",
+      "The precise size of the initial contingent varies and is attributed to prior reporting (Al Jazeera cites a July Israeli-official figure of ~200 soldiers; the overall ISF target of 20,000 foreign troops plus 12,000 Palestinian police comes from ISF commander Jeffers via Al Jazeera only).",
+      "Hamas's own response is reported in detail only by Al Jazeera English; Axios, Politico, Reuters, and Times of Israel (as available) do not surface Hamas's framing that Israel must meet its own ceasefire commitments.",
+      "The full text of UNSC Resolution 2803 and the '15-point plan' referenced by Axios are not provided; the public can't verify the 'secret understandings' claim, which rests on a single unnamed Israeli official via Axios.",
+      "Three of seven dossier items are off-topic to the ISF story (Al Jazeera pieces on the NBC advertisement and the Costa Rica/Albanese ban) and do not bear on this event.",
+      "Only four of seven dossier articles have substantive body text, and of those only three (Al Jazeera English, Axios, Politico) cover the ISF story directly; Reuters and Times of Israel are headline-only, so their framing could not be assessed.",
+      "No outlet in this dossier contained an apparent instruction-injection attempt."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three outlets with full body text (Al Jazeera English, Axios, Politico) reported the same cabinet decision but with materially different emphasis \u2014 Axios on US political leverage and secret understandings, Al Jazeera on Hamas's rebuttal and continued casualties, Politico on a spare wire account \u2014 making this a coverage-divergence story rather than a straightforward REPORT.",
+    "confidence": 0.72
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
+      "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNOLWx2LUlQR2NrdUI3Nl9xRjAyUUJJSy1vUVAxZmszd2hXQktOYmFHRnpsc01wX2liQkRPcFFSUEplSXk0c2RFVTJBZnR5UkRiSXJFQTJOeGF3LUllWkpRaVdFem1WdDdydE9NWmp5R0RraDNWei02ek1Zc2ZXbXVkNHNiaWhuSzdrQ1NhekQyN2owWi1FN19kdWtUQ0d5ZVE4Q3EtYWJUR1IyZjdDbEhDYWbSAboBQVVfeXFMUDN6WVZCcHBGeldxMUtJalN3N09iMlFZcUlfQ0RsVDhWa3NiVUktdWQ2WGlJUGtYTU5PbHNfWUEyOTBiSGR0c01XdnI4UlFXR242djJiRWxHOEdwTjBVdEJSbUd1V1JCU2t4SmwyckVBb3pVWGtXSHhUWkJWNUN6dkhuaWl1M2UwRXhyQ3BpM0xGeFV3QkRKT1dEUXVZQ28taG1KcG80YlVRZURhcEZDdi1XdVhaNjlKdXhn?oc=5",
+      "title": "Israel approves pilot entry of foreign force in Gaza for \u2018disarming Hamas\u2019 - Al Jazeera"
+    },
+    {
+      "outlet": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1NDVVdZZUpFZXg4UDZJQnYxU0lpeXMyeGJ1YjBSOVBRNlBWcHZ4NFg0WDV1WUN2NmctbzhHMlZQRU10TXo0WGk3NFgwZ09UaHVSUmhTOV9oeFAxTzBGUmU4bzhqVEIwM25LbFlXblVmZl81UDRHSWtLVG1DbWkzUVM2dkZQMV9haTZ5NA?oc=5",
+      "title": "Under pressure from U.S., Israel approves Gaza peace force deployment - Axios"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnlHM0VUMXdiWUx0eGx3SVYwVlV4bEZOREUyNGxib1drald6RGxoMFhCajRPR3NVLXJWNXZuSHpMWFhHSkppMjB2a3RlOWhSY0MxSU1IX0lqTEp3NnRnZzRxaXVhTUFGdmNTTkVIZE5HSEx5bklCeHpfLXNiSjRWb3cxdGp2TWpWM3lqN3FWYTQ1V3dlM2hmWTR5cFRwV3J0Wjl1M2hqUjk1U01JQXZYS2Zrd1ZLX1dFRFHSAb8BQVVfeXFMTW50MVRZQWZPZVJubC1CcFBTdzdWU21EUFBvbElsUjZQNTlPakExd3g3ck1iaXpOMVNzeUcyQmtIa1dsSXNQLVQ4RUQ1OGdCeS1qYi1vZjdSZUFmZjZDY2NfWXRGLUlsd2J0NlpDbjgzSDNuRUd5Um1vekVVT0ljTFBQUUdqUkZmUWU2R1pwQ1VWN18wWmNTZGlzdk5UOHlOOUtTeG5EWmhHZ0Q4MHNlYWdSY2xvZ1lVWTRISTJCMUk?oc=5",
+      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports - Al Jazeera"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3lwdFdyd1B4c0pKMzB2SHdEQ1JqUEdma0VWQkFmUzdmZUxWTlktT1doLUxmN1JmWmlNd1ZRb3ptWk9XZ2tEd3hvNVJYSjZmNFNRM0M5RWQxUFRvNUUwQzJNd1ZTWUhNaW9nRjllQ09EMzRPbE9OV0tVcEJhVlEyaFJ3UWk2OFQtMjB3OVl2Njk4Z3NlWlVtYnppeG9hQTdDWTNVVUJCaGTSAa4BQVVfeXFMTVlXYUQ2SmJTR0F6dzlIeGs4WE5qZktOSmhTR3FmVmlpbDFLcWNORGloQUU2VGgwcTFNTVNmY2RZQzNVdGROd2dFVWl5MzNPTFpIekdIUWZGTmIzNzdKWThlOTVUTnhpcUlhU2tNLUhocUdiZHNMb0kxOGdXLV9lMi15bnExNmppY0VfMmJSTnVVNFVhYnl5ajlETzBmRVk0SDNQUUhNazFaN1pSOEpn?oc=5",
+      "title": "Why is Israel celebrating Costa Rica\u2019s ban on Francesca Albanese? - Al Jazeera"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE1lWjBpMF8wYlgyU29TcG5DUEhtRzdnQ2kyZi05NDNySDBpZER2VTRoamlZeFhLWk9tc3F0MFgxbVVfbC16a2xuaWNTeDEzc3d4dzZBTW1xQlhVYlNWaTVzb3BOU3gxU2ZFQVZhdXpfODEzOGF2dF9GVndacnQ2MjZDMmJjbGFyb0pNenZ2SWlUeTFOaFVIMU5B?oc=5",
+      "title": "Israel says it will accept international force in Gaza - Politico"
+    },
+    {
+      "outlet": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0hTSWdfaUJ5V3JMVktESzNOeTZOak11aVFOTjJid3d0QkdxXzVDOEQwdDlRSVF2TTdueTJmaXBPRWZfYjJ4VWx0YnNkZGhHRnp4NDd6WF9nakR1dW8zamZmLXlReElSSlZsRlh3WGxNbi1PVWZaWlIwcTQ3Qm9oeXFCOVR5aHRXQUVNV3hUUjZFaEszWjdVMkNrWERNbXV3WmJ2ZXBab0ozQnRXMTNwakpJajDSAboBQVVfeXFMT3V0OUt6WTBVMW1RMlFZNmp1dlNEM0dQOW0tbEtHekdkX2xmUFdrRmItQ2VaeEtuMUZscnZfdmpXTldnRXU0TUJVV3ZMTUlsT3dPX3d1OHhFRlNiSVBSNEhrLTd4WnAxbGh4QXd6Y2hZSE5zcUZoQUNtRndrLVBkUy1CTzFNSTNldXY1cGRna2JoYkxVeWM0SURsc3FObnpoUlNLU1A4NDBjUndZalF3Q2hROG8xVkhRWHV3?oc=5",
+      "title": "Israel approves initial deployment of international force in Gaza after US pressure - The Times of Israel"
+    }
+  ]
+}
