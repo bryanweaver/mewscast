@@ -1,0 +1,40 @@
+{
+  "story_id": "2026-12-01-live-updates-rain-pounds-61c2452264",
+  "headline_seed": "Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding - The New York Times",
+  "brief": {
+    "story_id": "2026-12-01-live-updates-rain-pounds-61c2452264",
+    "consensus_facts": [
+      "Only one of the two dossier articles concerns the Southern California storm event; the second ABC News article is about a separate South Texas flooding event dated November 8, 2026, so there is no cross-outlet corroboration of the core story."
+    ],
+    "disagreements": [],
+    "framing_analysis": {
+      "ABC News (Article 1 \u2014 SoCal storm)": "This is the only article in the dossier on the headline story. ABC News reports that parts of Los Angeles County are under an evacuation order ahead of a potentially life-threatening storm bringing heavy rain, strong winds, flash flooding and possible mudslides. It reports an evacuation order impacting roughly 215 properties in recent burn scar areas, in effect Monday evening through Wednesday morning, with the Palisades and other burn scar areas identified as areas of concern. It frames the event as the greatest heavy rain event since December 24, 2025, with parts of SoCal under a rare 4-of-4 risk for excessive rainfall from Santa Barbara to Los Angeles and Anaheim to Pomona and Santa Clarita, a flood watch covering more than 23 million people, and San Diego under a level 3-of-4 risk. It attributes catastrophic-impact warnings to NWS Los Angeles meteorologist-in-charge Ariel Cohen, quotes LA Mayor Karen Bass issuing an emergency declaration and police going door-to-door, and quotes LA County Supervisor Hilda Solis. It cites expected rainfall totals of 2-4 inches region-wide, 4-8 inches in mountains, up to 10 inches in higher elevations, rates up to 1.5 inches/hour in the LA metro, and a downstream flash-flood threat spreading to Arizona and Nevada. The framing leads on official urgency and evacuation, emphasizing burn-scar mudslide risk tied to the 2025 Palisades wildfire.",
+      "ABC News (Article 2 \u2014 South Texas flooding)": "This article does not cover the SoCal storm at all. It reports a separate South Texas flash-flood threat dated November 8, 2026, with cities including Corpus Christi, Laredo, San Antonio, Brownsville and Kerrville under a flood watch, potential 7-9 inch rainfall totals, a level 2-of-4 flash-flood threat, Gov. Greg Abbott directing the Texas Division of Emergency Management to bolster response, and references to earlier catastrophic flooding on the Tennessee-Georgia border. It is included in the dossier but is off-topic relative to the headline seed and provides no corroboration for the SoCal story."
+    },
+    "primary_source_alignment": [
+      "No primary sources (NWS advisories, emergency declarations, press-conference transcripts) were located for this story, so no divergence between coverage and underlying documents could be assessed."
+    ],
+    "missing_context": [
+      "The dossier is effectively single-source for the headline story: only Article 1 (ABC News) covers the Southern California storm. Article 2 (ABC News) is a separate, earlier South Texas flooding event and does not corroborate any SoCal detail.",
+      "Both dossier articles are from the same outlet (ABC News), so there is no cross-outlet corroboration and no slant diversity for this story despite the dossier being described as spanning 2 outlets.",
+      "No primary source \u2014 the actual NWS flood watch text, the LA emergency declaration, or the press-conference transcript quoting Cohen, Bass, and Solis \u2014 was provided to verify quoted figures (e.g., the 215-property evacuation order, the 23 million people under flood watch, rainfall totals).",
+      "No reported outcome or damage figures are available because the event was still forecast/imminent at the time of the single article; the dossier contains forecasts and warnings, not confirmed impacts.",
+      "No instruction-injection attempts were detected in either article body."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "Only one outlet (ABC News) covers the time-sensitive Southern California storm, with no cross-outlet corroboration and no primary source, so it warrants a same-day single-source hedge rather than a REPORT or META.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVhwTm9JWjR0UGhDejI3SzRsejVDWnhIQ2wzR0hoSXQxMEhjUnpZMzlMdjN5TnJzLWUzcHhoMHRvZ2RlT2hLRC1EZ2ZSVVZjZWx3Q2dBTVFOMElhNTluRENaWEcyU1U1RkVjeW4yRV85N2xMbEZwbGhEWGRwN0JVZWo0WmdZNlB4OTU2ZDlSdmVzMmk0QnFNTUxFcDdiTnfSAaQBQVVfeXFMT0xtUG9ncFdKb3hNcmtfT3lqZW5TZGVKaDFwcGVvdVBTVm82NFI0ZGJZQ3lZOHJzZzR5YW5PeXdPVnFqbVMwcmUtQTBnRWVFQnQtVUV3Rmo4OXc2YnNYdWFNT0d0M2JlRk94SXpRbmRadms3MzUyNGlyUGdVSnlRMEJHOTY1Q19tbk9wMlZkTWZ3c3dRQ2tfZzhNM0VzaXZyUkFGcmY?oc=5",
+      "title": "SoCal bracing for life-threatening flooding as some areas ordered to evacuate - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFVxSm5CTzRZRUhqb1JvRTJrbWtYNWRTcjR0NVNFaDlxWWloVFVJaEtmOFhkUzZCUnk5NWx5SmJrX2R1UzZidUlDV0VkRDdFd214VDVvMFlSRWowU1UzeDNCVnRrcGozOXVzUTV3dFVQSllWX1ZBV3ZNUWY4dTB0V0VKWHgwTEdIYkxQTDV1V3M5YUUzZ0x6cTd0Y3FsSjdXUmFFT20zd9IBrAFBVV95cUxPcU94dVM0UW1PRzg0YnVZZ0w5Z202YVVPNDZrSWxhWHhySVNrS01ZX1RJb19JT3g2dHJHMkxTYXR2eFRTc3o2dzB1NXlMUllRX1BKa0VGZnJXVloxZG5LNHBfdmk5TkxQVVo5QjF0SkFIZndXSml5MzJOMkFZbTM1cjliVWpfT3FUQlJMYUhZclVzb2hvaHFpenk4Vkd0YUlXWjZRclhieklqamVY?oc=5",
+      "title": "South Texas bracing for more flash flooding; governor bolsters emergency response - ABC News - Breaking News, Latest News and Videos"
+    }
+  ]
+}
