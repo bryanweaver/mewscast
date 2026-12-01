@@ -1,0 +1,110 @@
+{
+  "story_id": "2026-12-01-north-korea-s-kim-c6c7121ffe",
+  "headline_seed": "North Korea's Kim Jong Un heads to China for first state visit - NPR",
+  "brief": {
+    "story_id": "2026-12-01-north-korea-s-kim-c6c7121ffe",
+    "consensus_facts": [
+      "North Korean leader Kim Jong Un traveled to China for a state visit at the invitation of Chinese President Xi Jinping, per Chinese and North Korean state media.",
+      "Kim left Pyongyang by private armored train on Monday evening, November 30, 2026, and arrived in Beijing.",
+      "Kim is accompanied by senior officials, including North Korean Foreign Minister Choe Son Hui.",
+      "Xi will host a welcoming ceremony, talks, and a banquet for Kim, with discussions covering China-DPRK relations and issues of mutual concern.",
+      "This is described as the first state visit to China by a North Korean leader in decades \u2014 CNN says more than four decades; Al Jazeera specifies since Kim Il Sung's 1982 visit.",
+      "The visit follows warming China-North Korea ties, including Xi's state visit to Pyongyang in June 2026 and Kim's October 2026 trip to a Chinese border town and a newly opened bridge linking the two countries.",
+      "The visit comes amid a diplomatic impasse with the US; Kim met Trump three times during Trump's first term, but talks collapsed in 2019 over disagreements on North Korea's nuclear program.",
+      "The visit occurs in the context of a recent trilateral US-China-Russia summit (held in Shenzhen) and an upcoming G20 leaders' summit."
+    ],
+    "disagreements": [
+      {
+        "topic": "Last prior North Korean state visit to China",
+        "positions": {
+          "CNN": "The last state-level visit by a North Korean leader was 'more than four decades ago' (no specific year named).",
+          "Al Jazeera English": "The first state visit since Kim Il Sung's visit in 1982."
+        }
+      },
+      {
+        "topic": "Location/timing of the upcoming G20 summit and Trump meeting",
+        "positions": {
+          "CNN": "Describes an expected Xi-Trump meeting on the sidelines of the G20 in Miami.",
+          "CNBC": "References the G20 leaders' summit in Miami, ahead of which Kim could meet Xi in early December.",
+          "Al Jazeera English": "Refers to the 'upcoming G20 summit' without specifying a city."
+        }
+      },
+      {
+        "topic": "Likelihood of a near-term Trump-Kim meeting",
+        "positions": {
+          "CNN": "Frames Kim's moves as raising the threshold for talks; cites analyst saying Kim has 'little incentive to rush into negotiations with the US.'",
+          "Al Jazeera English": "Cites analyst Rachel Minyoung Lee saying it is 'unlikely that Kim Jong Un will meet with Trump in the near future as he has little to gain by meeting him.'"
+        }
+      },
+      {
+        "topic": "Number of Kim's visits to China",
+        "positions": {
+          "Al Jazeera English": "States this is Kim's seventh visit to China since 2018 and his second meeting with Xi this year.",
+          "CNN": "Says Kim has visited China 'multiple times' without a count.",
+          "CNBC": "Does not give a total count but notes prior September and June meetings."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier. Headline frames the story around deepening China-North Korea ties and 'Trump speculation,' foregrounding the US-diplomacy angle. No body text available to assess lead or emphasis.",
+      "CNN": "Full body text. Leads with the 'snub' angle \u2014 Kim getting 'red carpet treatment' weeks after rejecting Trump's overtures \u2014 and an explainer 'here's why that matters' structure. Heavily emphasizes great-power maneuvering (Xi-Kim-Trump triangle, the Shenzhen trilateral, the Miami G20) and Kim's leverage from an advanced nuclear arsenal and Russia ties. Buries the economic-cooperation agenda lower down despite noting observers think talks may be dominated by it. Leans on named analysts (Cheong Seong-Chang, Edward Howell) to frame the visit as a 'visual signal of unity against the US.'",
+      "Al Jazeera English": "Full body text. More procedural and bilateral-relations focused. Leads with the state-visit fact and delegation details, then the historical significance (first since 1982). Emphasizes trade dependency (cites KOTRA figure that China accounted for 98.2% of North Korea's recorded foreign trade in 2025) and the China-Russia balancing dynamic. Uses analyst Rachel Minyoung Lee to frame Kim as hedging between China (economy) and Russia (security). Downplays the Trump-meeting prospect as unlikely.",
+      "CNBC": "Full body text, business-wire style with a KEY POINTS summary. Leads with the formal state-media announcement and the mechanics of the trip \u2014 train departure, the Dandong border crossing, intelligence/press sourcing (JoongAng Ilbo, NIS, Yonhap, Kyodo). Emphasizes logistical corroboration (hotel fully booked through Dec. 4) and the G20-in-Miami timing. Lighter on geopolitical interpretation and nuclear framing than CNN or Al Jazeera; focuses on confirming the event is happening.",
+      "Bloomberg": "Headline-only; body was a bot-detection/paywall page with no substantive content. Headline frames the trip as a 'possible summit with Xi,' hedging on whether a formal summit occurs. No usable reporting to assess.",
+      "The New York Times": "Headline-only in this dossier. Headline frames the story analytically \u2014 'Why Is Kim Jong-un Going to China, and What's in It for Xi?' \u2014 signaling a motive/strategy explainer centered on Xi's interests. No body text available to assess.",
+      "NPR": "Headline-only in this dossier. Headline is the most neutral and event-focused \u2014 'China's Xi Jinping to host North Korea's Kim Jong Un in state visit' \u2014 centering the hosting/state-visit fact. No body text available to assess."
+    },
+    "primary_source_alignment": [
+      "No primary sources (official Chinese or North Korean statements, Xinhua/KCNA releases, foreign-ministry transcripts) were included in the dossier, so no document-level verification is possible. Outlets cite Chinese state media (Xinhua, CCTV), KCNA, and foreign-ministry spokesperson Guo Jiakun, but these primary texts were not provided for direct comparison."
+    ],
+    "missing_context": [
+      "Three of the seven outlets (Reuters, NYT, NPR) and Bloomberg provided only headlines or paywall/bot text; the substantive consensus here rests primarily on three full-text outlets (CNN, Al Jazeera English, CNBC), and much geopolitical interpretation comes from CNN and Al Jazeera citing their own analysts.",
+      "No outlet provided the full text of the actual Chinese or North Korean state-media announcements, so the exact official language describing the visit's purpose is paraphrased rather than quoted at length.",
+      "The precise dates and detailed agenda of the visit were explicitly not specified by the Chinese announcement (noted by both Al Jazeera and CNBC); readers lack a confirmed itinerary.",
+      "No outlet reported South Korea's or Japan's full official reaction beyond a brief Unification Ministry hope for 'peace and stability' (CNBC) and a passing reference to a US-South Korea-Japan denuclearization call (Al Jazeera's related-stories list).",
+      "None of the available bodies quantify current North Korea-China trade volume trends in detail beyond the single KOTRA share figure in Al Jazeera, leaving the economic stakes thinly sourced.",
+      "No outlet provided independent, non-state-media confirmation of Kim's arrival beyond citing Chinese state broadcaster CCTV and Xinhua.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets reported the same event but with materially different emphasis \u2014 CNN on the Trump 'snub' and great-power rivalry, Al Jazeera on trade dependency and China-Russia balancing, CNBC on logistical confirmation \u2014 while four of seven sources were headline-only, making the coverage pattern itself the story. The divergence in framing and the thinness of corroboration warrant a coverage-report rather than a straight REPORT.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
+      "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows - Reuters"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1ZNS3dsUmkyM3h0SGk0Y2xKSnM0REk4ZjM0bS1nNm5xQkJzVVB5eDhKQmFzU1NqT1pNU0VzYzhYbzY1Y2c0aDJXVjlyZjhNWmFDa0d5U2lWa3VBczNFLVRHNG95Tkx0Vm1XTUdDY3liMFdtbjZVODNvR01zZkQ3MA?oc=5",
+      "title": "Weeks after snubbing Trump, North Korea\u2019s Kim gets the red carpet treatment in China. Here\u2019s why that matters - CNN"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
+      "title": "North Korea\u2019s Kim Jong Un in China for first state visit - Al Jazeera"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONGgtajdjbFdOS1cyYWQ1dFpuNUJ1VWxkRDdsdGg2SHNvbjl5RjFwSHJUdUVseXFxOXltaC1hUE13alYydF9MUDUtZUZUeFpCejhzbl90QjdiLXEySWFyeVo1ZVhCYkNFYUF2cDJ4WG5DQldNNzZ6Wk1OTUNwVlRaM29CdktXbThaa0FB0gGQAUFVX3lxTFBXbFpvS082OVc3UkRjOTQ0ck5MMDlTcXhrUjZZNkJvT25paDliZDNadnJ1QjFXaEYyQUNOMFZLd19JenJ4M2lRSHJyX0JWQWRJV0tVNmZQRFJ1SmJHazdIa1VucGNqbjlaNnN4U254UWlFOUNENlBVZXN1bG1TTmlfODVKWUxLZEZUeVJFZzU5WQ?oc=5",
+      "title": "North Korea\u2019s Kim Jong Un to visit China at Xi\u2019s invitation, state media report - CNBC"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVF2TG1RYUM3Q3dvUDN6YjltWHVOcGY0amgxUlJqR1d0S3lUalJIakxxRnZvZTYzMjFxYXRIbjBiUkhzWE1SS3otOTVFVzNmcWNaNkJjWEQyUkFGdWJyVHdyVENPRi1NOTBPRUNnbEhQcVJsSHZwY0lCRzBnUm51eGdQajRkNEF1eThuMmpqTUZDd0N6ZFNtakRNYkVWckxlejZ3ZkJNV2JpV3l6RUFYNDl3?oc=5",
+      "title": "North Korea\u2019s Kim to Visit China for Possible Summit With Xi - Bloomberg.com"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqVjJoYnNsR0d6Q0xqdjhKRWMzY3FieTdjMWdkemxrYmdWUHBOZmZ0bzl3R3VNYmQxT0hLZ2Exc0t0a1NXLWhrNjhwTXhySHV6c25obHU1MTk4YlJzaHJMTXlQTzhwdzR1NzVKTjBTUUNWNkdRNjA?oc=5",
+      "title": "Why Is Kim Jong-un Going to China, and What\u2019s in It for Xi? - The New York Times"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY01NQjY4Y1c5R0haUGIwU1pHNi1pSEFKeXNjVUM2dWpvbWdwLU04Y0piWWRaUUpBWlp6WXhXUGRhd0xhZUM5amFPdWhsRzNqN3VjTjI4d2tMMXlZQ2lGcV8zLWRObmtiM3FFQ092WDRZQmF0YVh2WUpRU1k?oc=5",
+      "title": "China\u2019s Xi Jinping to host North Korea\u2019s Kim Jong Un in state visit - NPR"
+    }
+  ]
+}
