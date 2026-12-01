@@ -1,0 +1,129 @@
+{
+  "story_id": "2026-12-01-judge-halts-fort-hood-72bea8d268",
+  "headline_seed": "Judge halts Fort Hood shooter\u2019s execution three days before firing squad - The Washington Post",
+  "brief": {
+    "story_id": "2026-12-01-judge-halts-fort-hood-72bea8d268",
+    "consensus_facts": [
+      "A federal judge in Kansas on Monday temporarily halted the planned execution of Nidal Hasan, the former Army major convicted in the 2009 Fort Hood shooting.",
+      "The execution had been scheduled for Thursday (Dec. 3) and would have been carried out by firing squad.",
+      "The judge in the case is U.S. District Judge Tony (Anthony) Mattivi, a Trump appointee.",
+      "The judge gave Hasan until June 1, 2027, to file a petition for a writ of habeas corpus challenging his conviction and death sentence in civilian court.",
+      "If carried out, the execution would have been the first U.S. military execution since 1961, and the first by firing squad since World War II.",
+      "The 2009 Fort Hood attack killed 13 people; Hasan, a former Army psychiatrist, opened fire on soldiers and was shot and paralyzed during the attack.",
+      "Hasan was convicted of 13 counts of premeditated murder in a 2013 military court-martial.",
+      "President Donald Trump approved the execution in October 2026, and Defense Secretary Pete Hegseth's earlier plan to livestream the execution was canceled by Trump after public outcry.",
+      "Hasan is incarcerated at the military prison at Fort Leavenworth, Kansas, which is why the case was filed in Kansas.",
+      "The Justice Department immediately appealed the stay.",
+      "Hasan argued at trial that he acted to defend the Taliban/Afghan Muslims from the U.S. military, an argument the military judge rejected and barred.",
+      "Hasan was assisted by attorneys from the ACLU's Capital Punishment Project (and ACLU of Kansas).",
+      "The judge found Hasan's claim of unlawful command influence by Trump and Hegseth over his execution potentially viable, while viewing his defense-of-others / court-martial challenge as likely to fail.",
+      "Ronald Gray is cited as a prior case in which the same Kansas federal court stayed a military execution; Gray remains on military death row."
+    ],
+    "disagreements": [
+      {
+        "topic": "Number wounded in the 2009 attack",
+        "positions": {
+          "Associated Press": "wounding 30 others (quoting White House spokesperson); narrative elsewhere implies 32",
+          "ABC News": "wounding 32 others",
+          "CBS News": "wounding 31 others",
+          "CNBC": "does not specify a wounded total beyond 13 killed"
+        }
+      },
+      {
+        "topic": "Weapon used",
+        "positions": {
+          "CBS News": "semiautomatic handgun",
+          "CNBC": "laser-sighted handgun",
+          "Associated Press": "does not specify weapon type"
+        }
+      },
+      {
+        "topic": "Who announced the Justice Department appeal",
+        "positions": {
+          "Associated Press": "attributes appeal to Justice Department and quotes White House spokesperson Anna Kelly",
+          "ABC News": "Attorney General Todd Blanche said the DOJ moved to appeal",
+          "CBS News": "Attorney General Todd Blanche said DOJ had already filed an appeal"
+        }
+      },
+      {
+        "topic": "Length of delay / how long habeas petitions take",
+        "positions": {
+          "Associated Press": "could delay execution by years; expert says habeas petitions typically take about six years",
+          "ABC News": "proceedings can drag on for years",
+          "CNBC": "potentially delaying it by months or years"
+        }
+      },
+      {
+        "topic": "Scope of unlawful-command-influence allegation",
+        "positions": {
+          "Associated Press": "frames it narrowly as command influence over approval and scheduling",
+          "ABC News": "adds that Hasan accused Trump and Hegseth of being motivated by racial and religious prejudice, and challenged acting Army Secretary Adam Telle's unconfirmed authority",
+          "CBS News": "quotes the ruling that approval 'was driven by a bigoted animus of Constitutional dimension'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Four-byline wire report that foregrounds the victims' and survivors' anguish, leading with the massacre and quoting a retired colonel ('inhumane and brutally cruel') and a survivor ('Why should he?'). Balances this with extended quotation of the judge's rule-of-law reasoning and an outside legal expert (Villanova's Brenner Fissell) explaining the stay is procedural, not a verdict on guilt. Emphasizes the 62-day window and the June 1, 2027 deadline. Includes White House spokesperson's statement. Most emotionally rounded of the bodies.",
+      "ABC News": "Most legally detailed body. Leads on the procedural mechanics\u2014habeas corpus, the stay, the June 2027 deadline\u2014and goes furthest in reporting Hasan's specific legal claims: racial/religious prejudice, Trump overstepping authority, and the novel challenge to acting Army Secretary Adam Telle's unconfirmed status. Devotes significant space to profiling Judge Mattivi's terrorism-prosecution background (USS Cole, ISIS/al-Qaeda plots), implicitly signaling the judge is no soft-on-terror figure. Notes three other soldiers languishing on military death row and the 2008 Gray precedent. Ends on a wounded survivor's story.",
+      "CNBC": "Business-wire framing, comparatively terse and procedural. Notably the only body to quote Trump calling Hasan 'a very bad and evil man' and to note Hasan was 'born in the U.S. to Palestinian parents.' Emphasizes the legal mechanism of habeas even after exhausted appeals, the Gray precedent as the same court/same petition, and the administration's opposition. Less survivor emotion, more institutional process. Spells judge's name as 'Anthony Mattivi.'",
+      "CBS News": "CBS/AP hybrid that leads on the pause and the June 2027 deadline, then pivots heavily to quoting the ACLU's Anna Arceneaux at length ('the government cannot rush to carry out an execution at the expense of the integrity of our justice system'). Uniquely quotes the government attorneys by name (Jared Maag, Ryan Kriegshauser) and the judge's reasoning about 'bigoted animus.' Also uniquely reports Hasan's courtroom exchange ('They thought my life was worth sparing') and the detail that he rested his 2013 case without calling a single witness. Gives the defense-side framing the most prominent voice of the full-text outlets.",
+      "NPR": "Headline-only in the dossier ('Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution'). Frames the stay as the judge 'allowing' a 'postpone' request\u2014neutral, defendant-initiated phrasing. No body text to analyze.",
+      "CNN": "Body is a video-page transcript/caption stub rather than a written article; headline frames it as the judge pausing a firing-squad execution. The surrounding page is dominated by unrelated weather/travel clips. No substantive written reporting to analyze beyond the one-line video summary.",
+      "NBC News": "Headline-only/video-stub in the dossier. Frames the story around the Trump administration's appeal rather than the judge's stay itself ('Trump admin. appeals judge's ruling to pause the execution'). The brief caption foregrounds the DOJ's position that the delay is 'meritless' and would 'harm families of the victims.' No full body to analyze."
+    },
+    "primary_source_alignment": [
+      "No primary source (court order, Hasan's petition, DOJ filing, or hearing transcript) was located for this story, so no document-level verification was possible.",
+      "The judge's reasoning is available only secondhand through outlet quotation; AP and CBS quote overlapping but not identical passages of the ruling (AP: 'We are a nation of laws'; CBS: 'A decision driven by bigotry would be arbitrary in the constitutional sense'), which is consistent with both quoting the same underlying order.",
+      "Because the actual order setting the June 1, 2027 deadline and the DOJ appeal filing were not in the dossier, the precise legal findings and standard applied cannot be independently confirmed beyond what the four full-text outlets report."
+    ],
+    "missing_context": [
+      "No outlet in the dossier published the full text of Judge Mattivi's order or Hasan's petition, so readers see only quoted fragments of the court's reasoning.",
+      "Outlets disagree on the number of people wounded (30 vs. 31 vs. 32) and no source reconciles the discrepancy.",
+      "None of the bodies explains why the 2009 attack was or was not officially classified as terrorism vs. 'workplace violence'\u2014a long-running controversy that shaped victims' benefits\u2014even though 'terrorist attack' language appears in the White House statement.",
+      "No outlet details the current status of the DOJ's appeal timeline or which appellate court will hear it.",
+      "Only ABC News mentions the challenge to acting Army Secretary Adam Telle's unconfirmed authority; the other outlets omit this potentially significant procedural claim, leaving readers with differing pictures of the full scope of Hasan's challenge.",
+      "No outlet provides the perspective of the three other soldiers on military death row beyond noting they have no execution dates (ABC) or that only Gray besides Hasan had a scheduled execution (CNBC).",
+      "The CNN and NBC dossier entries are video-page stubs, and NPR is headline-only, so three of the seven listed outlets contributed no verifiable body-level reporting to this brief."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Four outlets with full body text (AP, ABC, CNBC, CBS) report the same core event but with materially different emphasis\u2014victims' anguish vs. legal mechanics vs. the judge's background vs. the ACLU/defense framing, with NBC's stub even leading on the Trump appeal\u2014making the divergence in framing the story itself. No primary source was available, so the value is in comparing coverage rather than straight reporting.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5",
+      "title": "Judge pauses Nidal Hasan\u2019s execution this week for killing 13 at Fort Hood in Texas in 2009 - AP News"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2JHanpzeWdrYUpDbHhBZU01OUdBQ05XN0F6cXRrcHhaN2RWY3l5c2pKV1hHMDI1Y21VU3FteWlLYUg0LWVFOVJtaXZlQWNUaGlueTB1VlIwRUFQVEVRby00WG13X3FYclVuVXVIYmdVNkpjbzhLLTlpaFhYYjEtMzJYLVhxQXM2TjZmM2dR0gGTAUFVX3lxTE9aYXU0aXpQQ3pSLTZ2Vlh1akQ0Y3F6djJLT3RrQXI0MmpnU3JqQ0p4N2pGSFU4Vk1lcFRKd2pXY2N6WHBPdXZGT1B6cHptVDZoOWk3bzl3dk51RDE0U2tka2xNZTNTUktaREpVTXluQjdiQTF0dnZUelR4NzhpSG9mbk80R1V4dzNnYjN2eHphdXQ3RQ?oc=5",
+      "title": "Federal judge blocks execution of Fort Hood shooter Nidal Hasan - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemhZdU9NRndESWk2aW9FVmVRQkRGWjJXM3dxc1FnelRwdDdjem90blE2a2hvQl93dF9GUm16bGpEenVlYldGTXE2M2I5M3J4M3Z1NndzU2p1b2tVRFBhcnkyOEJNRXVXOG0tRXBON1pyb0poSUVZaW0yMDA4YWFjTXR1N3RIV0JIbjRxVFJhNF9PYk5GZ3hiQ3ZhY9IBoAFBVV95cUxPaHNJWkc5QUk5aEJYXzF2MFM3YmF1ZGZFcU42d3JxYzNTaDVHLWpUTkx3N0Z1WnBsUW1CNVdtbWZwVWk5REZPeEU1NE1ZaHVBOTF1dDNMUDFSNGNCcTV2Ukh6cWpBS3pIcGJKdFNJaVJSYUtrdEVQWDV3aW5hT2M3VHoxWmdiWVMtX2JQWUc4cGo3X2g5cUdCRFY2d3d3WktX?oc=5",
+      "title": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan - CNBC"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVFUS1FwM05BVnBmV2RLa2VWUXpwQmhZcVczbXEwSmt1NFAtenQybTM4R21vd1FPVm9RcVZXY2gzanRyTk5hckEzSFdXMzRkdktmSG1PRHcyNHJPYUNBS1JyaGRFN0h5ZEFvdGVWaWZDN1dodlRSeFVGVjNrUENVWGVySHprclVa?oc=5",
+      "title": "Judge temporarily halts Fort Hood gunman's execution by firing squad - CBS News"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU2RHdy1faGFQX0thbkMwOEM4QWhaRzlzTWFYT2pqdHNOT1I5czNyUGstR2tGV2s4ZTJfVHZLVkhZSkkzb01IbGkxM1B1T2V2MHNaS244eEV4cjVrTF9VcXA3dUpLcmhBRGhhUExocFlodHpRMnQxaVBGWW9FLUh3TExOdzJLeV9NSmt2UnpSa1ZycVE4R0sxcU1IMTB6YU5ZbHFnUm5xNjRsYjE2M2o4YXZwdVlLRnpLaWc?oc=5",
+      "title": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution - NPR"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlp4T3FxTG9rUFNPR0FzTXVUNFFWTkpwRzduR1VhNUJUZzNjSWJPalFqZ0F3WVhYRGxQV3ZCZkx4d3JnNjE0aUVCZkhXeTB2Z2FlZlNIbGd2dW55d1lxOE4tVjBrZElsNFZIVDVlVGxyaEtsYV83WEVwUnpSeFM5dkJwSjhEbGFpMk1vV3dsM2RTSEEzanBqVHpOWU9uZHhXY0o0ckpTSEZUZw?oc=5",
+      "title": "Judge pauses Fort Hood shooter\u2019s execution by firing squad - CNN"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHBwajNlNGpwbVpQczBaMTVXUDBScFJJNFlIdk41MHVOMjZZRG0yQ3lIcmRYN2g0UnVpYWlCay1Jcjlld2ZzMHY3blNxOFg3aW9VVGpRUm1TQU5nZXFxNV9EM2FRVE04S2ZGT09oaWFOdUs5WHVfQTJwZUxJd0tCdmkzLXpCYnRrbmpaWnVpaVNyakZja25DLXJnMmpCUjFhaVB0REU1b2ZHX2oyLWtGOGw0amNFZWtBNHpHMmxR?oc=5",
+      "title": "Trump admin. appeals judge's ruling to pause the execution of Fort Hood shooter - NBC News"
+    }
+  ]
+}
