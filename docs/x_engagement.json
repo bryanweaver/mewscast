@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-01T11:17:39.922757+00:00",
+  "last_updated": "2026-12-02T17:54:57.863583+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2127759768680849573",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-01T13:40:35.850155+00:00",
+      "created_at": "2026-12-01T13:40:35+00:00",
+      "topic": "Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding - The New York Times",
+      "dossier_id": "2026-12-01-live-updates-rain-pounds-61c2452264",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 212
+    },
     {
       "x_tweet_id": "2127672163452760368",
       "post_type": "REPORT",
@@ -14,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 13
+      "impressions": 14
     },
     {
       "x_tweet_id": "2127615585609547807",
@@ -66,7 +79,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 12
+      "impressions": 13
     },
     {
       "x_tweet_id": "2126812553493848103",
@@ -118,7 +131,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 26
+      "impressions": 27
     },
     {
       "x_tweet_id": "2126198052302000530",
@@ -222,7 +235,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 9
+      "impressions": 10
     },
     {
       "x_tweet_id": "2125137015511363640",
@@ -235,7 +248,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 30
+      "impressions": 31
     },
     {
       "x_tweet_id": "2125068702236246022",
@@ -431,71 +444,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 17
-    },
-    {
-      "x_tweet_id": "2122926342144700722",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-18T05:34:17.059988+00:00",
-      "created_at": "2026-11-18T05:34:16+00:00",
-      "topic": "Democrat Mary Peltola wins US Senate race in Alaska, beating incumbent Republican Dan Sullivan - AP News",
-      "dossier_id": "2026-11-18-democrat-mary-peltola-wins-0034f46fe1",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 32
-    },
-    {
-      "x_tweet_id": "2122841633024598344",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-17T23:57:41.128504+00:00",
-      "created_at": "2026-11-17T23:57:40+00:00",
-      "topic": "Trump says US taking 'very seriously' any Iranian plot against Washington - BBC",
-      "dossier_id": "2026-11-17-trump-says-us-taking-2d983ba239",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 29
-    },
-    {
-      "x_tweet_id": "2122810990257406386",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-17T21:55:55.108510+00:00",
-      "created_at": "2026-11-17T21:55:54+00:00",
-      "topic": "NSA's classified internal network goes down, sources say - CBS News",
-      "dossier_id": "2026-11-17-nsa-s-classified-internal-35f8bdf16a",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 22
     }
   ],
   "averages": {
-    "REPORT": {
-      "count": 32,
-      "likes": 0.12,
-      "reposts": 0.03,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 29.53
-    },
     "BULLETIN": {
-      "count": 4,
+      "count": 5,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 8.25
+      "impressions": 49.0
     },
-    "ALL": {
-      "count": 36,
-      "likes": 0.11,
+    "REPORT": {
+      "count": 29,
+      "likes": 0.1,
       "reposts": 0.03,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 27.17
+      "impressions": 29.9
+    },
+    "ALL": {
+      "count": 34,
+      "likes": 0.09,
+      "reposts": 0.03,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 32.71
     }
   }
 }
