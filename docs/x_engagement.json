@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-02T17:54:57.863583+00:00",
+  "last_updated": "2026-12-03T21:53:15.064726+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2128565075485073585",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-03T19:00:36.031737+00:00",
+      "created_at": "2026-12-03T19:00:35+00:00",
+      "topic": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food - NPR",
+      "dossier_id": "2026-12-03-trump-administration-proposes-new-97fff7a88d",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 2
+    },
+    {
+      "x_tweet_id": "2128520468705538254",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-03T16:03:20.870753+00:00",
+      "created_at": "2026-12-03T16:03:20+00:00",
+      "topic": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings - BBC",
+      "dossier_id": "2026-12-03-us-supreme-court-divided-473ccb73e2",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 25
+    },
     {
       "x_tweet_id": "2127759768680849573",
       "post_type": "BULLETIN",
@@ -14,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 212
+      "impressions": 213
     },
     {
       "x_tweet_id": "2127672163452760368",
@@ -392,84 +418,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 12
-    },
-    {
-      "x_tweet_id": "2123533149212672330",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-19T21:45:31.220500+00:00",
-      "created_at": "2026-11-19T21:45:30+00:00",
-      "topic": "Myanmar committed genocide against Rohingya minority, top UN court rules - BBC",
-      "dossier_id": "2026-11-19-myanmar-committed-genocide-against-4dff363743",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 5
-    },
-    {
-      "x_tweet_id": "2123288248797495514",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-19T05:32:22.388355+00:00",
-      "created_at": "2026-11-19T05:32:21+00:00",
-      "topic": "Trump, Xi and Putin set to hold historic meeting on Apec sidelines - BBC",
-      "dossier_id": "2026-11-19-trump-xi-and-putin-1ad5bb03ce",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 29
-    },
-    {
-      "x_tweet_id": "2123197219335499809",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-18T23:30:39.336776+00:00",
-      "created_at": "2026-11-18T23:30:38+00:00",
-      "topic": "Republican Senator Cornyn blocks Trump judicial nominee in Texas - Reuters",
-      "dossier_id": "2026-11-18-republican-senator-cornyn-blocks-9b8fc58f96",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 24
-    },
-    {
-      "x_tweet_id": "2123167997984702614",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-18T21:34:32.280010+00:00",
-      "created_at": "2026-11-18T21:34:31+00:00",
-      "topic": "Democrat Hakeem Jeffries nominated to be first Black speaker of House next year - The Washington Post",
-      "dossier_id": "2026-11-18-democrat-hakeem-jeffries-nominated-20e3a67fd2",
-      "likes": 1,
-      "reposts": 1,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 17
     }
   ],
   "averages": {
-    "BULLETIN": {
-      "count": 5,
-      "likes": 0.0,
+    "REPORT": {
+      "count": 26,
+      "likes": 0.08,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 49.0
+      "impressions": 30.54
     },
-    "REPORT": {
-      "count": 29,
-      "likes": 0.1,
-      "reposts": 0.03,
+    "BULLETIN": {
+      "count": 6,
+      "likes": 0.17,
+      "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 29.9
+      "impressions": 45.17
     },
     "ALL": {
-      "count": 34,
+      "count": 32,
       "likes": 0.09,
-      "reposts": 0.03,
+      "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 32.71
+      "impressions": 33.28
     }
   }
 }
