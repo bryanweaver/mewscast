@@ -1,0 +1,112 @@
+{
+  "story_id": "2026-12-03-trump-administration-proposes-new-97fff7a88d",
+  "headline_seed": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food - NPR",
+  "brief": {
+    "story_id": "2026-12-03-trump-administration-proposes-new-97fff7a88d",
+    "consensus_facts": [
+      "On Wednesday, Dec. 2, 2026, top Trump administration officials proposed new federal school lunch rules and the government's first proposed definition of ultraprocessed food at a briefing at USDA headquarters in Washington.",
+      "HHS Secretary Robert F. Kennedy Jr. and Agriculture Secretary Brooke Rollins jointly announced the two moves.",
+      "The proposed school meal changes would require more protein for breakfast and lunch, cap sugar levels, require more whole grains, and ban/prohibit artificial sweeteners.",
+      "Kennedy said the ultraprocessed food definition is currently for research purposes only and does not state that ultraprocessed foods are 'harmful to human health.'",
+      "The proposed ultraprocessed food definition applies to foods containing artificial colors, sweeteners and preservatives that alter flavor, texture and sweetness, with carve-outs including infant formula and foods meeting the federal definition of 'healthy.'",
+      "The changes will be implemented through rulemaking with a 30-day public comment period before finalization.",
+      "Kennedy framed both moves as part of his 'Make America Healthy Again' agenda targeting childhood obesity, ultraprocessed foods, and chronic disease.",
+      "Rollins said, 'The single most impactful thing we can do is put more real food on school breakfast and lunch trays.'",
+      "Kennedy said, 'The scientific evidence compels us to improve school meals now,' and that the definition will give scientists a common way to classify foods.",
+      "Last year the administration ended two pandemic-era programs that provided more than $1 billion for schools and food banks to buy food from local farmers and producers.",
+      "Roughly 5.5 million people have lost SNAP benefits over the past year, and SNAP cuts have reduced access to free school meals for some students.",
+      "The administration previously overturned Obama-era limits on higher-fat milk, returning whole milk to school lunches.",
+      "Diane Pratt-Heavner of the School Nutrition Association said the protein mandate could be costly due to refrigeration and preparation needs, and that reformulation by food companies may raise prices; she said USDA's own research shows meal programs are already underfunded.",
+      "Scientists have linked ultraprocessed foods to diabetes, heart disease and other chronic health problems, and such foods are made with industrial machines and ingredients not found in home kitchens.",
+      "Ultraprocessed foods make up roughly 60% or more of the typical US diet / children's caloric intake."
+    ],
+    "disagreements": [
+      {
+        "topic": "Scientific/expert reaction to the definition",
+        "positions": {
+          "NPR": "Quotes nutritionist Marion Nestle calling the definition a 'we need more research delaying tactic' that omits industrial processing and added sugars, framing it skeptically.",
+          "CBS News": "Quotes Dr. Dariush Mozaffarian of Tufts calling the definition a 'landmark moment' that 'first and foremost provides clarity,' framing it positively.",
+          "CNBC": "Emphasizes food industry criticism (Consumer Brands Association) that the definition lacks credible scientific basis and would raise grocery costs."
+        }
+      },
+      {
+        "topic": "Share of food supply / diet captured by the definition",
+        "positions": {
+          "CNBC": "Industry group says the definition captures more than 70% of the nation's food supply; Kennedy said it affects almost 70% of grocery-store food.",
+          "CBS News": "States ultraprocessed foods make up 60% of the typical US diet and more than 60% of children's caloric intake.",
+          "Los Angeles Times": "Does not quantify the share of the food supply captured."
+        }
+      },
+      {
+        "topic": "Deep-fried foods",
+        "positions": {
+          "NPR": "Explicitly reports the changes include elimination of deep-fried foods.",
+          "Los Angeles Times": "Explicitly reports a ban on deep-fried foods.",
+          "CBS News": "Does not mention deep-fried foods; instead emphasizes buying more locally sourced food and nutrient-dense meals."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "NPR": "Runs the AP wire copy. Leads on the policy mechanics (cut sugar, boost protein, define ultraprocessed food) then pivots heavily to cost and funding strain on school nutrition programs, SNAP cuts, and skeptical expert Marion Nestle calling it a 'delaying tactic.' Frames the announcement as potentially hollow or under-resourced.",
+      "NBC News": "Headline-only in dossier ('Trump administration announces new rules for school lunches'). No body text retrievable; cannot assess framing beyond a neutral announcement label.",
+      "CBS News (headline-only entry, Article 3)": "Headline-only explainer framing ('Here's what that means'). Body text was navigation boilerplate only; no substantive content to analyze.",
+      "The New York Times": "Headline-only in dossier ('How the Trump Administration's Plans Could Shake Up School Meals'). The 'Shake Up' framing suggests a disruption/impact angle, but no body text is available to confirm.",
+      "CNBC": "Frames the story primarily through the business and food-industry lens. Leads with the first-ever definition as 'another challenge for the packaged food industry,' foregrounds Consumer Brands Association criticism, lost sales, relabeling costs ($3.2B FDA estimate), and White House pushback that stalled Kennedy's agenda. Also uniquely notes 80% public support for labeling and that youth ultraprocessed consumption has fallen slightly.",
+      "CBS News (Article 6)": "CBS/AP copy. Leads on forced changes to school lunches, adds White House statistics (9 billion meals/year), CDC obesity figures (1 in 5 children today vs. 1 in 20 in 1970), and the 5,000+ public comments from a July 2025 request. Balances a positive expert (Mozaffarian, 'landmark moment') against the note that experts disagree on root causes. Includes Trump's May SNAP claim countered by anti-hunger experts.",
+      "Los Angeles Times": "Uniquely frames the federal move as 'echoing California,' emphasizing that California already passed laws to phase out ultraprocessed foods by 2029 and to ban Flamin' Hot Cheetos/synthetic dyes, and that LAUSD led on banning soda and junk food. Positions the federal action as catching up to state-level leadership."
+    },
+    "primary_source_alignment": [
+      "No primary source document (the proposed rule text, HHS/USDA press releases, or the ultraprocessed food definition itself) was provided in the dossier.",
+      "Multiple outlets quote an HHS press release stating the proposal does not call ultraprocessed foods 'harmful to human health' and that 'nutritional value is not determined by processing alone,' but the release itself was not available for direct verification."
+    ],
+    "missing_context": [
+      "No primary source documents were located, so the exact proposed sugar caps, protein thresholds, and the full text of the ultraprocessed food definition could not be independently verified against the underlying rule.",
+      "Four of the seven dossier entries (NBC News, one CBS News explainer, and The New York Times) are headline-only with no retrievable body text; consensus here is built from the three full-text outlets (NPR, CNBC, CBS News Article 6) plus the LA Times.",
+      "No outlet provides a detailed accounting of how much new federal funding, if any, would accompany the mandates despite the School Nutrition Association warning that programs are already running deficits.",
+      "Outlets do not reconcile the apparent tension between tougher nutrition mandates and simultaneous administration cuts to SNAP and local-food purchasing programs.",
+      "The specific numeric sugar caps and protein serving requirements in the proposed rule are not stated in any full-text article.",
+      "CNBC notes Kennedy missed a self-imposed April deadline for the definition and that the White House previously stalled his food agenda, but other outlets omit this timeline context.",
+      "No outlet details enforcement mechanisms or the timeline for when school meal changes would take effect after rulemaking."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three full-text outlets plus the LA Times reported the same event but with materially different emphasis \u2014 NPR and CNBC foreground skepticism and industry/funding concerns, CBS foregrounds a 'landmark' expert and health stats, and the LA Times frames it as the feds echoing California \u2014 making this a coverage-divergence story rather than a straight REPORT. Confidence is tempered by the absence of any primary source and four headline-only entries.",
+    "confidence": 0.68
+  },
+  "articles": [
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX2dMOUd5amhLdFBPN0t3eEZpdVNxYnBIQkZiQm41UGVDbGhNcEtpSVY0ZDBPSF9UQmlrck9iM19JdmcyaVVRSlhsY0o0dG0zRGhjTFA0djVNZFFtRjRFRVF2Yzd3VXdwX2EwUGwzaGtMczFYYm1GcTJNNWswTjJzY1ZsWlBHVHFuRnlEUGg4SGhZTDdQYWhpUnFhRGlQdFgtNHVyTWdsYnZjMUpaZXV4OGJKd01aMmFwRHBLbVozQ181NTBrY0xMYjR6dEl2NmwwdVpv?oc=5",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food - NPR"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3NxcjBlUGNhTGpvTFVhRk1INUZEMUJwYzdRWTNpWXJReENic3RxclpkelRRZW5TdGVYU3NReDNEdnNUSXRLZkxuclhYWi02VUFnNk9qczZvM1VuUGd4S3B1OVc0dlhfOWt6SlZCZkl4bU1QSWFIeFZDVXp2bThXMlBNc2dhRm44aVdxS2VBR0ZEcEVZaUdUS0kwQmppd2NwS09qMk1aTGZra2xnTnc?oc=5",
+      "title": "Trump administration announces new rules for school lunches - NBC News"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazBCNm9feFRYM1U0cTB4RDRZcmRpMXo0MHRPcUd3cFZqRGJYMnpQdUpjRkJyU05Ed1V3cFozaWNsNEN4dnZqcExRNTNWVkR4c2VqWS1XazRvZ1dNUjRGc2JUUVJoZHM1a1lWS3IyTUxVbFoyenZrX1FGM0dKbWVjXzJ6dTNHWkZ1U2ZVZE16ZUNOY250SzJGUGI1Tjd0XzByU2JSRmRjWEJUcDNydmNDRC16WXpzU3pSLUE?oc=5",
+      "title": "The Trump administration is calling for changes to school lunches. Here's what that means. - CBS News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUszVFNhLUhCWHZTb2FtVFZCMHVzeTFBV2NrTFVkdndscWhNeUVGbTJuaTU3ZG1KeGk0aC1BYVV1b0tXV2o0SDZVSDhNeDN0QmJrVzdHOUgtZFktZ2dQVE5FcVR5Rnp4UGsxdFh0bTF0dkRHZ3lDVTBKd0hDUTRoMmF6VUN1NTRMR0JaS2MwNTJtZ245?oc=5",
+      "title": "How the Trump Administration\u2019s Plans Could Shake Up School Meals - The New York Times"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3NrenRjV2JmX2pWekxSOVJhMGpsaGtXLXNTSC0yU2VKRDUxTmcyUXlKcU9veVZJc1plWkdGZjlIM0J5R0tRSWwwcXZKTnVjRWpBUi1SWkIxc1lFeG1XOE45VkdzdGtkek5rMDBVc0pIUlBhSU1jZ2tQbWJIa3hsaFlB0gGHAUFVX3lxTFBsMmk3akZMV3AwRkVzZmVCQ2ZGLXpFa2Zma1I1YjlrOUhwN3JTN2ZDU3RIaXJZV3cwTXRFc1NyWm5JRWM5dHlsamdvVW1DYTNrVHVmbUFucW1NdVZIaUJvQlNSX2ZremkyOUlBTUk5RXVOQWRXMVZsZUM1MDZSWWhEZ0RhanU2QQ?oc=5",
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules - CNBC"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnhFaUFkaDZpcl9HeFhqOFhXMTBUZ0RobTlFaUFObk9jWkRNZjRvd0Y2S05NeC1lX0VINVdhS1A3UGpsODRCOVZSMUVtZ3BtaS1fLVAwYmFvNzh1VVdOUEt2UktuNWdjeWxvcXZRRjJYOGxaaEF1cGtxTkhZR0tzZXhrUU5QZw?oc=5",
+      "title": "Trump administration's proposed school lunch rules would cut sugar, boost protein - CBS News"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGdwc1paV2dhRG9wWWlvVFlDZm5xMk1tVFhEOUNBVWVGM2dfWDdIcjZETnpFanBYY1pwQ2RmWFdvaTR2RmhPaUNXaUFuYllEMHpaajNBNTR2eUx5Y01jLU9zWWFZV0tERnJ2QWc4ZlI2NzQxSVdlQW42QnlUWXlMX1FZTTQ3dkVDRHF1VlNMOFcyMTZiSGhWZjYtcXBkeHFIYnJFTVpaZkhCb2YxZEZhOElZaUM1SlhkRUUzMVNVaDRsQzg?oc=5",
+      "title": "Trump administration echoes California with new school lunch and ultraprocessed food rules - Los Angeles Times"
+    }
+  ]
+}
