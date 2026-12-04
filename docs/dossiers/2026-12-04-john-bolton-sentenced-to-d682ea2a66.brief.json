@@ -1,0 +1,115 @@
+{
+  "story_id": "2026-12-04-john-bolton-sentenced-to-d682ea2a66",
+  "headline_seed": "John Bolton sentenced to 6 months in prison over sharing classified materials - NPR",
+  "brief": {
+    "story_id": "2026-12-04-john-bolton-sentenced-to-d682ea2a66",
+    "consensus_facts": [
+      "John Bolton, former national security adviser during Donald Trump's first term, was sentenced to six months in prison on Friday, December 4, 2026.",
+      "Bolton pleaded guilty in June to one count of illegally retaining classified/national defense information.",
+      "The sentence was handed down by U.S. District Judge Theodore Chuang in Greenbelt, Maryland.",
+      "Judge Chuang stated that Bolton 'absolutely should have known better' than to mishandle classified information.",
+      "Chuang said, 'We cannot have two sets of rules, one for high-ranking officials... in Washington, D.C., and one for everyone else.'",
+      "Bolton agreed to pay a fine of $2.25 million as part of his plea agreement.",
+      "Prosecutors sought a five-year (60-month) prison sentence; Bolton's attorneys asked for probation.",
+      "Bolton was ordered to self-surrender for imprisonment on February 8, 2027, and remains free until that date.",
+      "Bolton is 78 years old.",
+      "The charges stemmed from Bolton sharing diary-style notes about his White House work containing classified information with his wife and daughter via non-governmental accounts for use in a book.",
+      "Bolton was originally indicted (in 2025) on 18 counts related to retaining or transmitting classified/national defense information.",
+      "An actor/hacker linked to Iran breached one of Bolton's personal email accounts after he left the Trump administration.",
+      "Bolton expressed remorse to the court, saying he 'erred seriously and mishandled classified information' and that he was 'sorry.'",
+      "Bolton authored the 2020 book 'The Room Where It Happened,' which painted an unflattering portrait of Trump, after the Justice Department unsuccessfully sued to block its release.",
+      "As part of the plea deal, Bolton agreed to forfeit his federal pension/retirement pay, submit to a debriefing with intelligence officials, and perform up to 100 hours of community service."
+    ],
+    "disagreements": [
+      {
+        "topic": "Time span of the alleged sharing of information",
+        "positions": {
+          "CBS News": "States Bolton shared information with two relatives over a seven-year span; specifies April 2018 to August 2025 and 'more than 1,000 pages.'",
+          "ABC News": "Describes 'hundreds of pages of diary-style notes' without a specific multi-year date range in the body."
+        }
+      },
+      {
+        "topic": "Breakdown of the 18 original counts",
+        "positions": {
+          "CBS News": "Specifies eight counts of transmitting national defense information and 10 counts of retaining national defense information.",
+          "ABC News": "States 18 counts of either retaining or disseminating classified information without the specific 8/10 split."
+        }
+      },
+      {
+        "topic": "Trump's reaction to the sentencing",
+        "positions": {
+          "BBC News": "Reports Trump called Bolton a 'total sleazebag' on Truth Social after Friday's sentencing, adding 'He did not serve our Country well.'",
+          "CBS News": "Notes Trump previously called Bolton a 'low-life' earlier this year but the body does not quote a same-day reaction to the sentence.",
+          "ABC News": "Published before sentencing; cites Trump's earlier reaction to the guilty plea, calling Bolton a 'terrible person' and 'Hopefully, he will be dealt with harshly!'"
+        }
+      },
+      {
+        "topic": "Judge's characterization of Bolton's overall service",
+        "positions": {
+          "BBC News": "Quotes judge saying the sentence was for 'a serious mistake in the broader context of otherwise honourable service.'",
+          "CBS News": "Quotes judge saying 'This was a serious mistake in the context of an otherwise law-abiding life of service.'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "The New York Times": "Entry is a Google News RSS link roundup (headline aggregation only), not retrievable body text. Headline frames the event neutrally as 'Is Sentenced to 6 Months for Mishandling Classified Information.' The aggregated list shows uniform wire framing across many outlets (Yahoo, AP, Reuters, NPR, NBC, Boston Globe) all leading with the six-month figure and 'mishandling classified.'",
+      "BBC News": "Full body text. Leads with 'jailed' and frames Bolton as 'Trump-ally-turned-critic.' Emphasizes Bolton's emotional courtroom contrition (voice breaking, 'deep regret') and leans into the hypocrisy angle \u2014 foregrounds prosecutors opening with Bolton's own past criticism of Hillary Clinton's email server and Pete Hegseth's Signal chat. Prominently includes Trump's 'total sleazebag' Truth Social reaction and defense lawyer Abbe Lowell's statement. Provides the fullest backstory on the book lawsuit.",
+      "Politico": "Headline-only; no retrievable body text. Headline frames it plainly: 'gets 6 months in prison for classified information breaches.'",
+      "USA Today": "Headline-only; no retrievable body text. Headline frames it as 'six-month prison sentence for classified info crime' \u2014 note the word 'crime.'",
+      "CBS News": "Full body text (Article 5) is the most detailed and document-heavy. Leads on 'retaining classified info for a book,' emphasizing the book motive. Surfaces the most granular indictment detail: 1,000+ pages, April 2018\u2013August 2025, AOL/Google email use, the Iran hack, and the menacing 2021 email ('I do not think you would be interested in the FBI being aware...'). Quotes DOJ lawyer Thomas Sullivan heavily ('in a class by himself,' 'rules matter') and defense's 'careless, negligent, perhaps even wreckless' framing. Notes Mike Pence submitted a support letter. A second CBS entry (Article 7) is navigation boilerplate with no substance.",
+      "ABC News": "Full body text (Article 6), bylined to The Associated Press and published pre-sentencing (5:03 AM). Framed around the anticipated sentencing and the competing asks: prosecutors' five-year recommendation vs. defense probation request. Emphasizes the national-security-threat framing via prosecutor quotes ('placed our nation's most sensitive secrets directly in the hands of a significant geopolitical adversary') and defense's 'patriotic public servant' and 'first-ever classified information prosecution for keeping a private diary' arguments. Includes the 'None of which we talk about!!!' / 'Shhhhh' exchange and Bolton's long career arc from Reagan onward."
+    },
+    "primary_source_alignment": [
+      "No primary source (sentencing transcript, court docket, DOJ sentencing memo, or plea agreement) was located for this story. All factual claims rest on outlet reporting, and the two AP-derived accounts (ABC News, and the aggregated AP headline under Article 1) share a common wire origin, meaning some apparent corroboration traces to a single wire service rather than independent reporting."
+    ],
+    "missing_context": [
+      "Only three dossier entries contain substantive full body text (BBC News, CBS News Article 5, and ABC News Article 6). ABC's article is AP-bylined and was published before the sentence was handed down, so for the actual six-month outcome the independent full-text confirmation is effectively BBC plus CBS plus the AP wire; several outlets (NYT, AP, Reuters, NPR, NBC, Yahoo, Boston Globe, Politico, USA Today) appear in the dossier only as headlines or aggregated links.",
+      "No outlet in the dossier explains why the judge imposed six months when prosecutors sought five years and the defense sought probation \u2014 the specific sentencing-guidelines reasoning beyond the quoted remarks is not detailed.",
+      "No outlet clarifies whether Bolton intends to or can still withdraw his guilty plea; ABC noted he could withdraw it only if the judge exceeded five years, which did not occur, but no outlet confirms the plea now stands as final.",
+      "No outlet quantifies the actual national security damage, if any, resulting from the Iran-linked email breach \u2014 reports relay the prosecution's assertion but offer no independent assessment of harm.",
+      "The six-month prison term plus supervised release is referenced in the CBS headline but the terms/length of supervised release are not spelled out in any retrievable body text.",
+      "No outlet provides the defense's or any independent legal analyst's view on how this sentence compares to prior classified-information cases, despite CNN's headline (in the Article 1 aggregation) promising a 'break down' of the 'unusual' sentence \u2014 that analysis is not retrievable in the dossier.",
+      "No instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets reported the same sentencing event but with materially different emphasis \u2014 BBC foregrounds the hypocrisy angle and Trump's reaction, CBS the document-level indictment detail, and ABC the pre-sentencing prosecutor-vs-defense framing \u2014 making a coverage-comparison post more honest than a flat REPORT, especially since several outlets appear only as headlines and some corroboration traces to a single AP wire.",
+    "confidence": 0.78
+  },
+  "articles": [
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5",
+      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information - The New York Times"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54WmF4elQyeDJyZ2JfY2psMmJIT1N4Yk01WU5VQklDcGNWaW1iREhPM2k3dklIQUxHa01VWUk3WjFZemt0allURXFqMUF5SGVuRjBQTWFXYlJ0SjQ?oc=5",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material - BBC"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1V3THFKMTEzc1J6cENxZm5VSzlkX2QyZ1pRRHFTeElxZkhKb1hlaWlNQ0ktRzlDT2lRRFMtQU1hREVFSHNrQ0FaUGUxMWhPX2t4SjVzb1EzQXFPdEFwYm14Wk9UVWZtcDhnQTg1MTRFb2dMQWlqVVpZUVJBbHZoQUpxVTlWbnhXS09DMA?oc=5",
+      "title": "John Bolton gets 6 months in prison for classified information breaches - Politico"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzR1NDFVaFZMQmJpYUhrZWNOeWhxUkV1UDA1cmV1VXNBZ08wOE5QalpPVVpMZjJyZlpia0UxZml5djhPbjFDWTFYdldiVUM3dEdGXy1aQ1NjZ3FkajlzWVBjaXR6YWZsQ3FibUhFQzBNZzhOOUlidkR0bEZSdGU5WFZRVFk5Y1JMcE8yTHRsV2o5a1E2Tm1LcHJQU2RyTFp3RGp6TXVuRTdNVkl6RnBsRXpwMFFVd2lQclNhWXh4OTc3MlBPSkNB?oc=5",
+      "title": "John Bolton gets six-month prison sentence for classified info crime - USA Today"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjAxc0tkbWhyUEp2WjFUR3V3MVIxcVF1TkVnZm0zYkZKVllzN0xaYVBsbHZ1Slpoejk5bWRUb0FsaXd5dXVZQnJUUjF2VEI2SWJKSFZQOHE3ZkxjUzJRTXg3dHBIYTFpVUs3TXVZSmxsX2J5S2FZSVg5WDJBZmM1MGJ2QWZ3LTV2dHpncFZzaw?oc=5",
+      "title": "John Bolton sentenced to 6 months in prison and supervised release for retaining classified info for a book - CBS News"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXo3dFVERkV1T1YzMkp5T0hicm1SanNOMGNrUlVlUmthektFSFQxVkZiWGJJODF5bkw4Y2N6YXRJVHR2aWFYY1B5d0JSQkJOekRvWEhIQkk4N3lLMHJkSUVSaWtMUi12dVg3WWR0UjV0NEV6QWdyaVBITUNuWVRIMkctLW8xV2FMVGxSTDNzYUlWQUdFNC12bE9WRERVcWlhQXFmbUJ3ZnVpNm1HZGE4TDZn0gG3AUFVX3lxTFBtYlpHWUlFd3FWWXVNMWc1Nm1aNUtIdTNCQldnZW03SHh1QUI4ektXZllMQkllTTJDYkFFSDM5ZkZRcDVaVFhyc25FOWZaNkI0bzg5NWJwX1NsVm02TmVLOERUaVk1ekNlZ2hxZ1NLajFHZ3VxcHJFMGx4QWYwajQtcEt3amxFLUJaSzNsVEVOZ1NaTGEzMl9xMzFEOVdEczR4MkhGYkZFLWhWT3pOeWxwaUVfX2ItZw?oc=5",
+      "title": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlpzMTlGRDdtODg3cDc1VDFvcWZPdGVzWjZZWjU0bm01d3lET2RsUlFid2g3al95Ulh0UHNCdUdLcTVFeHd2X0tiSzdVeFRKZHM0N0JxZlZIU3k2VldMTGJ4ckJHUUVaYWpaamFqOGtXVnBBOWZMRDRINXE4QmRwNllSbmtWWmc5NG5VMHBWTmVQbnluQmdZZEg2QkJHVTU5WmpKbW9TS1VvbWVLMGdvblJvZXdETXR0SGh5TzNJZW4?oc=5",
+      "title": "Ex-Trump adviser John Bolton sentenced to 6 months in prison for mishandling classified docs - CBS News"
+    }
+  ]
+}
