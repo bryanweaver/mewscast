@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-03T21:53:15.064726+00:00",
+  "last_updated": "2026-12-04T11:20:08.569954+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2128629878941426168",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-03T23:18:06.258267+00:00",
+      "created_at": "2026-12-03T23:18:05+00:00",
+      "topic": "Supreme Court rules against parent challenging state vaccine laws on religious grounds - NPR",
+      "dossier_id": "2026-12-03-supreme-court-rules-against-ed67a4bf70",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 30
+    },
     {
       "x_tweet_id": "2128565075485073585",
       "post_type": "REPORT",
@@ -14,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 2
+      "impressions": 3
     },
     {
       "x_tweet_id": "2128520468705538254",
@@ -40,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 213
+      "impressions": 214
     },
     {
       "x_tweet_id": "2127672163452760368",
@@ -92,7 +105,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 35
+      "impressions": 36
     },
     {
       "x_tweet_id": "2127152624675737853",
@@ -392,42 +405,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 14
-    },
-    {
-      "x_tweet_id": "2123647265462206862",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-20T05:18:58.532681+00:00",
-      "created_at": "2026-11-20T05:18:58+00:00",
-      "topic": "Senate passes landmark permitting deal - Politico",
-      "dossier_id": "2026-11-20-senate-passes-landmark-permitting-84839c604f",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 4
-    },
-    {
-      "x_tweet_id": "2123562707324719469",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-19T23:42:58.310630+00:00",
-      "created_at": "2026-11-19T23:42:57+00:00",
-      "topic": "Senate rejects resolution to block Trump from striking Iran - The Washington Post",
-      "dossier_id": "2026-11-19-senate-rejects-resolution-to-8d09e55dff",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 12
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 26,
+      "count": 25,
       "likes": 0.08,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 30.54
+      "impressions": 32.4
     },
     "BULLETIN": {
       "count": 6,
@@ -435,15 +422,15 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 45.17
+      "impressions": 45.33
     },
     "ALL": {
-      "count": 32,
-      "likes": 0.09,
+      "count": 31,
+      "likes": 0.1,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 33.28
+      "impressions": 34.9
     }
   }
 }
