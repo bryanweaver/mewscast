@@ -1,0 +1,120 @@
+{
+  "story_id": "2026-12-05-trump-says-u-n-0905214849",
+  "headline_seed": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary - NBC News",
+  "brief": {
+    "story_id": "2026-12-05-trump-says-u-n-0905214849",
+    "consensus_facts": [
+      "President Donald Trump named U.N. Ambassador Mike Waltz as the new White House press secretary, announcing it on Truth Social late Friday night.",
+      "Waltz is scheduled to start the role on January 1.",
+      "Trump wrote that Waltz is 'Highly Respected by all, and has done a FANTASTIC job in every capacity.'",
+      "Waltz is the third White House press secretary of Trump's second term.",
+      "The role had been vacant since Katie Zacharia, who succeeded Karoline Leavitt, left after about five days.",
+      "Zacharia faced scrutiny over her professional/legal background and had a widely criticized sole briefing.",
+      "Waltz previously served as Trump's national security adviser but left after roughly four months.",
+      "Waltz's NSA tenure ended after he added a journalist (The Atlantic's editor-in-chief) to a Signal group chat with senior officials discussing military strikes on the Houthis in Yemen.",
+      "The Signal chat included Defense Secretary Pete Hegseth, Vice President JD Vance, Secretary of State Marco Rubio and then-DNI Tulsi Gabbard.",
+      "After the Signal episode, Trump moved Waltz to the position of U.S. ambassador to the United Nations.",
+      "As UN ambassador, Waltz led cuts to the UN budget and feuded in a shouting match with Cuban Foreign Minister Bruno Rodriguez in October.",
+      "Trump said Waltz's replacement at the UN would be announced 'at an appropriate time.'",
+      "Trump wrote that Waltz 'cut BILLIONS of Dollars from the UN's Budget' and 'always put AMERICA FIRST.'",
+      "Waltz is a former three-term congressman from east-central Florida, a Green Beret and army/National Guard veteran.",
+      "Waltz said he was 'honored' by the appointment."
+    ],
+    "disagreements": [
+      {
+        "topic": "Characterization of how Waltz added the journalist to the Signal chat",
+        "positions": {
+          "Al Jazeera English": "Says he was 'ousted' as national security adviser for adding the journalist; describes him as having 'somehow managed' to add a journalist.",
+          "Los Angeles Times": "Says he 'inadvertently' added the journalist and that Trump 'didn't fire Waltz, but moved him to the United Nations.'",
+          "BBC News": "Says he 'mistakenly' added the journalist and quotes Waltz saying 'I take full responsibility. I built the group.'",
+          "Politico": "States flatly that Trump 'ousted' Waltz as national security adviser in May 2025."
+        }
+      },
+      {
+        "topic": "Timing/gap since the post went vacant",
+        "positions": {
+          "BBC News": "Says the announcement came 'seven weeks after Katie Zacharia resigned.'",
+          "Los Angeles Times": "Says Trump has been mostly without a press secretary since late August when Leavitt left, with Zacharia briefly tried out.",
+          "Al Jazeera English": "Says Leavitt resigned in August and Zacharia was fired after less than a week."
+        }
+      },
+      {
+        "topic": "Whether Zacharia resigned or was fired",
+        "positions": {
+          "Al Jazeera English": "Says Zacharia 'was fired after less than a week.'",
+          "BBC News": "Says Zacharia 'resigned after just five days' / 'left the post.'",
+          "Los Angeles Times": "Says she left 'after five days.'"
+        }
+      },
+      {
+        "topic": "Date Waltz was ousted as NSA",
+        "positions": {
+          "Politico": "Specifies May 2025.",
+          "Los Angeles Times": "Says 'last year' without a specific month.",
+          "BBC News": "References 'March last year' for the Signal incident."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "NPR": "This entry is a Google News RSS aggregation list containing only headlines and outlet names (NPR, MS NOW, WBAL-TV, NBC News, Axios, CNN, USA Today, Fox News) with no body text. NPR's own headline foregrounds the Signal journalist controversy ('who added a journalist to a Signal chat'). Axios's headline emphasizes churn ('third White House press secretary this term'). Headline-only; not usable for body-level consensus.",
+      "Al Jazeera English": "Two full articles. Leads on the appointment but heavily foregrounds controversy and foreign-policy stakes: the Signal 'ousting,' the Cuban diplomat shouting match, Venezuela/Maduro, Iran strikes, and UN budget cuts. The second ('Who is Mike Waltz') is an explainer that quotes an outside expert (Richard Gowan, International Crisis Group) calling Waltz 'a very solid US representative,' and details his hawkish views on China, Russia, Gaza, Hezbollah and UNIFIL. Notably folds in a self-referential detail that Waltz was 'pressed over Al Jazeera video' at a hearing.",
+      "Politico": "Shortest, most transactional treatment. Frames the move squarely as 'a significant comeback' for Waltz, specifying Trump 'ousted' him in May 2025. Minimal controversy detail; focuses on the personnel-politics angle.",
+      "CNN": "The retrievable body is largely a CNN video-package roundup dominated by unrelated Nvidia/Jensen Huang and Border Patrol stories; only the opening lines address Waltz, noting the role 'has been vacant since Katie Zacharia... lasted only five days' and crediting Brian Stelter's reporting. Thin on this story specifically.",
+      "Los Angeles Times": "Byline credits AP (Michelle L. Price). Leads on Waltz's 'recovered standing in the president's inner circle' and frames the appointment against a 'critical time' \u2014 incoming Democratic-controlled Congress, oversight/investigations, the 'unpopular war with Iran,' and failed Russia-Ukraine mediation. Uses 'inadvertently' for the Signal incident and emphasizes Trump values someone who can 'aggressively' spar. Includes color from the Reagan National Defense Forum.",
+      "BBC News": "Straight news treatment that foregrounds the Signalgate episode and Zacharia's failed tenure in detail (15-minute briefing, three questions, bar-exam admission). Quotes Waltz's prior accountability statement ('I take full responsibility. I built the group'). Notes it contacted the White House press office for comment. Frames the appointment within State Department/USAID cuts."
+    },
+    "primary_source_alignment": [
+      "No primary source (full Truth Social post text, official White House statement, or transcript) was included in the dossier; alignment cannot be independently verified.",
+      "Trump's quoted Truth Social language ('Highly Respected by all,' 'FANTASTIC job in every capacity,' 'cut BILLIONS of Dollars from the UN's Budget,' 'one of the most prestigious positions, anywhere in the World') is reproduced consistently across Al Jazeera English, Politico, Los Angeles Times and BBC News, suggesting accurate quotation of the announcement."
+    ],
+    "missing_context": [
+      "No outlet reports who will serve as press secretary in the interim before Waltz starts January 1; BBC explicitly notes this is 'unclear.'",
+      "No outlet names Waltz's successor as UN ambassador \u2014 Trump deferred the announcement.",
+      "The dossier contains no direct full-text primary source (the complete Truth Social post or official release); quotes are secondhand through outlets.",
+      "Outlets do not reconcile whether Zacharia 'resigned' or was 'fired,' nor whether Leavitt 'resigned,' 'left,' or was replaced \u2014 accounts vary and none fully document it.",
+      "Little coverage of what qualifications or prior press-office experience Waltz brings to the podium role beyond his TV pundit background and congressional press interactions.",
+      "No outlet provides on-record reaction from the White House Correspondents' Association, press-corps members, or Democratic oversight figures to the appointment.",
+      "The NPR entry (Article 1) is a headline-only Google News aggregation with no retrievable body text and cannot corroborate body-level facts; its presence should not be read as independent NPR reporting of the details."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets with full body text (Al Jazeera English, Los Angeles Times, BBC News, Politico) report the same appointment but diverge materially in framing \u2014 ranging from 'significant comeback' to Signalgate-forward accountability narratives \u2014 and differ on verb choices ('ousted' vs. 'inadvertently'/'mistakenly') and on whether Zacharia resigned or was fired, making this a coverage-comparison story rather than a straight REPORT.",
+    "confidence": 0.8
+  },
+  "articles": [
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWVhGaTZuYnBoeG9NdmdLMlpuOWtSTGI5TzMwOHhVWnBkdWJ0eFZXSnM1b1Z1b2hOT09xRUlkSTZWX3VZRmRZREZ3TWt1enp1RFo3aFlwTm5ad2hkb3pLbzdIWEc2dWlNV1lfbHgwZEtSTHdkMnNkUW5ES0drZklGQU1nZmFKSzdNZTdidnkxSXFIbXk4dFNaWTc2aGVNRFNwMnBJbnVYS1VMOTlBRmdUcGExeE5aQUVZejdlWi1vRVlyWFBCLUpHb04xT3ZkdTNNOExHYg?oc=5",
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary - NPR"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhVQzBWeElGblotUTdZYmc4RC0tWHhZck4wY3U1dGNEZzJwUGpHcU1uNE1HY0lRZ2xMX3FDUEZ5dnlPRmhYVi02TW1lOFl2VzJZWVJJTUprdDMyNnFEV1RYODZSLUkzY09UbnI2QWU2aXRreEhncTNIbDVCeEljR0hla0lTQVRTbjA2LVU3WUprTnVsQmIwc25KYUNoQ3RscmFud2lndFExTUZu0gGyAUFVX3lxTE4zenBZd3VHQmwxSzhOUFVUQkg0dGZ6aHZlb25DTTdrekhHSTFIQWt0S2otOVFQX3Bwb3R6RzNHUDVLRWc4WlBzUGNzZmp6SWowUnJhUm5JSHowQ2MxbUxzTTZpX29IZE9sYzdIZlRVTFJhOTZzbUJTRmNBbVNYbHZuRDRMQkx1NmF5czlVdDFjWjNfNUdPajRRYzU0RTUzYUtXUUloSnMzLUstbW9zRmJLR3c?oc=5",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary - Al Jazeera"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHd6MzFjNTFkOXFPdURRZHEzWFJHSzZ6bkFzRG9Wcy1UQzMtcFQxMFZ0TGxIVDBXQWxDVUwzNnBRa3lEbWhKTnA4djRvY0J3T3E4eU9aeWl1bHFnWVFpSkNsX2RYM0xuN2wtbktDM2xUNHRVUmVSRWhURWtEWC12MjlOLXEySU9NREZ2NmxIWUExM0hkS3gwcg?oc=5",
+      "title": "Waltz to become White House press secretary - Politico"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW9MTlNKRzZwekw4OEFMcVVrZjdQWUdhak5taHRRQldYNEJnaVFrbGpKcE5PMDhnc2w2eTc0ekZQN1NqTTV4MmdwbER2bko3OG5Za2M2NDBHd0lLTngzRVdUZl9wSDZMQmVPYXZnazQxcEZLRHhKY3BqcGxzc2NxV3hnWjVWaWF2VmczcFBSLU1TOXFGSUpCWjMxQVFYa0g0cnEwQWt3TWlqREdWaWtR?oc=5",
+      "title": "Trump names UN ambassador Mike Waltz White House press secretary - CNN"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaGZkeEVCQkhjMHkzLTNmQnI2WkFXdjF3U3FKelU2UFA0OGQ4aGp5N042dmEycVQ2blR4NVpPbmRGd1N6enFVTVlaNHMxcmVIS0hpejJtcHlJUmttSVVldUplT0FPLWxIbGsyQ3EzaUtJMVZ2NHNFazhyWlI2SDVTS0llMkNIbTNfTFJkaHpqdml5Y2pKYjNycWJ2Mmk5ZGhSaktSQjl4OEJQRWM3RkpaTnBQWklYNjJzMDJmbVFjN09ZOXZmdTVzUzA4QQ?oc=5",
+      "title": "Trump picks U.N. Ambassador Mike Waltz, involved in Signal chat controversy, as press secretary - Los Angeles Times"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZR2ZWT2ZnaC0xaFBya216LVBlVmdsVFdTOHdPMWtEbTdXRm96LVVjdFg1akJ1dDJWNXNsdi1WbzlScTVOYkI3NkpmSG9PVGhGUTZGWHF3OS1PQlk?oc=5",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary - BBC"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXYwQnd3TEpuMUN2V3JaZzhVVmRNY01PUjhqazYzcTkwYS1kSkdnR29nWUJIQjc5Ml8yVUk0NVNjY2Z2bFk1S2dHX1lSRm51Q2dtR2ZTM0ZuRnliMDdsdmVsSlFaM2hfREZJeEZ2SlFLVTJlVEFpRWNvcFY2WmUwLXE5eHgzSS1QM1VZdVNNUk1JaER5N016Q3lPNjY1Q2xlTFYzT1NXSdIBrAFBVV95cUxOdkI3dG8wMkpDdVVsZWx2WExtVWpTaktSN1RXenlzODB4elEyRkVVTWVvOE4yOXkwZTk2NUZwNGdFMGtYdlZ6Vi13V3puWDM4WGxXWEtKSG5fX2VDNGMyMkN2WjBGYk5xUXhaMW1PY29uZU9mZVpPQ2dSM3IyVW1Vak5RRm9fTzRCSm9iNGNTaFdUOXNOZTRfTWh6bWtiYnVmdVoxb2lWUzEyS2pX?oc=5",
+      "title": "Who is Mike Waltz, Donald Trump\u2019s new White House press secretary? - Al Jazeera"
+    }
+  ]
+}
