@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-04T11:20:08.569954+00:00",
+  "last_updated": "2026-12-05T03:55:43.605592+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2129003509479858491",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-05T00:02:46.647449+00:00",
+      "created_at": "2026-12-05T00:02:46+00:00",
+      "topic": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions - The New York Times",
+      "dossier_id": "2026-12-04-small-plane-drops-leaflets-3b56514740",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 49
+    },
+    {
+      "x_tweet_id": "2128966931902325032",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-04T21:37:26.055328+00:00",
+      "created_at": "2026-12-04T21:37:25+00:00",
+      "topic": "John Bolton sentenced to 6 months in prison over sharing classified materials - NPR",
+      "dossier_id": "2026-12-04-john-bolton-sentenced-to-d682ea2a66",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 11
+    },
+    {
+      "x_tweet_id": "2128829216481267881",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-04T12:30:12.044644+00:00",
+      "created_at": "2026-12-04T12:30:11+00:00",
+      "topic": "Five staff at Russian nuclear arms research facility killed in unspecified incident - Reuters",
+      "dossier_id": "2026-12-04-five-staff-at-russian-e125944aca",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 40
+    },
     {
       "x_tweet_id": "2128629878941426168",
       "post_type": "REPORT",
@@ -40,7 +79,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 25
+      "impressions": 28
     },
     {
       "x_tweet_id": "2127759768680849573",
@@ -105,7 +144,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 36
+      "impressions": 37
     },
     {
       "x_tweet_id": "2127152624675737853",
@@ -409,12 +448,12 @@
   ],
   "averages": {
     "REPORT": {
-      "count": 25,
-      "likes": 0.08,
+      "count": 28,
+      "likes": 0.07,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 32.4
+      "impressions": 32.54
     },
     "BULLETIN": {
       "count": 6,
@@ -422,15 +461,15 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 45.33
+      "impressions": 45.83
     },
     "ALL": {
-      "count": 31,
-      "likes": 0.1,
+      "count": 34,
+      "likes": 0.09,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 34.9
+      "impressions": 34.88
     }
   }
 }
