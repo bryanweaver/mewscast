@@ -1,0 +1,103 @@
+{
+  "story_id": "2026-12-06-pete-hegseth-told-some-049da17505",
+  "headline_seed": "Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report - The Independent",
+  "brief": {
+    "story_id": "2026-12-06-pete-hegseth-told-some-049da17505",
+    "consensus_facts": [
+      "Nidal Hasan, a former US Army major and psychiatrist, was executed by firing squad at Fort Hood, Texas, and pronounced dead at 1:17 p.m. CST on Saturday, December 5/6, 2026.",
+      "The firing squad consisted of 14 volunteer soldiers, with four firing live ammunition and the remainder firing blanks, plus one officer in charge.",
+      "Hasan killed 13 people and wounded more than 30 (32) others in the November 5, 2009 Fort Hood shooting.",
+      "Hasan said during his 2013 court-martial that he acted to protect Muslims from US military operations in Afghanistan; he was shot during the attack and left paralyzed/using a wheelchair.",
+      "The execution was the first US military execution since 1961 and the first by firing squad since 1945 (World War II).",
+      "Defense Secretary Pete Hegseth initially promised to livestream the execution as a deterrent, but President Trump reversed course on October 15, 2026, cancelling the livestream after criticism from lawmakers, veterans, and religious leaders.",
+      "The US Supreme Court declined to halt the execution on Friday and again rejected an emergency request on Saturday.",
+      "Approximately 55 victims and family members witnessed the execution, and Hasan was strapped/hooded in a chair and did not speak before being shot.",
+      "President Trump called the execution 'an Act of Justice for the 13 beautiful souls who Hasan murdered' in a social media post afterward."
+    ],
+    "disagreements": [
+      {
+        "topic": "Number of soldiers firing blanks vs. live rounds",
+        "positions": {
+          "CBS News": "14-member squad; four firing live ammunition and the rest firing blanks (implying 10 blanks plus one officer in charge, wording ambiguous)",
+          "Al Jazeera English": "14 volunteers; four assigned live ammunition, nine assigned blank rounds, and one officer in charge",
+          "CNN": "14 soldiers \u2014 four live firing members, nine blank firing members, and one officer in charge, including one female"
+        }
+      },
+      {
+        "topic": "Date of last US military firing-squad execution",
+        "positions": {
+          "Al Jazeera English": "November 1945, a soldier shot for wartime desertion",
+          "BBC News": "January 1945, a young US Army deserter put to death during the war's final months",
+          "CBS News": "Does not specify a firing-squad date; notes last military execution by any method was April 1961 (Pvt. John A. Bennett at Fort Leavenworth)"
+        }
+      },
+      {
+        "topic": "Post-livestream plan to distribute footage",
+        "positions": {
+          "CBS News": "Reports (via three anonymous military officials) that soldiers were instructed to film multiple angles of the execution for potential social-media posting by Hegseth and others; an Army official said video was for archival purposes only and witnesses had closed-circuit viewing",
+          "Al Jazeera English / CNN / BBC News": "Do not report the multi-angle filming instructions; treat the livestream as cancelled with no mention of a footage-distribution plan"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in dossier ('What to know about Fort Hood shooter Nidal Hasan's execution'). Explainer framing; no body text available to assess emphasis. Reuters correspondent Phil Stewart is cited by CNN as an eyewitness.",
+      "CBS News": "The only outlet carrying the central 'filming for social media' scoop, attributed to three anonymous military officials and framed as a 'First on CBS' exclusive. Leads on the Pentagon's intent to still make images of Hasan's death public despite the cancelled livestream, situating it within Hegseth's broader pattern of distributing military footage online. Balances the scoop with an Army statement calling the video 'for archival purposes only.' A second CBS entry is a headline-only/navigation-text stub with no reportable content.",
+      "Al Jazeera English": "International framing emphasizing the rarity and historical weight of a US military firing-squad execution. Foregrounds the global and legal controversy \u2014 UN warning that broadcasting would violate international law, bipartisan outcry \u2014 and details the last-minute legal challenges and 'unlawful command influence' argument. Includes Hegseth's blunt social post ('Dead Islamist. Justice.') and Trump's statement.",
+      "USA Today": "Headline-only in dossier ('After failed livestream push, Hegseth steers clear of Hasan execution'). Framing centers on Hegseth distancing himself from the execution after the failed livestream; no body text available to verify.",
+      "CNN": "Human-interest and eyewitness framing. Leads on the execution's conclusion and the 55 witnesses, then devotes extensive space to survivor and victim-family voices (Shoua Her, Alan Carroll, Alonzo Lunsford) describing closure and grief. Quotes Hasan's public defender John G. Baker condemning the erosion of 'the rule of law.' Draws on eyewitness accounts from Reuters' Phil Stewart and Fox News' Lucas Tomlinson.",
+      "BBC News": "Explainer/'who is' framing with an international comparative angle \u2014 noting only Iran and Afghanistan carried out public executions in 2025 (per Amnesty International) and detailing US execution methods and the botched Christa Pike lethal injection. Emphasizes the livestream debate, Army Regulation 190-55 on who may witness, and critics' concern about children viewing footage. Quotes a lawyer calling the event a 'carnival' and 'lynch mob mentality.'"
+    },
+    "primary_source_alignment": [
+      "No primary sources (court filings, the Supreme Court order, Army statements in full, or the filming instructions themselves) were included in the dossier, so no document-level verification is possible.",
+      "The central claim \u2014 that soldiers were instructed to film multiple angles for potential social-media distribution \u2014 rests entirely on CBS News' three anonymous military officials and could not be corroborated against any primary document or second outlet."
+    ],
+    "missing_context": [
+      "The dossier's headline seed centers on Hegseth ordering soldiers to film the execution, but only one outlet (CBS News) actually reports this; it is a single-source, anonymously sourced claim, not corroborated by any other outlet in the dossier.",
+      "No outlet confirms whether the execution was in fact filmed as planned, or whether any footage was subsequently posted to social media \u2014 CBS explicitly notes this was unclear as of Saturday.",
+      "It is unclear whether President Trump approved the footage-distribution plan after cancelling the livestream; CBS flags this as unknown and no other source addresses it.",
+      "Outlets disagree on whether the last military firing-squad execution was January or November 1945; the discrepancy is unresolved in the dossier.",
+      "No full text was available for Reuters, USA Today, or the second CBS item, limiting the ability to assess how the wire and additional outlets framed the filming story.",
+      "No independent documentation of Army Regulation 190-55, the Supreme Court's orders, or the Pentagon's internal instructions was provided to verify the competing characterizations."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets reported the same execution with materially different framings (international/legal, human-interest, explainer), while the headline-driving 'filming for social media' claim comes from a single anonymously sourced CBS report that no other outlet corroborates \u2014 making the divergence in coverage and sourcing the real story.",
+    "confidence": 0.63
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
+      "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US - Reuters"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbG9VUnVsVUlfUmFQWERUdEtYMnNzenduQ3hOUFVYdm5KYlBZQlVVa2lKalpROG40YmFCUDB3U0tNN0xnWVdxeDh6NXBfUEtMMHQ5Vy0wVDFEYXB4T2E2MEVINk5ZdGh5cTR6YkFVX0ZiQzVnT3czNkNadGN3SXdBYXlPNEd6MDJaZVFGZDBuRnM?oc=5",
+      "title": "For Fort Hood shooter's execution, soldiers were instructed to film multiple angles, sources say - CBS News"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
+      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad - Al Jazeera"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQzhQRi1jeWVBWjAyejQwd2Jrb0ZSTWF3dnZGbzYzS3VMZ3pNbDRJYzNGZmV2U2FaUDZUUmxYY2E5N1ZVZUtvcFV1Nl82Yjc4VHE3YVNFM2pRQUlWQzljYTBiSHA0VmFUdEhuVUFwMjJXdTZGeDNmZGtwUy1WNlpGVzhHdFVFa0RwTGlGWko1QlNXVjlKYkRzcVBFZ0h0NHc0WXY3UzdIUXRlcW1vRXU4Z1ltZEFsUQ?oc=5",
+      "title": "After failed livestream push, Hegseth steers clear of Hasan execution - USA Today"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19kNnY5MFVwRWtsc0drN0FCY1dYc01veEc2ZVFMOHczNWRUZGhBazZvRTVSZk9kempZYzBtM0I1VFVLcVVaZFRUWnozTTB4a2s1MnhOTWpRY3VQTmhJU3g5VjNYd01ONzctZHRBdXdZOTMtMXZSYTJwVkcxVnhkZF9QbFN3RVE?oc=5",
+      "title": "Fort Hood shooter Nidal Hasan has been executed by firing squad - CNN"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVFEcXdsbklUQldwbmhYekFuTmlOR25GaWc1bGZGcFY4OGlWUzZWbzRXdnJrWERLYmN4Rld1Rjk2cG5CUVl4aEtnZ1l5bWtfdmt1OHBRT1NMRjJENjhtdG1ROGRPbkliWTVQVUtXdEJianoxdHVmVC1YdDhBU3l3OHZnb05uTzl5R1lTQnhzcFYtOEVyMm1VVmtvcGp0N21BanFZcUNn?oc=5",
+      "title": "Trump, Hegseth respond to execution of Fort Hood gunman Nidal Hasan - CBS News"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xTDFBRDA5LUVkaERRay1JZ1doajFjUDNZWkNpMS1kLWZpOWNNSWRWckMtNjlobUlxMkg4RjhyN0MzNHY2OUwyeWgzcEVoc3J1enFnOG9JdWZwUU0?oc=5",
+      "title": "Who is Nidal Hasan? What to know about first US military execution since 1961 - BBC"
+    }
+  ]
+}
