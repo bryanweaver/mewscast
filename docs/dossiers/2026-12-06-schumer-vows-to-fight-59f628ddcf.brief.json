@@ -1,0 +1,54 @@
+{
+  "story_id": "2026-12-06-schumer-vows-to-fight-59f628ddcf",
+  "headline_seed": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times",
+  "brief": {
+    "story_id": "2026-12-06-schumer-vows-to-fight-59f628ddcf",
+    "consensus_facts": [
+      "All three outlets' headlines reference Senate Minority Leader Chuck Schumer and a stated intention to fight Trump; body-level details are unavailable because no article in the dossier has retrievable body text.",
+      "Two outlets' headlines (Bloomberg and Bloomberg Government News) indicate Schumer plans to retire/exit in 2028."
+    ],
+    "disagreements": [
+      {
+        "topic": "framing of Schumer's leadership status",
+        "positions": {
+          "Bloomberg": "Headline frames it as Schumer having 'prevailed in leadership bid' before announcing 2028 retirement.",
+          "The New York Times": "Headline frames it as Schumer vowing to fight Trump and 'expand Senate majority' before leaving office, without mention of a leadership contest."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg": "Two Bloomberg entries (wire and Bloomberg Government News), both headline-only. The first emphasizes an internal leadership bid Schumer 'prevailed' in, pairing victory with a 2028 retirement announcement \u2014 an inside-baseball, process framing. The second emphasizes the combative angle ('Vows to Fight Trump in Final Years') tied to a 2028 exit. The retrievable body text is a bot-check/paywall notice, not reporting. No substantive content available.",
+      "The New York Times": "Headline-only. Leads on political combat and ambition \u2014 'Vows to Fight Trump, Expand Senate Majority Before Leaving Office' \u2014 emphasizing an offensive posture and electoral goals rather than retirement or an internal leadership contest. The body text is only the RSS anchor/title markup, containing no article content."
+    },
+    "primary_source_alignment": [
+      "No primary source was located for this story; no alignment assessment is possible."
+    ],
+    "missing_context": [
+      "No article in the dossier has retrievable body text \u2014 all three are effectively headline-only (Bloomberg's body is a bot-check/CAPTCHA notice; NYT's and Bloomberg Government's are RSS title markup). This brief is built on headlines alone.",
+      "The context and date of Schumer's reported 'leadership bid' (per Bloomberg) is unavailable, as is any detail on who challenged him or the vote.",
+      "No body text explains Schumer's specific plans to 'expand Senate majority' (per NYT), including which seats, states, or cycle.",
+      "No source text, quote, or venue is available for Schumer's reported statements, so the exact wording of any 'vow' cannot be verified.",
+      "No primary source (press release, transcript, or caucus statement) was located to corroborate the 2028 retirement timeline reported in the Bloomberg headlines."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "The dossier contains only headlines with no retrievable body text, so there is not enough corroborated substance for a full REPORT; a time-sensitive hedge post noting Schumer's reported 2028 retirement and vow to fight Trump, pending fuller reporting, is appropriate.",
+    "confidence": 0.25
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
+      "title": "Schumer to Retire in 2028 After Prevailing in Leadership Bid - Bloomberg"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5",
+      "title": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ0QweG13QzdiSHl3YzNlbXE2eGQ5NXpGNWVkeVhKeHNKTVN2VEltQWg3NVNWZmdEQW1tMHJ2M29JVHBxYVJyUW9EbmpyYl84WVdldEE2MmxkTDc1d3dYY1RwaGYzY092VUV2NkxPZElGOGZXZjlrSU9QWUNocjlCS01ZcWl5QkFyUDJYM20tQ3RtWWwtcnpDM2hrdUtVcm80MUs3ZmRqTFQwdms?oc=5",
+      "title": "Schumer Vows to Fight Trump in Final Years Before 2028 Exit - Bloomberg Government News"
+    }
+  ]
+}
