@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-06T03:35:06.406650+00:00",
+  "last_updated": "2026-12-07T03:51:24.492769+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2129720974589546902",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-06T23:33:43.674255+00:00",
+      "created_at": "2026-12-06T23:33:43+00:00",
+      "topic": "Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report - The Independent",
+      "dossier_id": "2026-12-06-pete-hegseth-told-some-049da17505",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 57
+    },
+    {
+      "x_tweet_id": "2129689579427139959",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-06T21:28:58.518687+00:00",
+      "created_at": "2026-12-06T21:28:58+00:00",
+      "topic": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times",
+      "dossier_id": "2026-12-06-schumer-vows-to-fight-59f628ddcf",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 2
+    },
     {
       "x_tweet_id": "2129356535407202699",
       "post_type": "REPORT",
@@ -14,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 13
+      "impressions": 15
     },
     {
       "x_tweet_id": "2129327085743149519",
@@ -27,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 15
     },
     {
       "x_tweet_id": "2129088737720017037",
@@ -405,71 +431,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 7
-    },
-    {
-      "x_tweet_id": "2124634563657785837",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-22T22:42:08.872785+00:00",
-      "created_at": "2026-11-22T22:42:08+00:00",
-      "topic": "Democrats win largest House majority since 1992 after flipping North Carolina seat - BBC",
-      "dossier_id": "2026-11-22-democrats-win-largest-house-7af12f7e08",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 12
-    },
-    {
-      "x_tweet_id": "2124601129854242992",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-22T20:29:17.594240+00:00",
-      "created_at": "2026-11-22T20:29:17+00:00",
-      "topic": "COP31 climate talks fail to reach deal amid fossil fuel and money rows - BBC",
-      "dossier_id": "2026-11-22-cop31-climate-talks-fail-a0c8df515b",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 33
-    },
-    {
-      "x_tweet_id": "2124361580095905973",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-22T04:37:24.433352+00:00",
-      "created_at": "2026-11-22T04:37:24+00:00",
-      "topic": "'El Chapo Isidro': Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out - BBC",
-      "dossier_id": "2026-11-22-el-chapo-isidro-mexican-26b22bdc70",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 416
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 30,
+      "count": 28,
       "likes": 0.07,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 31.7
+      "impressions": 19.64
     },
     "BULLETIN": {
-      "count": 4,
-      "likes": 0.25,
+      "count": 5,
+      "likes": 0.2,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 64.25
+      "impressions": 51.8
     },
     "ALL": {
-      "count": 34,
+      "count": 33,
       "likes": 0.09,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 35.53
+      "impressions": 24.52
     }
   }
 }
