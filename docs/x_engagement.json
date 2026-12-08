@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-07T03:51:24.492769+00:00",
+  "last_updated": "2026-12-08T07:56:09.995400+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2130177338768080982",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-08T05:47:09.355597+00:00",
+      "created_at": "2026-12-08T05:47:09+00:00",
+      "topic": "Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals - Politico",
+      "dossier_id": "2026-12-08-hegseth-says-no-budget-f765a0085f",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 2
+    },
+    {
+      "x_tweet_id": "2130137887953850544",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-08T03:10:23.642912+00:00",
+      "created_at": "2026-12-08T03:10:23+00:00",
+      "topic": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
+      "dossier_id": "2026-12-07-a-17-year-old-28c2fdd6c8",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 16
+    },
+    {
+      "x_tweet_id": "2129814526014968199",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-07T05:45:28.150374+00:00",
+      "created_at": "2026-12-07T05:45:27+00:00",
+      "topic": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
+      "dossier_id": "2026-12-07-israel-s-eisenkot-says-13d9b47a91",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 7
+    },
     {
       "x_tweet_id": "2129720974589546902",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 57
+      "impressions": 59
     },
     {
       "x_tweet_id": "2129689579427139959",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 2
+      "impressions": 4
     },
     {
       "x_tweet_id": "2129356535407202699",
@@ -53,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 15
+      "impressions": 18
     },
     {
       "x_tweet_id": "2129088737720017037",
@@ -66,7 +105,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 15
     },
     {
       "x_tweet_id": "2129003509479858491",
@@ -118,7 +157,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 30
+      "impressions": 31
     },
     {
       "x_tweet_id": "2128565075485073585",
@@ -183,7 +222,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 1
+      "impressions": 2
     },
     {
       "x_tweet_id": "2127277087086260592",
@@ -209,7 +248,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 37
+      "impressions": 38
     },
     {
       "x_tweet_id": "2127152624675737853",
@@ -392,71 +431,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 31
-    },
-    {
-      "x_tweet_id": "2125068702236246022",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-24T03:27:15.566377+00:00",
-      "created_at": "2026-11-24T03:27:15+00:00",
-      "topic": "California Democrat Rep. Gomez resigns following ethics report on sexual misconduct allegations - NPR",
-      "dossier_id": "2026-11-23-california-democrat-rep-gomez-d3dc67c225",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 14
-    },
-    {
-      "x_tweet_id": "2125034799798669804",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-24T01:12:32.632203+00:00",
-      "created_at": "2026-11-24T01:12:32+00:00",
-      "topic": "Zelenskyy hails Ukraine's attack on a Russian warship docked at a naval base in Libya - NPR",
-      "dossier_id": "2026-11-23-zelenskyy-hails-ukraine-s-bc05f2b353",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 17
-    },
-    {
-      "x_tweet_id": "2124733145714987346",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-23T05:13:52.688493+00:00",
-      "created_at": "2026-11-23T05:13:52+00:00",
-      "topic": "US Army plans to invoke emergency provisions to detonate bomb-making chemicals in Iowa - AP News",
-      "dossier_id": "2026-11-22-us-army-plans-to-b33295c27e",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 7
     }
   ],
   "averages": {
-    "REPORT": {
-      "count": 28,
-      "likes": 0.07,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 19.64
-    },
     "BULLETIN": {
-      "count": 5,
-      "likes": 0.2,
+      "count": 6,
+      "likes": 0.17,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 51.8
+      "impressions": 43.83
+    },
+    "REPORT": {
+      "count": 27,
+      "likes": 0.11,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 20.15
     },
     "ALL": {
       "count": 33,
-      "likes": 0.09,
+      "likes": 0.12,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 24.52
+      "impressions": 24.45
     }
   }
 }
