@@ -1,0 +1,123 @@
+{
+  "story_id": "2026-12-07-a-17-year-old-28c2fdd6c8",
+  "headline_seed": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
+  "brief": {
+    "story_id": "2026-12-07-a-17-year-old-28c2fdd6c8",
+    "consensus_facts": [
+      "Liang Jie Cai, a 42-year-old Chinese immigrant chef also known as 'Jacky,' died from injuries after being attacked on a New York City subway.",
+      "Cai was attacked around Nov. 25, 2026, while heading home from work, and died Friday (Dec. 5) more than a week after the attack.",
+      "Three young suspects \u2014 ages 17, 15, and 12 at the time of the attack \u2014 were charged in connection with the killing.",
+      "A Brooklyn grand jury indicted the 17-year-old on a murder charge, which was upgraded from an earlier attempted-murder charge.",
+      "Brooklyn District Attorney Eric Gonzalez announced the murder charge and said the 17-year-old faces life in prison.",
+      "The 12-year-old (who has since turned 13) faces a lesser penalty, with a maximum of 18 months in juvenile detention cited by officials.",
+      "The 15-year-old girl is charged with gang assault and was involved in confronting Cai but not in the fatal platform beating.",
+      "The names of the three minors have not been released.",
+      "A bystander video of the attack circulated on social media and drew widespread condemnation.",
+      "China's Foreign Ministry spokesperson Mao Ning said China filed a protest and urged U.S. authorities to severely punish those responsible and protect Chinese citizens in the U.S.",
+      "Marches and vigils were held across cities including New York and San Francisco to demand justice for Cai."
+    ],
+    "disagreements": [
+      {
+        "topic": "Status/charge of the youngest suspect (12/13-year-old)",
+        "positions": {
+          "Los Angeles Times (Dec. 7 article)": "Reports the youngest's case will be handled in Family Court, charged with second-degree murder, with a maximum of 18 months in juvenile detention.",
+          "ABC News": "Reports the 13-year-old's charge is 'expected to be upgraded' to murder from attempted murder, and that ACS can request yearly that he remain in custody until age 21.",
+          "Los Angeles Times (Dec. 5 article)": "Reports the 12-year-old was charged with attempted murder and three counts of assault the prior week, before the victim died."
+        }
+      },
+      {
+        "topic": "Sentence exposure for the 17-year-old",
+        "positions": {
+          "Los Angeles Times (Dec. 7)": "States he is 'facing life in jail.'",
+          "ABC News": "States if convicted he 'could get a sentence of 25 years to life.'",
+          "The Independent": "States he 'faces potential life imprisonment.'"
+        }
+      },
+      {
+        "topic": "Victim's condition before death",
+        "positions": {
+          "The Independent": "States the victim was left 'paralyzed before he died from his injuries.'",
+          "Los Angeles Times / ABC News": "Describe severe head trauma and the victim being unconscious/declared dead; do not describe paralysis."
+        }
+      },
+      {
+        "topic": "GoFundMe total raised",
+        "positions": {
+          "The Independent": "States a GoFundMe has raised nearly $5 million.",
+          "Los Angeles Times (Dec. 5)": "References a GoFundMe set up by the victim's cousin but gives no total."
+        }
+      },
+      {
+        "topic": "Scope/location of demonstrations",
+        "positions": {
+          "ABC News": "Reports thousands gathered in New York, Chicago, and San Francisco.",
+          "Los Angeles Times (Dec. 7)": "Reports a Brooklyn Bridge march and a smaller San Francisco vigil, plus ~50 protesters at the courthouse."
+        }
+      },
+      {
+        "topic": "Arraignment date for the 17-year-old",
+        "positions": {
+          "ABC News": "States the 17-year-old is expected to be arraigned Dec. 17.",
+          "Los Angeles Times / The Independent": "Do not specify an arraignment date."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Headline-only in this dossier (wire). The headline leads on the indictment of the 17-year-old and frames the victim as 'the Chinese chef.' No body text retrievable for independent corroboration.",
+      "Los Angeles Times": "Two full-text articles (both AP-sourced). The Dec. 7 piece leads on the indictment and DA's 'most serious charges' framing, then devotes substantial space to the racial-tensions angle \u2014 quoting academics warning against exploiting the case to fuel anti-Black racism and against using protests 'for political gain.' Emphasizes both anti-Asian sentiment and the risk of racialized backlash. The Dec. 5 piece humanizes the victim heavily (husband, father, 11-hour workdays, GoFundMe) and foregrounds Schumer's visa effort and Mamdani's statement.",
+      "The Washington Post": "Headline-only. Headline mirrors the straightforward indictment frame: '17-year-old indicted on murder charge in New York beating death of Chinese chef.' No body text available for corroboration.",
+      "ABC News": "Leads with the emotional/civic angle in the headline ('thousands demand justice') paired with the 13-year-old's murder charge. Provides the most granular legal detail of any source: specific charge list (intentional murder, depraved indifference murder, manslaughter, assault), the Dec. 17 arraignment, the 25-years-to-life figure, and the ACS custody-until-21 mechanism. Foregrounds MTA CEO Lieber's outrage and Mamdani's comments on late-shift workers.",
+      "Los Angeles Times (Dec. 5 AP piece)": "Same outlet, earlier AP wire story. Frames the story at an earlier legal stage \u2014 before the victim's death was confirmed as homicide \u2014 emphasizing the planned move to seek murder charges pending the medical examiner's report, and leaning into the immigrant-worker human-interest angle.",
+      "The Independent": "Shortest full-text entry; a condensed bulletin-style summary. Leads on the 17-year-old's indictment and life-imprisonment exposure, uniquely states the victim was 'paralyzed' before death, and uniquely cites a GoFundMe raising nearly $5 million. Includes China's demand for punishment but omits the racial-tensions nuance present in the LA Times coverage."
+    },
+    "primary_source_alignment": [
+      "No primary sources (court filings, the grand jury indictment, DA press release, or medical examiner report) were provided in the dossier, so no document-level verification is possible.",
+      "The specific charge composition reported by ABC News (intentional murder, depraved indifference murder, manslaughter, assault) and the 25-years-to-life figure are single-sourced and could not be checked against the underlying indictment.",
+      "The 18-month juvenile-detention cap and the ACS mechanism to extend custody to age 21 are attributed to officials/authorities but not verifiable against any statute or filing in this dossier."
+    ],
+    "missing_context": [
+      "No outlet in the dossier provides a confirmed motive, and reports explicitly note the bystander video offers 'an incomplete view' of how the altercation started \u2014 leaving the question of who initiated physical contact unresolved.",
+      "The LA Times video description indicates Cai 'leaps up' and throws punches/kicks (including at the 15-year-old girl) during the initial confrontation; most other coverage omits this detail, which bears on self-defense and provocation questions.",
+      "No outlet confirms whether the attack is being investigated or charged as a hate crime; sources only note advocates are 'urging investigators to consider' race as a factor.",
+      "The two AP-sourced LA Times articles and the AP/Washington Post headlines all derive from the same wire \u2014 meaning apparent cross-outlet agreement on the core legal facts largely traces to a single news-gathering source (AP), not independent corroboration.",
+      "No outlet details the backgrounds or circumstances of the three minor suspects beyond ages; one acquaintance's secondhand characterization of the youngest ('had issues') is the only context offered.",
+      "No primary documents (indictment text, DA statement, ME report) were located, so the precise charges and sentencing exposure rest on paraphrase.",
+      "The Independent's claim that the GoFundMe raised 'nearly $5 million' is single-sourced and unverified against the fundraiser itself."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets covered the same indictment but diverge materially in framing \u2014 the LA Times foregrounds the racial-tensions and anti-Black-backlash caution, ABC News foregrounds civic outrage and granular legal detail, and The Independent omits the nuance while adding unverified figures \u2014 and much of the apparent consensus traces to a single AP wire, which is itself the story worth surfacing.",
+    "confidence": 0.74
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+      "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQm44MHc2ZHJoZmJobmlUZXZpNVBEUExYTzFudXNoNVJtZnlhRExJY3YyTzRucE5abFktM3NySnhYdEFjT041YXduMFYtV0JmbElXWlZyYkR1d0xsR3E4YTdtWHF2dEZiZ0hRN1ZUT2YzZlJFVERTek40M3QzTW5wZjFvVXFPS2ZwYjlBSEdIWHk4NVE0dkEzdEdwTEJvN2hyR0JDVXhYcWJ4b3U5MkE?oc=5",
+      "title": "A 17-year-old is indicted on murder charges in Chinese chef\u2019s NYC subway beating death - Los Angeles Times"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUFuUkhqdUpsLVl6OUQxSzJvT1Q2aDdCbEdlZXYwMlRReTVodGRzV3dVOHVLWl80emZidjlYTGg0YUFoWXBtdnFqUDE4QmtheWtJbE1vVmZtdk42a3lKQWcxNVp3bS0tdnQxdzZzRDAzWk9tbjdxXzZSaTNKLU5kMDZ1OERkdGx3ZU1oR1FnRTYyQVdRWDRyZ3hhZDFwZFhSSzhKLTVSYjJZdkhULVk4S0xZWGIwZW5zSnc0Nw?oc=5",
+      "title": "17-year-old indicted on murder charge in New York beating death of Chinese chef - The Washington Post"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnVNMU5oaFc4eXdpcDBfSEpiOHlwU2JNeFlaTk9QOTZyU0JDMzRYb2NlbXhsZnEwQ3B6cDRhNVFrT1JkMS1TZzZoSG9qR3g4b2I5dXFXYWVqQUxXbXhhSHRuYmw1eDVxNzFacm95b3Izb1pHMXBGeGhJWERRYkRLZ0FBZmNPQ1ZCYmJJT2lBd1NvWkRsVm5KdE45d3PSAaIBQVVfeXFMTnFyOVVJdmZJWmFycGR1alY1VFk2WnJ6NUcwbXZEMzBUaTVEdWZnU0tMb3RiSXVfRUdjMGFKTU5uMy1ZZHc1MFVkcWI2WnBxaWZDQUxXWUhoYUUxZmx1WGh1OVBLSjhCOFBxR25TYUVvUEtmQ0tLOVdGYWJTQmgwTW8xa3F4N1psN3pzV0VkSWNjVS1HM1BJNEFuQ2FkZDNCNjV3?oc=5",
+      "title": "13-year-old to face murder charge as thousands demand justice for chef killed in NYC subway attack - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVW9qdWxHNkpwZW1Lc0tfaXpLRVR6Y25LcWZwRS1kS3dZMmtGZ05HQ2dIU1JxY3R3UGZIdTBaM28xTVh4a0xySU5hTEZ1OThPUldZY0Z0RmlUNWxySjhMZG8zeExWVmFONjVVaFROMGoxTHJneGdpbHhlOEg5TDZMV09yc3VvREpBSVFHS042VzJOYjRTT1ZmaEZJOUFGLW8ydHJyNnJCdUx6ZkRoU0dxVXBfNFZZZ2pSMWc?oc=5",
+      "title": "An immigrant chef dies after New York subway attack; 12-year-old among those charged - Los Angeles Times"
+    },
+    {
+      "outlet": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTl5TUxYRkZSTndJY3dLWUVVejF1RHN3QkgxbkcxMDRBTnF5UDRCNWY0MVhIMFJZMUVrcl9PRjlxczBoUEwzdndOdG1iLTJkbzBFMVlodnEtekw4Z0ZQUjM2T282V2lYdkgwaGhINllOTHBpZVhwV19ZNDRLSk0ydm80czRVSHE1dVh5TmdiSUlJaUIzTmtTTzFiZmk3dFF0aU44?oc=5",
+      "title": "New York City teen indicted on murder charge after Chinese chef dies - The Independent"
+    }
+  ]
+}
