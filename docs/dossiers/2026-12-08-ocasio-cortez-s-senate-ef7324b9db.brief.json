@@ -1,0 +1,94 @@
+{
+  "story_id": "2026-12-08-ocasio-cortez-s-senate-ef7324b9db",
+  "headline_seed": "Ocasio-Cortez\u2019s Senate bid threatens to fracture the left\u2019s path to 2028 - The Washington Post",
+  "brief": {
+    "story_id": "2026-12-08-ocasio-cortez-s-senate-ef7324b9db",
+    "consensus_facts": [
+      "Alexandria Ocasio-Cortez announced she will run for the U.S. Senate in 2028 and will not mount a 2028 presidential campaign (corroborated by BBC News and Associated Press body text).",
+      "She is running to succeed retiring Senate Democratic leader Chuck Schumer, who announced he would not seek reelection in 2028 (corroborated by BBC News and Associated Press body text).",
+      "Ocasio-Cortez announced her candidacy approximately two days after Schumer's retirement announcement (corroborated by BBC News and Associated Press body text).",
+      "Ocasio-Cortez is 37 years old and in 2018 defeated a long-term incumbent to become, at age 29, the youngest woman ever elected to Congress (corroborated by BBC News and Associated Press body text).",
+      "Her decision leaves an opening in the progressive lane of the 2028 Democratic presidential field, a void tied to the movement associated with Bernie Sanders (corroborated by BBC News and Associated Press body text).",
+      "Ocasio-Cortez commands one of the largest national followings of any politician, with tens of millions of social media followers, and her initials AOC are widely recognizable (corroborated by BBC News and Associated Press body text).",
+      "She will need to win over upstate/western New York voters beyond her New York City base; she campaigned in Buffalo during the midterms (stated in BBC body; AP quotes her 'from the Bronx to Buffalo' framing)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Whether the Democratic Senate primary is effectively settled",
+        "positions": {
+          "BBC News": "Frames the race as 'hers to lose' and says she signaled intent to clear the field, but notes she won't run unopposed and still must earn the victory.",
+          "Associated Press": "Reports an outpouring of support from Democratic senators that 'suggested the primary to succeed him could already be settled,' while quoting progressive Adam Green saying she 'should reconsider.'"
+        }
+      },
+      {
+        "topic": "Characterization of the move's risk and framing",
+        "positions": {
+          "BBC News": "Frames it as the 'safer bet' and 'path of least resistance' but still a gamble; emphasizes AOC's transformation from outsider to establishment figure.",
+          "Associated Press": "Frames it as a 'bombshell announcement' that 'shook the political world'; emphasizes the progressive void and party reaction.",
+          "The Washington Post (headline, Article 6)": "Frames it as threatening to 'fracture the left's path to 2028.'",
+          "The Washington Post (headline, Article 5)": "Frames it as simply 'a big deal in Democratic politics.'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in dossier. Frames the story around the national angle: the Senate bid 'reshaping Democrats' 2028 presidential field.' Emphasis is on the presidential-field consequence, not New York state politics. No body text available to assess further.",
+      "The New York Times": "Headline-only in dossier. Frames around the dual action \u2014 announcing the Senate bid and explicitly 'Ruling Out a Presidential Run.' Neutral, procedural phrasing centered on her own stated decision. No body text to assess.",
+      "BBC News": "Full body text. Leads with the 'safer bet' framing and the word 'gamble,' casting the decision as strategic political calculation. Heavy emphasis on AOC's arc from 'left-wing outsider' to 'establishment figure,' and on long-horizon electoral math (a potential 2036 run at 47, Obama comparison). Buries dissent among progressives; cites an unnamed senior House Democratic aide praising her appeal to millennial/Gen Z staffers. Frames the primary as 'hers to lose.'",
+      "Associated Press": "Full body text. Leads with the hard news \u2014 forgoing the presidency to run for Schumer's seat \u2014 and quotes her announcement directly. Emphasizes the 'bombshell' nature, party establishment rally (Jeffries, Mamdani, Gillibrand, Schumer), and the resulting 'void in the progressive lane.' Gives voice to progressive disappointment (Bernie Sanders, Adam Green of the PCCC). More balanced sourcing of named reactions than BBC.",
+      "The Washington Post": "Two headline-only entries in dossier. One (Article 6, the headline seed) uses conflict framing \u2014 the bid 'threatens to fracture the left's path to 2028.' The other (Article 5) is an analysis labeled more neutrally as 'a big deal in Democratic politics.' Both signal an interpretive/analytical angle focused on intra-left consequences rather than straight event reporting. No body text to assess.",
+      "NBC News": "Headline-only in dossier. Straightforward event framing: she 'says she's running for Senate, forgoing a presidential run.' Neutral, declarative. No body text to assess."
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. Ocasio-Cortez's announcement video is referenced and partially quoted in the Associated Press report ('Today I am declaring my intention to run for the United States Senate in 2028'), but the full video/text was not provided in the dossier, so no independent primary-source comparison is possible."
+    ],
+    "missing_context": [
+      "Only two of seven dossier articles (BBC News and Associated Press) have substantial body text; the other five (Reuters, The New York Times, two Washington Post entries, NBC News) are headline-only and cannot corroborate body-level detail. Consensus facts here rest on just two full-text outlets.",
+      "No outlet in the retrievable text names which other New York Democrats might challenge her or sit out, beyond general statements that many will 'think twice.'",
+      "The full text of AOC's announcement video and any policy or platform specifics were not provided; coverage focuses on the political maneuvering, not her stated agenda.",
+      "No polling data is provided in the available body text to support claims that the race is 'hers to lose' \u2014 this characterization is attributed to 'most Democrats' (BBC) without numbers.",
+      "No reporting on potential Republican candidates for the New York Senate seat or the general-election competitiveness of the race.",
+      "The 'progressive void' claim is asserted by both full-text outlets but neither names who is positioned to fill it, aside from passing references to Jon Ossoff (BBC) as a rumored 2028 hopeful.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets covered the same event with materially different framings \u2014 BBC's 'safer bet/gamble' strategic read, AP's 'bombshell' plus progressive-disappointment angle, and the Washington Post's 'fracture the left' conflict framing \u2014 making this a coverage-divergence story. However, five of seven articles are headline-only, so confidence is tempered and the framing contrast is the strongest reportable thread.",
+    "confidence": 0.55
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
+      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PZ1dMZVNSalF3MGNCTFBzNjhaZnlDYXJKa1N2R3lTY0dhc1NfSjFOSXpEN09Ld2dEOEloS3RfOHBwS2ZYY0k2blFmQjJjQmpNNXhFTkhRYi00MFVNU3pRNDJ5TnhVR1FhZXNxNlhBck1RLXJxT3pV?oc=5",
+      "title": "Ocasio-Cortez Announces 2028 Senate Bid, Ruling Out a Presidential Run - The New York Times"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qdEJGeXYtTUJaY0ZEUGlnd0dNTjF2eUVXLWNjdlE4MVJDZ3kyRmxFZFNXejY3WW5SeDNTWGVCU3BTZUttMnpJNWFoTFhjSDViWXBZSWtKS2pDeXM?oc=5",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run - BBC"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGRQMDk3NHVrVnVfeGxyX0lVcEhTbW9Ed2tETlJCQmVBeHpUOEFtcElWNVFmVW5ZRktrNVZEaXQyb2F6cXZfeXFNOXBTRG14RDZqaFk2dlduSlNQQjd5Vzlib0I3eHF3eVhsM1NsSTd2cV9OVWtvNjVzLW5ZSW9rbzY2LW1tV3VZUEFnSFBrbXNuV3p6eHhIODBqQkJoVFpXNUtDeQ?oc=5",
+      "title": "Analysis | Why Ocasio-Cortez\u2019s Senate run is a big deal in Democratic politics - The Washington Post"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2czdzhwV1BpdE5SZW0tcGktNEFtWWs5RUpmb29BdEFkWGZlblhOQjBzeVZCOHBabWdkNzZ3aTk0bmF6UTBJNldhVlVjYzBMRWZFakgwVXhiWEx5N2VJcVl0cmU1TGZkQmF0b2ZoNGhPdDFOUXZXTTBVQTh5b0pld214RmN0WnRFa1FOdzBmaXpfZzhfS09qYTdqVTVjTVVyM2VGcEtrS3A2N0o0NDhhWUk5U1YtTk03UU8zYlh4c2hnZktFU0Q2bA?oc=5",
+      "title": "Ocasio-Cortez\u2019s Senate bid threatens to fracture the left\u2019s path to 2028 - The Washington Post"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm4xekgtTnZLbGQ3aGdUV3hVVllpcTFpX25qWGE3QzBvX2d5dTc2a045VTZyaWx1WTFzeWJjbkIwR2xpN3gzWGNCZlJ6N0N3SFZmREtrbW9sRjc1VXh3NV9weWg0STJFTnMzdWZuc1dtM19HdEYzdFl3NzJKN3lnVkM2RjJUMWlJZTFreTloMWIwbzYzeTdVc1hfOUZ1LUZJcDBqeGJETWhqdXVHQjF1eFZETHRjZzRoYmViUXkxMlA?oc=5",
+      "title": "Rep. Alexandria Ocasio-Cortez says she\u2019s running for Senate, forgoing a presidential run - NBC News"
+    }
+  ]
+}
