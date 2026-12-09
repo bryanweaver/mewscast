@@ -1,0 +1,115 @@
+{
+  "story_id": "2026-12-08-mamdani-s-nyc-tax-8f751eeda7",
+  "headline_seed": "Mamdani\u2019s NYC Tax Plan Pushes Muni Yields to 11% for City\u2019s Rich - Bloomberg",
+  "brief": {
+    "story_id": "2026-12-08-mamdani-s-nyc-tax-8f751eeda7",
+    "consensus_facts": [
+      "NYC Mayor Zohran Mamdani unveiled a tax plan on Tuesday, December 8, 2026, promoted at a rally at Brooklyn's Kings Theatre.",
+      "The plan proposes raising the personal income tax rate for residents earning between $1 million and $2.5 million annually by two percentage points, from 3.876% to 5.876%.",
+      "The plan proposes a three-percentage-point increase for residents earning more than $2.5 million, taking their top rate to 6.876%.",
+      "The plan proposes raising the city's top Business Corporation Tax rate from 8.85% to 10.85%, and the rate for financial corporations from 9% to 11%.",
+      "The plan proposes a one-percentage-point increase in the Unincorporated Business Tax rate for businesses earning more than $1 million annually.",
+      "The revenue is intended to fund signature campaign priorities including universal childcare and fare-free buses.",
+      "Mamdani stated it is 'time to tax the rich, cut the costs of working New Yorkers, and end the cost-of-living crisis.'",
+      "The plan requires approval from state lawmakers in Albany and Governor Kathy Hochul; Mamdani cannot enact it unilaterally.",
+      "Hochul separately proposed her own, more restrained tax measures to fund universal childcare around the same period.",
+      "Mamdani argued that warnings the wealthy will leave the city are unfounded.",
+      "Mamdani cited that eliminating bus fares would save New Yorkers $873 million annually."
+    ],
+    "disagreements": [
+      {
+        "topic": "Total annual revenue the plan would generate",
+        "positions": {
+          "CBS News": "States the increases would generate 'more than $8 million in new annual city revenue' (likely a typo for billion)",
+          "NBC News": "States the hikes would raise an estimated $8 billion annually",
+          "Business Insider": "Refers to it as a '$8 billion tax plan'",
+          "Bloomberg (headline)": "Headline frames it as an '$8 Billion Tax Hike'"
+        }
+      },
+      {
+        "topic": "Economic value of universal childcare",
+        "positions": {
+          "CBS News": "Says universal childcare 'could generate more than $6 billion for the city'",
+          "Al Jazeera English": "Says Mamdani argues universal childcare would unlock $6.5bn in economic value, with annual cost up to $9.3bn per a New School analysis"
+        }
+      },
+      {
+        "topic": "Cost of free buses",
+        "positions": {
+          "Al Jazeera English": "Cites a June Independent Budget Office analysis estimating free buses would cost roughly $1.1bn annually",
+          "CBS News": "Does not state the cost of free buses, only the $873 million savings figure"
+        }
+      },
+      {
+        "topic": "Rounding of tax rates",
+        "positions": {
+          "CBS News": "Uses precise figures (3.876% to 5.876%)",
+          "Al Jazeera English": "Uses precise figures (3.876% to 5.876%, up to 6.876%)",
+          "Business Insider": "Uses rounded figures (3.9% to 5.9%, up to 6.9%)"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg (wire)": "Body text unavailable (bot-check/paywall wall only). Headline seed frames the story through market impact \u2014 'Pushes Muni Yields to 11% for City's Rich' \u2014 a Wall Street/investor angle not developed elsewhere. A second Bloomberg headline frames it as an '$8 Billion Tax Hike on Wall Street and NY's Rich.' No retrievable body to analyze.",
+      "CBS News (lean-left)": "Leads with Mamdani's 'tax the rich' framing and the mechanics of the increases. Gives substantial space to rally supporters' voices (public housing resident, bus rider) and quotes the mayor's inequality framing at length. Balances with critical voice from the Citizens Budget Commission arguing taxes are already highest in the nation and the money exists within the current budget. Contains an apparent error stating '$8 million' instead of '$8 billion.' Connects the plan to Hochul's parallel state proposal as a 'double whammy.'",
+      "Al Jazeera English (international)": "Most detailed on policy mechanics and cost estimates, sourcing specific figures to the Independent Budget Office and the New School's Center for NYC Affairs. Frames the plan as 'bold' and 'sweeping.' Emphasizes the Albany dependency and Hochul's more 'restrained' approach. Adds skeptical context on the capital-flight argument by noting billionaire critic Bill Ackman spent $260m on Manhattan property this year. Quotes a pro-Mamdani political consultant crediting Mamdani for enabling Hochul's move.",
+      "Associated Press (wire)": "Headline-only in the dossier; body text not retrievable. Headline 'wants to tax the rich. Here's how he would do it' signals an explainer framing focused on mechanics. No body to analyze.",
+      "NBC News (lean-left)": "Body text largely consists of a subscriber wall and unrelated story promos. The retrievable lede states the plan targets residents and corporations making more than $1 million and would raise an estimated $8 billion annually to fund childcare and fare-free buses. Headline frames it straightforwardly as pitching 'tax hikes on the wealthy.' Minimal analyzable body.",
+      "Business Insider": "First-person color piece from inside the rally rather than a policy report. Leads with scene-setting (knee scooter, Dolly Parton) and foregrounds attendee voices and the 'how many excellent steaks' framing. Highlights wealthy opposition by name (Dan Loeb calling Mamdani a 'buffoon,' Elon Musk, Tesla's 0.4% tax rate claim). Uses rounded tax figures. Emphasizes the rally's energy and Mamdani's rhetorical rebuttals to critics rather than independent scrutiny of the numbers.",
+      "Fox News (right)": "Headline-only in the dossier; body text not retrievable. Headline frames the plan as raising 'already high taxes to fund socialist agenda' \u2014 the most overtly critical framing, emphasizing existing tax burden and labeling the agenda 'socialist.' No body to analyze."
+    },
+    "primary_source_alignment": [
+      "No primary source (Mamdani administration news release, IBO analysis, or New School study) was located for this story, though several outlets cite a news release and third-party cost analyses.",
+      "Alignment with the underlying documents cannot be independently verified; CBS News and Al Jazeera both attribute core figures to a Mamdani 'news release,' but the release itself is not in the dossier."
+    ],
+    "missing_context": [
+      "No outlet in the dossier provides an independent estimate of how much revenue the tax hikes would raise versus the combined cost of childcare (up to $9.3bn) and free buses (~$1.1bn) \u2014 a gap that bears on whether $8 billion fully funds the agenda.",
+      "CBS News states the plan would generate 'more than $8 million' in annual revenue, which conflicts with the '$8 billion' figure used by NBC News and Business Insider and appears to be a typographical error that no outlet reconciles.",
+      "The Bloomberg headline seed's central claim \u2014 that the plan pushes municipal bond yields to 11% for the city's rich \u2014 is not substantiated in any retrievable body text in the dossier; the market-impact mechanism is asserted in a headline only.",
+      "No outlet details the legislative timeline or odds of Albany passage beyond noting approval is required.",
+      "No outlet quantifies how many taxpayers or corporations would actually be affected by the new brackets.",
+      "Only Al Jazeera substantively engages the capital-flight counterargument with evidence (the Ackman property purchase); other outlets present the 'rich will leave' debate as competing assertions without data.",
+      "Fox News and AP headlines signal distinct framings (critical/'socialist' and explainer, respectively), but their bodies were not retrievable, so their actual reporting could not be assessed."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets covered the same event with materially different framings \u2014 from Business Insider's rally color and Al Jazeera's policy detail to Fox's 'socialist agenda' label and Bloomberg's market-yield angle \u2014 and key figures (notably CBS's '$8 million' vs. others' '$8 billion') and the headline muni-yield claim could not be reconciled or verified, making this a coverage-comparison story rather than a clean REPORT.",
+    "confidence": 0.62
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmpvNTJNYmR3X0dhQ0dhX0YteDIwcFM2UjUtSTc3b0pPSFEwTWppYjZia3c2QjNET2lYX2hpbW10cDBSX1U3T0d1ZjBQcHpuVlRwOURZcXFNUWhOVzVkOUNqY09MRjFRRC1vYzVwdjhMN21yS3ZwTmNPOF9kY3BiMWoyN0ZtRmFWak1JVFlpWFZHcFNBQ3dzQzE4STFfR2VqcGItVnZGb05yM0IzeFloQ2hn?oc=5",
+      "title": "Zohran Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY\u2019s Rich - Bloomberg"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjlSeGR6eEZVc0RUdFFxaGFVbUs5UFAzM1lwdEVKT1lCWjk4bU1yVldjeVAtd1lqb2ozVmZDZVFHN2ZhMFBqTjBLd3JxMWlGOHhCakdFeElzOEFZZzU1Uk9nNl9yaHFrVFZGSjBBMzdJV1NrdTVzWlVQSjJyMF9CbE1UNUdWR3JhTlJF?oc=5",
+      "title": "NYC Mayor Mamdani announces plan to \"tax the rich\" aimed at wealthiest residents, corporations - CBS News"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjBJQUlRTDlxVUwtcl9DYnMtQ3VGdTFTVzJrQWN6Q2JnZFd4RVZwck9uVE1KUlNxM195LXRlVERaRXFqU2ViV19LOWIySGlWMVZqMHhBNzBLMjVYRlEtSmFmMXNieXYzUy12ZGJybXd5blVManBlLTF4NGZwWXAySm1pNmN1Nk1PSW9QRmN0NS1Tb1FudGdPRUU5cXotcW5FRDJRdXV4RE9STTdNQmVKbjEwVW5uR1nSAbwBQVVfeXFMUDBVeHRTYW45eXNOUjJZMFBMRVNNaHItN0FjUlRtNC1DSmJYNmJxaXVMemd0MEV2bHlsVFo0UEVmd1hnZ2V4ZldnTXV5WG0wX0ZoYzVMSlBBbDdOZnZvdE9mVmF4ekRUOTlyT2E4OVlaREIyVE0zNUFqc2VSSUMwN1VlcUdGbHFFZE9tOW8xcTB2MUZwS2I3bUowbE5oYkVTZ1h5ZWNER0pVbFhuZmpTWUtvOFFHSmNBekZoSks?oc=5",
+      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes - Al Jazeera"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFpaT2pSZDZBeGp0NjVLQ2pIRUFJOHdpMmsyRzhIeXF3T05Ya3k4TGw2VXN1SmF3TDdiY3hGTEJMbU1iVEg5S0tYNDhmSV9lcVZVWGdRYko3RGxfY0lzUk5qck5xYkZUWTI4cUdNRlpncS01amtqQnBSMWV1ZTR2MENlYWttUzdReDQ0SngyRjdvZk0?oc=5",
+      "title": "NYC Mayor Zohran Mamdani wants to \u2018tax the rich.\u2019 Here\u2019s how he would do it - AP News"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGUwYUpLVVNNdGN3VG9GZkZWV1Q1bzZIYWwxMjJycG1qR2dvUjNlY180Qi1GaTdGZ1dzOHVJSG5FbTlsX0lhZTd1bDRuSy1RenU4R2JBdm5kQVlYbEE4WW9Hc2x3TUJ4YmZjU0xkS1ZQQ19FSHJNc2NCM3hwaVRYSTBCZmVTMHdTaE5hdG1yQldBTlJ4NHRHRHdDZy1VZG1idzBPa1J3alZXdWtNNHFjc1NRbjkyaGF2XzVKN2VLNkNHUQ?oc=5",
+      "title": "Zohran Mamdani pitches tax hikes on the wealthy to fund childcare and free buses - NBC News"
+    },
+    {
+      "outlet": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3E5eGR6QjFvdUxGeDgwS0JiT251SXBfMzc5OXJfSjNuRnhrRWdja3hzSnA5VDZHR2JCTmVFSXJ1aWhuekFLdkNHRkc2Ym9KX0hzaDJMdGpTRWoyNGpKcWZsMG82dUV2ZmtkVmJUM1ZnMmtQM2tIWndHbFEydnJDVEpWRQ?oc=5",
+      "title": "I attended Mamdani's 'tax the rich' rally: 'How many excellent steaks can one have?' - Business Insider"
+    },
+    {
+      "outlet": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjZCWGY1Q1lfM2YxQkVKWWh0ME1iNzBKZWFGMFhzQmpCeWcyQnpFTmVXU0lZZ3lsckdWUzM5dkg4eUw1LW1jdDI0aG10UlpxNk5nWTF4UjlkZ1diR2Q3UTYteUdCMm5JeHh6TXpvYVpuTFE3V2dOc21XR2NKNFRSOXRoWFRDQUxJRUdwUkhybHpMdlh1am9yNkZZU2hyQlc1dV9lVW5oNU9NRUIwdEJXaFByeUrSAboBQVVfeXFMUFA5RUl1RTJsMndoUzBPaW92aTVYUk45ODZCcEx4RUhwVVZ0bDd1M2daTzdzNzJFeFY5MTVHZUdDNlhXdlp6bHprdEd3bDZhZnZteWRHYVB3TFVQUE1KamdTWWJYRmRXYXkzYmM1czN4dEhrWGthYnhSNHJ3c19ab25HeHd4YV94bjhmR2ZhMmxuNFYzUTVnVnR0OXZnZFNZREZpTVNlZG9jbFM2X1ZuT1FfTFZMcjlWRU1n?oc=5",
+      "title": "Mamdani unveils proposal to raise New York\u2019s already high taxes to fund socialist agenda - Fox News"
+    }
+  ]
+}
