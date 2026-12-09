@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-08T07:56:09.995400+00:00",
+  "last_updated": "2026-12-09T07:15:06.665289+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2130495834416456176",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-09T02:52:44.711275+00:00",
+      "created_at": "2026-12-09T02:52:44+00:00",
+      "topic": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
+      "dossier_id": "2026-12-08-house-unveils-short-term-2dbac04e5a",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 95
+    },
+    {
+      "x_tweet_id": "2130456853612294638",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-09T00:17:50.906518+00:00",
+      "created_at": "2026-12-09T00:17:50+00:00",
+      "topic": "Ocasio-Cortez’s Senate bid threatens to fracture the left’s path to 2028 - The Washington Post",
+      "dossier_id": "2026-12-08-ocasio-cortez-s-senate-ef7324b9db",
+      "likes": 2,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 30
+    },
     {
       "x_tweet_id": "2130177338768080982",
       "post_type": "BULLETIN",
@@ -14,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 2
+      "impressions": 4
     },
     {
       "x_tweet_id": "2130137887953850544",
@@ -27,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 16
+      "impressions": 20
     },
     {
       "x_tweet_id": "2129814526014968199",
@@ -66,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 4
+      "impressions": 5
     },
     {
       "x_tweet_id": "2129356535407202699",
@@ -79,7 +105,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 15
+      "impressions": 16
     },
     {
       "x_tweet_id": "2129327085743149519",
@@ -170,7 +196,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 3
+      "impressions": 6
     },
     {
       "x_tweet_id": "2128520468705538254",
@@ -379,84 +405,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 5
-    },
-    {
-      "x_tweet_id": "2125477791432855893",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-25T06:32:50.071068+00:00",
-      "created_at": "2026-11-25T06:32:49+00:00",
-      "topic": "Abrego Garcia Voluntarily Leaves U.S., Ending 20-Month Legal Fight - The New York Times",
-      "dossier_id": "2026-11-25-abrego-garcia-voluntarily-leaves-608ff500e9",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 13
-    },
-    {
-      "x_tweet_id": "2125402025416663114",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-11-25T01:31:45.918553+00:00",
-      "created_at": "2026-11-25T01:31:45+00:00",
-      "topic": "U.S. Spy Agencies Suffer Breach of Some Unclassified Information - The New York Times",
-      "dossier_id": "2026-11-24-u-s-spy-agencies-6de135d087",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 6
-    },
-    {
-      "x_tweet_id": "2125367584547651754",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-24T23:14:54.674020+00:00",
-      "created_at": "2026-11-24T23:14:54+00:00",
-      "topic": "Huawei found guilty of stealing trade secrets but acquitted of racketeering - BBC",
-      "dossier_id": "2026-11-24-huawei-found-guilty-of-b01ca50dc6",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 10
-    },
-    {
-      "x_tweet_id": "2125137015511363640",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-24T07:58:42.743490+00:00",
-      "created_at": "2026-11-24T07:58:42+00:00",
-      "topic": "Nato chief vows defence against space threat after Russian nuclear satellite reports - BBC",
-      "dossier_id": "2026-11-24-nato-chief-vows-defence-419b8ce29d",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 31
     }
   ],
   "averages": {
-    "BULLETIN": {
-      "count": 6,
-      "likes": 0.17,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 43.83
-    },
     "REPORT": {
-      "count": 27,
-      "likes": 0.11,
+      "count": 26,
+      "likes": 0.19,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 20.15
+      "impressions": 23.96
+    },
+    "BULLETIN": {
+      "count": 5,
+      "likes": 0.2,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 52.0
     },
     "ALL": {
-      "count": 33,
-      "likes": 0.12,
+      "count": 31,
+      "likes": 0.19,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 24.45
+      "impressions": 28.48
     }
   }
 }
