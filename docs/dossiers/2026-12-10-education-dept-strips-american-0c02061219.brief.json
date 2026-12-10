@@ -1,0 +1,79 @@
+{
+  "story_id": "2026-12-10-education-dept-strips-american-0c02061219",
+  "headline_seed": "Education Dept. strips American Bar Association\u2019s ability to oversee law schools - The Washington Post",
+  "brief": {
+    "story_id": "2026-12-10-education-dept-strips-american-0c02061219",
+    "consensus_facts": [
+      "All six outlets' headlines report that the Trump administration / Education Department stripped or revoked the American Bar Association's authority to accredit law schools.",
+      "Only one outlet (CNN) provided full body text; CNN reports the action occurred on Wednesday and frames it as an escalation of a feud between the Trump administration and the ABA, a characterization echoed by the headlines of Reuters ('escalating feud'), Politico, The New York Times, and USA Today."
+    ],
+    "disagreements": [
+      {
+        "topic": "Verb choice / severity of the action",
+        "positions": {
+          "Reuters": "'revokes' the ABA's role accrediting law schools",
+          "The Washington Post": "'strips' the ABA's ability to oversee law schools",
+          "Politico": "'terminates' the ABA's oversight power",
+          "CNN": "'withdraws' / 'stripped away' the ABA's authority to accredit law schools",
+          "The New York Times": "'strips' the ABA's ability to accredit law schools",
+          "USA Today": "'stripped of federal law school accreditor status'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only. Frames the action as part of an 'escalating feud,' emphasizing conflict dynamics between the administration and the ABA rather than regulatory process.",
+      "The Washington Post": "Headline-only. Uses 'strips' and the broad term 'oversee law schools,' framing the move as a loss of institutional authority. No body text to assess emphasis.",
+      "Politico": "Headline-only. Uses the strongest verb, 'terminates,' and the phrase 'oversight power,' casting the action as a definitive end to the ABA's regulatory role. No body text.",
+      "CNN": "Only outlet with full body text. CNN reports the Education Department cited 26 instances of alleged federal-regulation violations and criticized the ABA over the pace of repealing its DEI standards. CNN quotes Under Secretary Nicholas Kent defending the move and ABA Accreditation Council chair Carla Pratt vowing to appeal and warning of risks to students, especially veterans. CNN balances the administration's rationale against ABA pushback, notes Republican support (DeSantis's 'overdue but welcome' post), provides historical context (ABA recognized since 1952), explains the 18-month transition and continued federal student aid eligibility, and ties the action to Trump's April 2025 executive order and prior tensions over the ABA defending judges and law firms.",
+      "The New York Times": "Headline-only. Uses 'strips' and 'accredit law schools,' a neutral-to-critical framing centered on the loss of accreditation authority. No body text to assess emphasis.",
+      "USA Today": "Headline-only. Frames the ABA as the passive object ('stripped of federal law school accreditor status'), emphasizing the loss of official status rather than the political conflict. No body text."
+    },
+    "primary_source_alignment": [
+      "No primary source was located for this story. The Education Department news release, Under Secretary Kent's statement, and the ABA Accreditation Council's statement are referenced only secondhand through CNN's reporting and could not be independently verified against original documents."
+    ],
+    "missing_context": [
+      "Only one of six articles (CNN) had retrievable full body text; the other five are headline-only, so the body-level details below rest on a single outlet and should not be treated as cross-outlet consensus.",
+      "No primary source was available \u2014 the Education Department release listing the alleged 26 violations, Kent's full statement, and the ABA's appeal filing were not in the dossier and could not be checked.",
+      "No outlet in the dossier quantifies how many law schools or students are affected, or how many law schools rely solely on ABA accreditation versus holding separate institutional accreditation.",
+      "CNN notes most law schools are part of universities with other institutional accreditation but does not specify how many students fall outside that protection and could lose federal aid access after the 18-month transition.",
+      "The specific nature of the 26 cited regulatory violations is not detailed beyond the DEI-standards complaint.",
+      "No outlet reports the ABA's or Accreditation Council's full response to the specific alleged violations, only the general statement that there is 'no legal basis to deny recognition.'",
+      "No indication of what alternative accreditor, if any, will assume the role, or how the 18-month transition will operate in practice."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "Only one outlet (CNN) supplied full body text while five are headline-only and no primary source was available, so there is not enough corroborated body-level reporting for a full REPORT or META; a time-sensitive same-day hedge post that flags the single-source depth is the responsible call.",
+    "confidence": 0.4
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+      "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHkzcVVucVM2TzBadFhPcm5TSGVHbk9PbXJsR3lieHpuQ3U0RG5lMWcxdDBuQVFmLXJKUDVtMDViRFQwN2Y2NVpEcjc3OFNoZ2E0aS1zMVBIT3pfTUpvbVdPNWt5RnFKV3lUS2MtdWNCQU9iR1p6ZDVsZDZfVE5seEl6LUZwSUgzeU5NVkE4bzVVMWJMMG5XVDNRSk1xQjlQa2ViTEcwN3M2aUJaZzh4MklldDB6OWJabkNjRVdzQVJDSmhadmxn?oc=5",
+      "title": "Education Dept. strips American Bar Association\u2019s ability to oversee law schools - The Washington Post"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVRMWnU0ZnZhM1VOdjRPNUFzazlzTlpaTmZ4d0lUMjExeERRR0lxendSQXZSOVZiNkZETnFBdXR1MWpxWjNOejRibkthN1hEaW15TEJyNFJka1M4UnVycnNFWEdhcGRhMExqVXp6SThZQXFZNGxaVmV0cVpQLWJrMUItOVZNdEJiMVNqLVFJWUdwUnpjaC1hemdn?oc=5",
+      "title": "Trump administration terminates American Bar Association\u2019s oversight power - Politico"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEkwTS1pVGRNUGNuVnlPQXY2OEJNRFYwZmMzYU1CWjZzNGRBODFPTkwzU2xQeFFFeWZsbGVCSW5PZVpRb3VjQWpvV3hhWElRSmlYRG1IaFhTaUZUM3BJSjZZbWJCbno4SHFEZkFMeGxJdHZzRGZQbDdLZ0liT054OXZNZjN4TVFpR1A0SDNjN2RZcWR6VG1CSHRuSkJEX3NPbFpDU0JhbmZmU0k?oc=5",
+      "title": "Trump administration withdraws American Bar Association\u2019s authority to accredit law schools - CNN"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5",
+      "title": "Trump Administration Strips American Bar Association\u2019s Ability to Accredit Law Schools - The New York Times"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelBYSzJNdWRYcDZrSTVGLTk3Uk8wOXhNSlJsZkZOa0VEZHdXdGxQZ3N0RXBZcWZtOVBJSmNidWZZOUhGODc5OXFDSW9vOXdhOUVVakR5dGRZUTNzalhTTTJXcDRFbE81Z1JfY3JyNFNuVXF2TThXSUNBc2o3NzFzWGhTQWNCaGd6aFhWaGJ6MHo3QktrRHhHRVVDYmh0bjlJMlRJdGxLSjY5X0t1ZGhYbW1YNklpRklha3c?oc=5",
+      "title": "American Bar Association stripped of federal law school accreditor status - USA Today"
+    }
+  ]
+}
