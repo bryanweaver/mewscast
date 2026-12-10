@@ -1,0 +1,95 @@
+{
+  "story_id": "2026-12-09-senate-democrats-block-shell-6c18a14bf4",
+  "headline_seed": "Senate Democrats block \u2018shell bill\u2019 to fund government, avoid shutdown - The Hill",
+  "brief": {
+    "story_id": "2026-12-09-senate-democrats-block-shell-6c18a14bf4",
+    "consensus_facts": [
+      "The US House of Representatives passed a stopgap funding bill aimed at averting a government shutdown ahead of a Friday deadline (corroborated by Al Jazeera English body text and USA Today / Reuters headlines).",
+      "Chuck Schumer, the incoming Senate Democratic Majority Leader, laid out a legislative agenda on Monday, Dec. 8, 2026, built around lowering costs, combating corruption/accountability, and a longer-term vision (corroborated by Associated Press and NBC News body text).",
+      "Schumer's agenda includes banning stock trading by members of Congress and the president, restoring Affordable Care Act tax credits/coverage, raising the minimum wage, ending/defunding the US-Israel war with Iran to lower energy costs, and protections for 'Dreamers' (corroborated by Associated Press and NBC News body text).",
+      "Schumer announced he will not seek re-election when his term ends in 2028 (corroborated by Associated Press and NBC News body text).",
+      "Democrats are set to take control of Congress in January 2027 following November 2026 midterm election wins (corroborated by Associated Press and NBC News body text; Al Jazeera English body text also notes Democrats take over with wide majorities in January)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Size of the incoming Democratic Senate majority",
+        "positions": {
+          "Associated Press": "States Democrats will have 56 seats next year",
+          "Al Jazeera English": "Describes Democrats taking over 'with wide majorities' but gives no specific seat count",
+          "NBC News": "References the 'blue tsunami' but gives no specific seat count"
+        }
+      },
+      {
+        "topic": "Tone on prospects for Schumer's agenda",
+        "positions": {
+          "Associated Press": "Frames the agenda as ambitious but notes Democrats need to win over at least four Republicans and face internal disagreement; Schumer says 'with or without the Republicans'",
+          "NBC News": "Emphasizes Schumer's caution, headlining that he 'did not want to overpromise' and was skeptical Trump would go along"
+        }
+      },
+      {
+        "topic": "House stopgap vote and Iran war funding provision",
+        "positions": {
+          "Al Jazeera English": "Reports the House bill passed 344-74, extends funding through March, and notably does NOT include limits on Iran war funding; details Duckworth's amendment and the naval blockade sticking point",
+          "Reuters (headline-only)": "Headline frames the House vote alongside the Senate failing to advance its own package",
+          "USA Today (headline-only)": "Headline frames the House as 'daring Senate to risk crisis at Christmas'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "USA Today": "Headline-only in dossier. Frames the House action as an aggressive political gambit \u2014 'daring Senate to risk crisis at Christmas' \u2014 emphasizing confrontation and holiday stakes. No body text available to assess substance.",
+      "Al Jazeera English": "The only full-text outlet on the shutdown/funding thread. Leads on the House passing the stopgap bill (344-74) ahead of Friday's deadline, extending funding through March. Heavily emphasizes the Iran war funding angle \u2014 Duckworth's amendment, the naval blockade sticking point, and the omitted Iran limits \u2014 plus the FISA Section 702/70 surveillance reauthorization. Highlights Trump's threat to pull troops and cut Ukraine aid, and the holiday air-travel impact. International framing centers foreign-policy and civil-liberties stakes more than domestic politics.",
+      "Politico": "Headline-only in dossier. Frames a procedural/institutional angle \u2014 Senate Democrats setting term limits for top committee spots. This is a different story thread (internal Senate Democratic rules) and does not corroborate the shutdown or Schumer-agenda threads.",
+      "Associated Press": "Full-text, wire interview-driven. Leads on Schumer's agenda as incoming Majority Leader \u2014 stock-trading ban, ACA tax credits, tariff repeal, Iran war defunding. Frames it around 'economic populism with a middle American flavor,' and foregrounds practical obstacles: needing four Republicans, filibuster uncertainty, internal caucus tension, and the need for Trump's signature. Notes voter frustration with both parties.",
+      "Reuters": "Headline-only in dossier. Frames the story as a contrast between chambers \u2014 House votes to avert shutdown while the Senate fails to advance its own package. Neutral wire phrasing. No body text available to assess detail.",
+      "NBC News": "Full-text. Leads on Schumer laying out his agenda in three 'buckets' ('down payment bills,' 'empowering our chairs,' 'vision for the future'). Frames around Schumer's own caution \u2014 headline and subhead stress he 'did not want to overpromise' and was skeptical of Trump cooperation. Ties the agenda to the midterm 'blue tsunami' and voter rebuke of Trump on economy, immigration, and the Iran war."
+    },
+    "primary_source_alignment": [
+      "No primary sources (roll-call votes, bill text, floor transcripts, press releases) were located for this story, so no alignment check against underlying documents is possible.",
+      "The 344-74 House vote count and Schumer's floor-speech content appear only in secondary outlet reporting (Al Jazeera English for the vote; NBC News and AP for the speech) and could not be verified against a primary roll call or transcript."
+    ],
+    "missing_context": [
+      "The dossier conflates at least two distinct story threads: the House stopgap/shutdown fight and Schumer's incoming-majority agenda. The headline seed ('Senate Democrats block shell bill to fund government') is not directly supported by any full-text article in the dossier \u2014 no outlet body text describes Senate Democrats blocking a 'shell bill.'",
+      "Only two outlets (Associated Press, NBC News) provided full body text on the Schumer agenda, and only one outlet (Al Jazeera English) provided full body text on the shutdown/funding mechanics. The remaining three outlets (USA Today, Politico, Reuters) are headline-only and cannot corroborate body-level claims.",
+      "The 344-74 House vote figure is single-sourced to Al Jazeera English in this dossier and is not independently corroborated by any other full-text outlet.",
+      "No outlet in the dossier explains the specific mechanics of the 'shell bill' referenced in the headline seed, nor documents the actual Senate vote or procedural block that the story ID implies.",
+      "No outlet details the exact text, status, or vote on Senator Duckworth's Iran war funding amendment beyond Al Jazeera's description of ongoing negotiations.",
+      "The practical path from House passage to Senate action and a signed law \u2014 including whether the stopgap actually averted the shutdown by the Friday deadline \u2014 is unresolved in the available body text.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "The dossier spans multiple distinct threads (House stopgap vote, Schumer's agenda, Senate Democratic committee rules) with materially different framings across outlets, several key outlets are headline-only, and no primary source was located \u2014 making a coverage-level report more honest than a straight REPORT that would overstate consensus.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNnZNbEdfNEdELS12VG84UzZUaFUyOC1uT1AxMmZuU1Y3OUdMeVg0OVBLSWlOYWk4M1ZRcTNic1pOQk1sVl9EWkZxRUp4ZW5ORjVjUl9Ya0I3R0hBcF94U3BsdkpnSWZfcy1EeXU3Z25jWmtGaDczc1JaRmpjb1UzLW5uaWhwVmJTcHhkMWNPM2ZZakF3bkpoMEcyQkh3YnJZSFYwMzg0SUhXaWplTlM3WWVsUUl4QXlKcFo0Rlp3?oc=5",
+      "title": "House votes to avert shutdown, daring Senate to risk 'crisis at Christmas' - USA Today"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFo0eldNNzF1UjhQUEljamVQQ2ZkOXdqZXlrR3lHRjkyd1FHSEJEU01IYWx6bzJ3UmNxQlBrMFBxRFEwMjhBZHhETmxQNVdTWmRfNVl1VFNRZmVCekVLbGNKeG43X1ZjZ2tIMl9iLVNhLWwyRDBfTE1qbWo2bG15MTRsSENDSGJXQjRYa2M3UWJKaFhULWRKeWRkUy1sYkhGUGYzZWFfSGVGd9IBrwFBVV95cUxPLVp6eEVDa2tfNzZTWWdrcW9WZU5ZbUdSTC1iX05Vb09jcExwTWRXWmNneDgzLXQ5Y3Y2NEs1Y05BcEl3WVlDejhFYnhfZVFLbmduWjJPMmt4ZXpFX0NlSmxYSzloTTNkWURhLTgxVG81SVo5S1EwcVU2WGtObUtGc2VWSlVUTW5iazNZaE5saEJYYlRwcC1NaHl6UEt5UlhyX3NUY3VVUlkxT2NNbE1r?oc=5",
+      "title": "US House passes stopgap funding bill as government shutdown looms - Al Jazeera"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3N2RVcwemJrR1R3emFjTXMzQU9odnFRMFE3eER5VWg1TnZPSVlIVEY3bmhaU1VlWFB4OE5tX2QxTXdjSXpzaF9xQlllQTAwOTNVUmlQZGhCZUpKMV8zbGxzay1GazdpMVdMNFJ0Q1RINXpVQXMwLVMwUmhjeUJhZ21uV3YyZjdYNGszRTFpajJmUEQxaHlGMDhB?oc=5",
+      "title": "Senate Democrats set term limits for top committee spots - Politico"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFdSSHZCTTNORXM3bXRobXlaSlJmTUNaNHFWblNVem9QazV2ZlUwWmdGOEJscFdwQlRtdGdEMVJJV0RwNjRPQ0RnLXRnQkRFYlpBQ0gtcV94VnMxVlZyNGZ2VWlZeTJRQnk4Q0hHbk1CSGZsdTBqaWtGVXMzdG1FazhoMmphNXdhWmFMR2UyaXZHM1VF?oc=5",
+      "title": "Democratic majority will start with bills on stock trading, healthcare and tariffs, Schumer tells AP - AP News"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+      "title": "US House votes to avert shutdown as Senate fails to advance its own package - Reuters"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHV6UTEyTEFvMXV4ZzFoeDU2RWdiLTRlYWRhS3d2WWpKMmpkUjIyRmFLNS1JYi01UDlqamRQYTlJdW9jcXBUZUZNSkJVeFZaZUFUOGtvbjYwVUIxQ25PZk5LampySkVob28yamNvOUpZYlNtNEdOelVPM0k2bk10VGZwRkh1RU1fOTFyZ0RqUG5pUzVwcVhiOENxMy10MW9TQ3EwMEJ5b2ZjVVhDZnZ0MkF2aU9tNVJZLVRWSXByNA?oc=5",
+      "title": "Chuck Schumer lays out legislative agenda for Senate Democrats - NBC News"
+    }
+  ]
+}
