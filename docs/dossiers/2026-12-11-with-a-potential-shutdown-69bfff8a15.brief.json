@@ -1,0 +1,90 @@
+{
+  "story_id": "2026-12-11-with-a-potential-shutdown-69bfff8a15",
+  "headline_seed": "With a potential shutdown looming, Senate will vote on government funding bill - NPR",
+  "brief": {
+    "story_id": "2026-12-11-with-a-potential-shutdown-69bfff8a15",
+    "consensus_facts": [
+      "The House passed a short-term government funding bill to avert a shutdown ahead of a Friday deadline; CBS News reports the vote was 344 to 74, and CNN corroborates House passage of the measure.",
+      "The House-passed bill would keep the government funded through March (CBS News specifies March 19; CNN describes it as funding the government for roughly three more months into March).",
+      "The Senate's broader, more expansive funding package stalled after a procedural vote failed; CBS News reports the vote failed 45 to 50, and CNN corroborates that talks on the broader package collapsed.",
+      "Senate Majority Leader John Thune said the Senate would move to vote on the House-passed bill to keep the government open, per both CBS News and CNN.",
+      "The Senate's broader package sought to pair government funding with items including the National Defense Authorization Act, a farm bill, an extension of warrantless surveillance/spy powers, and defense supplemental funding, per both CBS News and CNN.",
+      "A sticking point in negotiations was a provision on the Iran conflict, with Democrats pushing to restrict Pentagon funding to defensive purposes, per both CBS News and CNN.",
+      "House Speaker Mike Johnson argued the House's narrower bill was the responsible path forward, per CBS News, while CNN notes Johnson made concessions to his right flank that delayed other priorities."
+    ],
+    "disagreements": [
+      {
+        "topic": "Attribution of blame for the stalled broader package",
+        "positions": {
+          "CBS News": "Quotes Schumer framing the failure as Thune 'forcing a vote on a sprawling legislative package without bipartisan agreement on its scope, substance, or path forward,' and notes Democrats wanted to see full language before proceeding.",
+          "CNN": "Frames Thune as lamenting that Democrats 'have no incentive now to work with us,' emphasizing the GOP's collapsed ambition and Thune's frustration; leans into Thune's account that the House plan 'very much aligned' with Democratic leaders' priorities."
+        }
+      },
+      {
+        "topic": "Framing of who 'won' or whose priorities prevailed",
+        "positions": {
+          "CBS News": "Presents the House bipartisan bill neutrally as the easier, responsible path; quotes Jeffries calling for a swift Senate vote.",
+          "CNN": "Emphasizes Republican frustration that they are punting decisions to a Democratic-led Congress, and quotes Thune characterizing the outcome as aligned with Murray, Schumer, and Jeffries."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Four separate Reuters entries are headline-only with no retrievable body text. Headlines track the evolving story across time: 'Senate lawmakers shift focus to narrow spending bill,' 'US Senate fails to advance its own government funding bill,' and 'US Senate poised to pass spending bill to avert government shutdown.' Neutral wire phrasing ('poised to,' 'fails to advance,' 'shutdown clock ticks'). Because no body text is available, Reuters contributes labels, not corroborated reporting.",
+      "The New York Times": "Headline-only (the body is an aggregated Google News link list, not article text). Headline 'Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill' frames the story around receding risk ('Dims') and the procedural move to a 'stopgap' vote. No retrievable body to analyze.",
+      "CNN": "Full body text. Leads on Thune's frustration and the collapse of the GOP's ambitious year-end megabill, framing the shutdown aversion as a consolation prize. Emphasizes intra-Republican tension (House vs. Senate, Johnson's concessions to his right flank) and the political consequence of punting priorities to a Democratic-led Congress. Quotes Thune extensively and Trump ('I think we'll avert it'). Buries the hard vote counts (does not cite the 344-74 or 45-50 figures) in favor of political narrative. Notes the Iran defense-supplemental dispute as 'all but dead.'",
+      "CBS News": "One full-text article plus two headline-only entries (one of which is navigation boilerplate with no story content). The full article leads on the procedural mechanics and hard numbers: the 344-74 House vote, the failed 45-50 Senate procedural vote, and the March 19 funding date. Presents competing quotes from Thune, Johnson, Cole, Jeffries, and Schumer in a balanced he-said structure. Frames the House bill as 'the easier path' and 'the responsible thing to do' via sourced quotes rather than editorial voice. The second CBS headline ('Senate Democrats block shell bill') in the NYT link-list leans harder on Democratic responsibility than CBS's own body text does."
+    },
+    "primary_source_alignment": [
+      "No primary sources (roll-call records, the bill text, or official floor transcripts) were located for this story. The reported vote counts (House 344-74 and the failed Senate procedural vote 45-50) come solely from CBS News's body text and could not be verified against an underlying document.",
+      "Specific provisions attributed to the House bill (full-year appropriations for the legislative branch, military construction, and Veterans Affairs; funding through March 19) are reported by CBS News but unconfirmed by any primary document in this dossier."
+    ],
+    "missing_context": [
+      "Only two of the seven dossier entries (CNN and one CBS News article) contain substantial retrievable body text; all four Reuters entries, the NYT entry, and two CBS entries are headline-only or boilerplate. Consensus here rests on just two full-text outlets.",
+      "No primary source was available \u2014 no roll-call vote record, no bill text, and no official floor transcript \u2014 so all vote counts and bill provisions rest on secondary reporting.",
+      "No outlet in the retrievable text quantifies the dollar size of the disputed defense supplemental or the full scope of the stalled broader package.",
+      "The exact Friday date of the shutdown deadline (and thus how much time remained) is referenced but not pinned to a calendar date in the retrievable text.",
+      "No outlet reports the expected timing or vote margin for the Senate's anticipated Friday vote on the House-passed bill, leaving the outcome's certainty unstated.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Two full-text outlets (CNN and CBS News) reported the same event with materially different emphasis \u2014 CBS leads on procedural mechanics and hard vote counts while CNN leads on GOP frustration and collapsed ambition \u2014 and no primary source exists to anchor the numbers, making this a coverage-divergence story rather than a straight REPORT.",
+    "confidence": 0.58
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+      "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5",
+      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill - The New York Times"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+      "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5",
+      "title": "US Senate fails to advance its own government funding bill to avert a shutdown - Reuters"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
+      "title": "Senate expected to vote to avert government shutdown as broader compromise with Democrats languishes - CNN"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5",
+      "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls - CBS News"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFlTR3RTS201UWFoZ015ZGp4OHd0YU5HcE9yQ1ZuTnM5QzFXSXRfbWdKaGw3VE9uR1ZWU25ZTTNOVjVFT1Q1OWYwckVuZTV1Sy1Rcml1X2g0R2pQakR2aHhaYll2S0ZnTEh4a0otVWJ3Unprek11dE4tTU9lQnVtT0ZiRUx6bXdMYk1kMHBwV25FeldxUm5IcUw0Tm5HNFhNcjU3SDVXSVJiVGQ0eURubXk5MlZEaHBqSnk4?oc=5",
+      "title": "Senate to vote on House-passed funding bill to avoid federal government shutdown - CBS News"
+    }
+  ]
+}
