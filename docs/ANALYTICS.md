@@ -1,6 +1,6 @@
 # Mewscast Analytics
 
-*Last updated: 2026-12-10 10:54 UTC*
+*Last updated: 2026-12-11 11:50 UTC*
 
 Tracking engagement for posts from the last 30 days.
 
@@ -12,10 +12,10 @@ Tracking engagement for posts from the last 30 days.
 
 | Metric | Total | Since Last Run |
 |--------|-------|----------------|
-| Posts tracked | 852 | - |
-| Likes | 911 | +0 |
-| Reposts | 155 | +0 |
-| Replies | 887 | - |
+| Posts tracked | 854 | - |
+| Likes | 913 | +0 |
+| Reposts | 156 | +0 |
+| Replies | 889 | - |
 
 ### X (Twitter)
 
@@ -49,4 +49,4 @@ Oil up 25% since ...
 
 ---
 
-*Data snapshots: 26560 total across 1078 posts*
+*Data snapshots: 26632 total across 1080 posts*
