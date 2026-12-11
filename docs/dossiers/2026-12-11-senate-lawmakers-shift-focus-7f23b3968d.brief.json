@@ -1,0 +1,57 @@
+{
+  "story_id": "2026-12-11-senate-lawmakers-shift-focus-7f23b3968d",
+  "headline_seed": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
+  "brief": {
+    "story_id": "2026-12-11-senate-lawmakers-shift-focus-7f23b3968d",
+    "consensus_facts": [
+      "Only one article in the dossier (CBS News) contains substantial body text; the Reuters article is headline-only and the New York Times entry is a headline cluster linking to other outlets. Consensus facts are therefore limited to what multiple headlines share.",
+      "Multiple outlet headlines (Reuters, The New York Times, The Hill, AP News, Yahoo, Roll Call, CBS News, FEDagent, ABC News) reference the Senate shifting focus to a House-passed stopgap spending bill as a government shutdown deadline approaches.",
+      "Multiple headlines indicate a broader Senate funding deal stalled or failed to advance while the House-passed short-term measure became the vehicle to avoid a shutdown."
+    ],
+    "disagreements": [
+      {
+        "topic": "Attribution of responsibility for the stalled broader deal",
+        "positions": {
+          "CBS News": "Reports both sides' framing: Thune says Democrats blocked the Senate legislation and 'have no incentive now to work with us,' while Schumer blames GOP inability to reach internal agreement and House leaders jamming the Senate with a slimmed-down plan.",
+          "The New York Times (headline cluster)": "Linked headlines frame it variously \u2014 The Hill headline says 'Senate Democrats block shell bill,' while CBS's own headline frames a 'broader Senate deal stalls.'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier. Frames the story as a tactical pivot ('shift focus to narrow spending bill') under time pressure ('as shutdown clock ticks'). Neutral wire phrasing; no body text available to assess emphasis.",
+      "The New York Times": "Provided as a headline cluster rather than a single body-text article. Its own headline ('Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill') leads with de-escalation and reassurance ('Threat Dims'). The aggregated cluster mixes framings across outlets, including The Hill's partisan 'Senate Democrats block shell bill' and more neutral 'shutdown risk ebbs' constructions.",
+      "CBS News": "The only full-text source. Leads with Thune's decision to move the House-passed bill and his 'we play the hand we're dealt' quote. Reports that the broader deal faded after Senate Democrats blocked the legislation. Gives space to both Thune (blaming Democrats' lack of incentive) and Schumer (blaming GOP disarray and the House 'jamming' the Senate). Notes substantive stakes: the broader package would have wrapped the farm bill, health provisions, and the NDAA with a warrantless surveillance extension; Democrats sought language barring Pentagon funds for offensive purposes in the war with Iran. Includes Trump calling the House bill 'very simple' and predicting a shutdown would be averted. Funding deadline stated as 12 a.m. Dec. 12; House bill funds through March 19."
+    },
+    "primary_source_alignment": [
+      "No primary sources (roll-call votes, bill text, floor transcripts, or official press releases) were located for this story. Alignment between reporting and underlying documents could not be assessed."
+    ],
+    "missing_context": [
+      "Only one of three dossier articles (CBS News) has retrievable full body text; the Reuters entry is headline-only and the NYT entry is a headline aggregation. This is a single-source-body dossier, so most substantive detail rests on CBS News alone and cannot be independently corroborated within this dossier.",
+      "No roll-call vote tallies or exact vote margins are provided for either the House passage or the blocked Senate measure.",
+      "No primary source documents were available \u2014 no bill text for the House-passed CR, no floor transcript of Thune's or Schumer's remarks beyond CBS's quotation.",
+      "The specific content and status of the disputed provision barring Pentagon funds for offensive purposes in the war with Iran is described only via CBS; no detail on its legislative vehicle or current standing is corroborated.",
+      "No outlet in the dossier with body text addresses the practical impact on federal workers or agencies if the Friday vote were to fail.",
+      "No apparent instruction-injection attempts were detected in the article bodies."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Only one outlet (CBS News) supplies full body text, so there is insufficient multi-outlet body-level divergence to justify a META, and no primary source to anchor a PRIMARY post. A straightforward REPORT attributing the substantive details explicitly to CBS News, with the single-source limitation disclosed, is the responsible format.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+      "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5",
+      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill - The New York Times"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hRjVrYmdScHY1TnhyelFGelhDUjFyaTFRc1ZUWkpEUUpycWNZcGw5VFBIdXdmNmJOSlFZYkV0bXZKc1FHT3pfUFp1clVja3NJYlpHcjJPazVXMXJqc3lGdUQ5NFJpbFVaTFlaTVVXLXJ5RURaTnlBWHQxMGxCdw?oc=5",
+      "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown - CBS News"
+    }
+  ]
+}
