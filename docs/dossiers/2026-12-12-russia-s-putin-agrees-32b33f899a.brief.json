@@ -1,0 +1,125 @@
+{
+  "story_id": "2026-12-12-russia-s-putin-agrees-32b33f899a",
+  "headline_seed": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
+  "brief": {
+    "story_id": "2026-12-12-russia-s-putin-agrees-32b33f899a",
+    "consensus_facts": [
+      "President Trump announced on Friday (Dec. 11, 2026) that Putin agreed during a phone call to holiday ceasefires in Ukraine (Axios, AP, NBC News, Al Jazeera).",
+      "Two ceasefire windows were agreed: Dec. 31 through Jan. 2 (New Year's) and Jan. 6 through Jan. 8 (Orthodox Christmas) (Axios, AP, NBC News, Al Jazeera).",
+      "A possible additional ceasefire covering Dec. 24-26 is still 'being considered by both sides' and was not confirmed (Axios, AP, NBC News, Al Jazeera).",
+      "The Trump-Putin phone call lasted 45 minutes (Axios, AP, NBC News).",
+      "Trump and Putin finalized a prisoner exchange of 3,404 prisoners, half from Russia and half from Ukraine (Axios, AP, NBC News).",
+      "The prisoner exchange had been previously agreed in negotiations in Abu Dhabi (AP, NBC News).",
+      "Putin aide Yuri Ushakov said it was Putin who proposed the ceasefires, and that Trump 'immediately supported' the proposal (Axios, AP, NBC News).",
+      "Trump described the conversation as a 'very productive' / 'constructive' conversation (Axios, AP, NBC News).",
+      "Zelensky had a separate phone call with Trump lasting more than 50 minutes, after which he voiced support for the ceasefire and said he wanted it to also cover Dec. 24-26 (Axios, AP, NBC News).",
+      "Zelensky said the moment could give people 'a real chance/opportunity to feel that diplomacy and leadership' work, and expressed hope of not having to return to war (Axios, AP, NBC News).",
+      "Russia observes Orthodox Christmas on Jan. 7, while Ukraine moved its official Christmas celebration to Dec. 25 during the war (Axios, AP, NBC News)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Whether Zelensky was mentioned in Trump's announcement",
+        "positions": {
+          "Associated Press": "Emphasizes that Trump's announcement 'made no mention of Ukrainian President Volodymyr Zelenskyy,' framing it as evidence of Trump's Putin-centric strategy.",
+          "Axios": "Does not frame the omission; instead details the separate Trump-Zelensky call and the tensions within it.",
+          "NBC News": "Reports the separate Zelensky call and support without highlighting any omission from Trump's post."
+        }
+      },
+      {
+        "topic": "Journalist release as part of the deal",
+        "positions": {
+          "Associated Press": "Reports Putin said Trump committed to freeing Russian journalist Mikhail Akinchenko, arrested by DHS, and details the IEEPA basis for the arrest.",
+          "Axios": "Does not mention the journalist release.",
+          "NBC News": "Does not mention the journalist release.",
+          "Al Jazeera": "Does not mention the journalist release."
+        }
+      },
+      {
+        "topic": "Tone/difficulty of the Trump-Zelensky call",
+        "positions": {
+          "Axios": "Reports the call was 'not easy,' Trump raised his voice, cited an Elon Musk claim and a disputed TV interview about Ukrainian men being killed, and that Zelensky pushed back \u2014 sourced to a person with knowledge of the call.",
+          "Associated Press": "Does not report tension; frames the Zelensky call as cooperative, with Zelensky crediting Trump.",
+          "NBC News": "Does not report tension; frames Zelensky as supportive."
+        }
+      },
+      {
+        "topic": "Characterization of the agreement's significance",
+        "positions": {
+          "Associated Press": "Calls it 'a modest step forward' that falls short of lasting peace.",
+          "Al Jazeera": "Frames it as a mediated agreement amid deadly attacks that killed 29 people on Friday.",
+          "NBC News": "Emphasizes that Putin 'has repeatedly rejected calls for a permanent ceasefire' nearly five years into the war."
+        }
+      },
+      {
+        "topic": "Prisoner return date",
+        "positions": {
+          "Associated Press": "Ushakov said prisoners would return home on Dec. 15-16.",
+          "Axios": "Says prisoners will be released 'ahead of the holidays' without specific dates.",
+          "NBC News": "Does not specify a return date."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only aggregation (Google News RSS cluster). Leads with 'Russia's Putin agrees to a holiday ceasefire,' centering Putin as the actor. Provides no retrievable body text \u2014 functions as a link roster of other outlets' coverage.",
+      "The New York Times": "Headline-only. Frames it as a joint action \u2014 'Trump and Putin Announce Holiday Cease-Fire' \u2014 crediting both leaders symmetrically. No body text available to assess emphasis.",
+      "Axios": "Most detailed and most skeptical framing. Leads on the Dec. 24-26 'sticking point,' casting the whole deal as conditional and 'in question.' Uniquely surfaces the contentious Trump-Zelensky call (raised voice, Musk comment, disputed TV anecdote). Notes the U.S. failed to reach a similar deal in 2025 and that it's unclear whether the truce covers long-range strikes.",
+      "Bloomberg": "Headline-only (body is a bot-check/paywall block). Headline 'Trump Says Putin Agrees to Holiday Ceasefire in Phone Call' attributes the claim to Trump. No analyzable body.",
+      "Associated Press": "Comprehensive wire framing with a critical edge. Leads on Trump's announcement but repeatedly foregrounds that it made 'no mention of' Zelensky and amounts to a 'modest step' short of lasting peace. Uniquely reports the Akinchenko journalist-release element and Putin's gratitude. Provides extensive context: casualty estimates, the Melania Trump-brokered Oleshky/Kherson truce, Trump calling Putin 'my friend,' Trump rejecting new Russia sanctions, and the upcoming G20 in Miami.",
+      "NBC News": "Co-bylined with AP. Leads on Trump's announcement but frames against a backdrop of Putin having 'repeatedly rejected calls for a permanent ceasefire.' Injects the heaviest casualty context \u2014 19,000+ civilians killed and CSIS troop-death estimates (125,000-150,000 Ukrainian, ~450,000 Russian). Page is cluttered with unrelated subscriber links.",
+      "Al Jazeera English": "Brief NewsFeed item. Frames it as 'Trump-mediated' and juxtaposes the ceasefire announcement against 'deadly attacks that killed 29 people on Friday,' emphasizing ongoing violence alongside diplomacy. Notes Zelensky backed the proposals."
+    },
+    "primary_source_alignment": [
+      "No primary source (e.g., Trump's full Truth Social post, the Kremlin readout, or Zelensky's full statement) was provided in the dossier. Claims rest on outlet paraphrases of Trump's Truth Social post and Ushakov's and Zelensky's statements.",
+      "The direct quotes attributed to Trump ('Holiday Ceasefire from December 31st through January 2nd... January 6th through January 8th') and the 3,404 prisoner figure are consistent across Axios, AP, and NBC, lending them reliability despite the absence of the primary text."
+    ],
+    "missing_context": [
+      "No outlet confirms whether the ceasefire covers only front lines or also suspends long-range strikes \u2014 Axios explicitly flags this as unknown.",
+      "No source provides independent verification of the Dec. 24-26 extension; it remains a Trump/Ushakov characterization of what 'both sides' are considering.",
+      "Independent confirmation of the prisoner-exchange implementation is absent; the return dates (Dec. 15-16 per Ushakov) and the exchange itself are reported as announced, not as completed.",
+      "The Akinchenko journalist-release claim appears only in AP, sourced to Putin's televised remarks; the U.S. side's confirmation of any commitment is not independently reported.",
+      "No outlet reports Russia's own on-record characterization of whether it considers these ceasefires binding or merely proposed, beyond Ushakov's framing.",
+      "The full primary texts (Trump's Truth Social post, the Kremlin readout, Zelensky's Telegram/X statement) were not included in the dossier, so all quotes are outlet-filtered.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "At least four outlets with body text report the same core event but with materially different emphasis \u2014 AP and NBC foreground Putin's rejection of permanent peace and the omission of Zelensky, Axios foregrounds the unresolved Dec. 24-26 sticking point and a tense Trump-Zelensky call, and Al Jazeera foregrounds same-day deadly attacks \u2014 making the divergence in framing, not the facts, the story.",
+    "confidence": 0.8
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3UxR3ByNVNjaVFFQ09qaHJyWFg1MDJQZjB4cTFjZXZna3RWV3hlcmVTbk5DaVpjTDZxc0NmLTdFX1VRbWtiLVJVWVZZMTdHdWlkYWFDa1BlUWI2QXRCaHBacjhlZno2SFI2NENQTlZIRnNVeHpvZzBFQXo2VlE4djVwNDlkMVFtQS1UWXpmcXBoZTNIeGdKMg?oc=5",
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War - The New York Times"
+    },
+    {
+      "outlet": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5",
+      "title": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point - Axios"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkJJUXpkbjFaZVNkM2o0WUl3dFVsTFFQaDVwNVdKTElFNlVXaGdCamxSTWVXaUVwajMzZ3Q0VnhUWDlHeHBfYW9fUURoc29yc2RxSzl0TXFaUTZMV3RzYi1OZmtYMExmVTVuTDE4b0FhVFdqcm1tRDRoV3pUZV9nWmJ6dVZyV3Z2Q3B4dDQ3eVBjdGYtU0Jnb0RsczVqc25vN3hZZnJocFBDQVhNelE?oc=5",
+      "title": "Trump Says Putin Agrees to \u2018Holiday Ceasefire\u2019 in Phone Call - Bloomberg.com"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5",
+      "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange - AP News"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDBLLTl0eGsxZFNNOU1GNmxMV19qVlp1MlhmeHB4amVLeDNoZEhCVXZCZElFcy1BZTB4Z01QNXJTNzlHRmV3c1lPd1BXcVJteUVoS0hTeC04YTJzYkMxckRNd182SGxjZE1aZnpkeUhDcDczY3FwLTQxSnprdGJnOVkwYjRYUHphVzlNdWVlSHI1bGJwc3g4TFFaTXRBLTZQSVhaelM2dw?oc=5",
+      "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine - NBC News"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONndpZVJidnFDRTdJejgtTEpaczJPTnFEcEQxOEpaTm9nYjVXNmdEdlB6Q0FHZk8wcW0xbzdkNGFOdFJfSjgtN2lfTlVDVF9QckcyWkJWeGFjdEsySjlUaVFiTnd1dVVxTWU2alhLWFBNRlF4ME80UjFWZ0FhQnloSnVKc3JYT1hPT3pGVlFLcEpvcTl6UXhrNGkyYk9YQTJpTjZiVWdRUy1mS3V0YVHSAbMBQVVfeXFMTXFkdmVHcWkwWDBwa3A3Y2txNDFVQmZBUmI0dmcySjNoa3lnWkgxTmM1bXQwcVd4dVZOSFl0WVlSa3g2SnFCTFJpWVpCb3FYaTZKOG9RbE5qSnBEWDhUazVuRW1NelZIOVhBUzRYaTROZERiV0tFVEJuQ1F3ZE9aX0xjbGhZSUtGOXFpRnBkUkxNUEFmM1JIYWRUU2NzM1BqdnNaaVE1OTd2Wl9UWFZtLWRHQ2c?oc=5",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires - Al Jazeera"
+    }
+  ]
+}
