@@ -1,0 +1,93 @@
+{
+  "story_id": "2026-12-12-gunman-bearing-a-swastika-a9776aa4f8",
+  "headline_seed": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
+  "brief": {
+    "story_id": "2026-12-12-gunman-bearing-a-swastika-a9776aa4f8",
+    "consensus_facts": [
+      "A shooting occurred at a Milwaukee Islamic center/mosque on Friday, December 11, 2026, during Friday prayers.",
+      "Police described the incident as a 'targeted attack' on the Muslim community.",
+      "One person was killed and another wounded in the attack.",
+      "The gunman was shot and killed by an armed individual/bystander outside the mosque.",
+      "Milwaukee Police Chief Jeffrey Norman said the armed individual's intervention prevented a worse outcome ('a lot worse' / 'prevented multiple casualties').",
+      "The gunman wore body armor marked with a swastika."
+    ],
+    "disagreements": [
+      {
+        "topic": "Suspect's age (body text vs. headline)",
+        "positions": {
+          "Al Jazeera English": "19-year-old suspect",
+          "Associated Press": "Headline states a 19-year-old man (headline-only, not full body)"
+        }
+      },
+      {
+        "topic": "Level of detail on suspect identity",
+        "positions": {
+          "Al Jazeera English": "Names suspect as Kaiden Fitterer and states he livestreamed the attack",
+          "CNN": "Describes a gunman in swastika-marked body armor and a livestreamed shooting but does not name the suspect in the provided text"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Headline-only in this dossier. Frames around the suspect's age (19) and the 'targeted attack' police characterization, attributing the framing to police ('police say'). Neutral wire phrasing. No body text available to assess emphasis.",
+      "The Washington Post": "Headline-only. Uses 'targeted attack' in quotes and attributes it to the police chief, emphasizing the official source. Frames the location as a 'Milwaukee Islamic center' rather than 'mosque.' No body text to assess further.",
+      "Al Jazeera English": "Only full-body international source. Leads with the swastika and 'targeted attack' framing, foregrounding the anti-Muslim and extremist dimension. Names both the suspect (Kaiden Fitterer) and victim (David Alston, 21), describes livestreaming and military-grade gear via witness Keenan Brown, and places the event in a broader pattern \u2014 CAIR's reports of coordinated bomb threats to 100+ mosques, Texas mosque arson, Trump briefing, and responses from Muslim officials (Mamdani, El-Sayed, Hammoud) and nationwide mosque security measures. Notes anti-Muslim commentator Laura Loomer's unsupported claim and labels it 'without evidence.'",
+      "The New York Times": "Two headline-only entries (a live-updates page and a standard story). Both lead with 'At Least 1 Dead' and 'targeted attack,' attributed to police. Cautious, death-toll-forward framing. No body text available to assess emphasis.",
+      "NBC News": "Headline-only 'What we know' explainer format, signaling a developing-story roundup. Uses the center's name (Islamic Da'wa Center). No body text to assess emphasis.",
+      "CNN": "Full body (video description). Frames around the heroic armed bystander who 'killed gunman...preventing a lot worse tragedy,' leading with the intervention rather than the victim. Emphasizes Police Chief Norman's quotes and the livestreamed 'targeted attack on the Muslim community' characterization. The text is largely a video-segment index, so broader context is thin."
+    },
+    "primary_source_alignment": [
+      "No primary source documents (police statements in full, charging documents, livestream verification records) were located for this story. Alignment cannot be assessed.",
+      "Al Jazeera notes Reuters independently verified the body-camera/livestream video; this is the closest thing to primary-source corroboration in the dossier, but the underlying video itself was not provided."
+    ],
+    "missing_context": [
+      "Five of seven dossier entries (AP, Washington Post, two NYT entries, NBC) are headline-only. Only Al Jazeera English and CNN provided substantive body text, and CNN's is largely a video-segment index. Most 'consensus' rests on these two bodies plus corroborating headlines.",
+      "The suspect's name (Kaiden Fitterer) and the victim's name (David Alston, 21) appear only in Al Jazeera's body text, attributed to 'several US media outlets' \u2014 single-sourced within this dossier and not independently confirmed by a second full-body outlet here.",
+      "No outlet in the dossier states a confirmed motive beyond the swastika symbolism and police's 'targeted attack' characterization; El-Sayed's 'radicalised by online extremism' remark is attributed to a senator-elect awaiting investigation, not a finding.",
+      "The identity of the armed individual who shot the gunman is explicitly unidentified across sources.",
+      "No outlet confirms whether the Milwaukee Islamic Dawah Center was among the mosques that received the recent coordinated bomb threats CAIR reported.",
+      "No independent verification is provided for Laura Loomer's claim that the center is 'a hotbed for extremism'; Al Jazeera flags it as made 'without evidence.'",
+      "No full casualty details, weapon specifics beyond 'military-style rifle,' or official law-enforcement statement text are available in the dossier.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Seven dossier entries across multiple outlets cover the same event, but five are headline-only and the two with body text (Al Jazeera, CNN) frame it differently \u2014 Al Jazeera foregrounds the anti-Muslim extremist pattern and names the parties, while CNN leads on the heroic armed bystander. The divergent framing and heavy headline-only reliance make this a coverage-report story rather than a straight REPORT.",
+    "confidence": 0.55
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+      "title": "19-year-old man kills 1 and wounds another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say - AP News"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtteXoxZE9scG8zbnF0RmZReFNFVFNBQWxqS2hXUldfTWc4dDUtQVRrRmVnaHRVMWh1UjBodlNTUWpJLWtWY1Z5T3MwZS1iWUpvS3VCR0Z6RlZlQ0c0MEpIWXFKWF9zVUp2bVVtWWFJZldxenpiU0RNR1lWVXoyQ2tUOXMyUEJmUnFfYVhOcnJQWGRfNjhLSzQxNHFkOWppckZiQ3JB?oc=5",
+      "title": "One killed in \u2018targeted attack\u2019 on Milwaukee Islamic center, police chief says - The Washington Post"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEIzOFdRUmxNTzk3WXVfd2owN0l6SEktd2RQdlhVR05wV0UtUXNESHE0Q0RHZDFyQXhNZmNTYzlKTGNLNlN3a1dhYUR2MFZKSFdldzRuQnFBbmlZY2lTUlRBTjJTcGNpU3RWUHhfS25GRVAwRzhxWnczSGZCS3hwQ3Y5NUZ3NUY2LVI0S19vRUZZb25zMUUzVl9aeWpJeEl2bUdCRURUdngtZGUz0gGyAUFVX3lxTFBVNnJEWFh2T1daQXEyanYyY0ZWanhBLWVKbndid2k3Zi00eVkyTUxxNGNWWXZvTGxBVUVnSGx4TDVBNEJEWkx6RGw2dG81VE1VMzdleFRQN1ZzcTVGc3Zuc282V0VldGlyLVA0SVZhSzdGUGFDOGp6WkswNEc0TkdsRGVHTmFYNm5oU2JDSHdvR2QwbEFsaFpfZFhNVktCVGRGbWdSTGxGcHpPV3lscU9PM2c?oc=5",
+      "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead - Al Jazeera"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3FaMk83QVRUNHpTOGU3VW9na2JTSUtyMl9hYWU4Tk5wYWJfWlE4eXBKSWxTSk5TeGhaaTdtTlphc05qTERzT0V0M1RnOTVBR3lXR1lHN2I1N3pweEpfd0lqajRBc0R0M0xSamR5bExmb3dKV054eXJ5dXFHOXk4TW93?oc=5",
+      "title": "Milwaukee Mosque Shooting Live Updates: At Least 1 Dead at Islamic Center - The New York Times"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTkZwMDlCRXY4LWtRU3dIOEpEenZnemhza2NEVjNabW1XR1RsZzJzbGI5dERfV0NCNzZ4VlpxMHlGbm9nMVFOb3A0bjVMWU9TaVdWWVQ2NW9iRVpROEVhN3Q2bDJlYjcteHMzbTgtaEN1M2gwSzd1dWRNcWhDeGs0V2NFNThTVF9fdmNQUFVHWTEzRWd2ZXJTcnh2c3NNTTA?oc=5",
+      "title": "What we know about the deadly Milwaukee Islamic Da\u2019wa Center shooting - NBC News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMGFMUW5RY3dGM0pCdlVUYzUyWVNCVXV0S1d1OUtUaEpjR1VZdUJtekR6X1B3aW1aVU5lT3VRX1VYbnN1NndEUkx4a24zNXg4VkZQaFJXTmNLazBRV0FpVWhNbFA1cW1ZYUFNRjJkTnZwS1FySy1zOHlGUlB0Q29aZF83Mm90bWpfNkxB?oc=5",
+      "title": "One Killed in \u2018Targeted Attack\u2019 at Milwaukee Mosque, Police Say - The New York Times"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmFhWXBaTGNBSVZ6a3pPMHNPTlRVRTNKV3FxUjBLTnNWcmtTZURkSlRIVmtNQ2c3ODdONHBwem1FNnpHcW9EdktHTktRb0VuNHVzNmYzZ1Q1aGdBV3VxdkhjWjNZbTVfMlRiOVhLRnBwN204X2NLc2tMdDZBNzJRZGFYamlMX0I0RjVyZkZUMzVBaVY3aGVHY1htdXI?oc=5",
+      "title": "Armed individual kills gunman outside Milwaukee mosque, preventing 'a lot worse' tragedy, police chief says - CNN"
+    }
+  ]
+}
