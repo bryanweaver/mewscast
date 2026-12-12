@@ -1,0 +1,135 @@
+{
+  "story_id": "2026-12-12-massive-explosion-rocks-serbian-f274724f43",
+  "headline_seed": "Massive explosion rocks Serbian town home to explosives manufacturer - CNN",
+  "brief": {
+    "story_id": "2026-12-12-massive-explosion-rocks-serbian-f274724f43",
+    "consensus_facts": [
+      "A massive explosion occurred at the Prva Iskra explosives factory in Baric (Bari\u010d), a town/suburb southwest of Belgrade, Serbia, in the early morning hours of Saturday, December 12, 2026.",
+      "The initial blast was followed by a series of smaller secondary explosions/detonations.",
+      "Hundreds of people were injured; figures cited across outlets range from at least 300 to 700.",
+      "Local authorities confirmed or feared fatalities, with the death of a firefighter cited by multiple outlets.",
+      "Municipal authorities ordered the evacuation of Baric residents due to fears of further secondary explosions.",
+      "The blast was powerful enough to be felt/heard several kilometers away and registered as seismic activity (a tremor/earthquake).",
+      "Prva Iskra is described as one of only a handful of factories in the world with its own technology for producing high explosives, and was established in 1938.",
+      "Firefighters and emergency services worked to stop the fire from spreading to another part of the plant holding a large quantity of explosives.",
+      "Nearly every house in the vicinity was damaged, and injured people were transported to hospitals in Belgrade.",
+      "The immediate cause of the explosion had not been determined/specified by officials at the time of reporting."
+    ],
+    "disagreements": [
+      {
+        "topic": "Injury count",
+        "positions": {
+          "CBS News": "At least 600 injured",
+          "CNN": "At least 600 injured",
+          "The Independent (IN FULL article)": "At least 700 injured, confirmed by assistant interior minister Luka \u010cau\u0161i\u0107",
+          "The Independent (Bulletin article)": "At least 300 injured, per a doctor speaking to Serbian state TV",
+          "The Guardian": "At least 300 patients admitted 'in the first wave'; injures hundreds",
+          "BBC News": "Hundreds injured (no specific number)"
+        }
+      },
+      {
+        "topic": "Time of initial blast",
+        "positions": {
+          "CBS News": "Around 3:30 a.m. local time",
+          "The Independent": "3:30 a.m. local time",
+          "CNN": "Around 3:14 a.m. local time (fire/rescue center informed at 3:14 a.m., per Luka Causic to Reuters)"
+        }
+      },
+      {
+        "topic": "Distance from Belgrade",
+        "positions": {
+          "CBS News": "Some 30 kilometres southwest of Belgrade",
+          "CNN": "About 24 kilometers (15 miles) southwest of Belgrade"
+        }
+      },
+      {
+        "topic": "Seismic magnitude",
+        "positions": {
+          "The Independent": "Registered as a 3.1-magnitude earthquake, per the European-Mediterranean Seismological Centre",
+          "CBS News": "Local seismology institute registered a tremor (no magnitude given), per N1 television",
+          "CNN / BBC / Guardian": "Not specified / not mentioned"
+        }
+      },
+      {
+        "topic": "Company name / ownership",
+        "positions": {
+          "CBS News / CNN": "Prva Iskra Baric / Prva Iskra facility (private framing, no ownership stated)",
+          "The Independent": "State-owned defence plant, Prva Iskra",
+          "The Guardian": "Prva Iskra-Namenska Proizvodnja, a Serbian defence and chemical manufacturing company"
+        }
+      },
+      {
+        "topic": "Confirmed deaths",
+        "positions": {
+          "The Independent / CNN": "Multiple fatalities confirmed, including a firefighter",
+          "BBC News": "A number of people have been killed",
+          "CBS News": "Injuries, some possibly fatal (not confirmed)",
+          "The Guardian": "Some fatalities feared (not confirmed)"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "CBS News": "Leads with the injury toll ('At least 600 injured') and the factory setting. Straightforward wire-style breaking-news framing (CBS/AP). Emphasizes the human/eyewitness angle ('like a nuclear blast'), the chain-reaction mechanism from the general manager, and the town's small population (6,000). Labels it a breaking news story with updates pending. No geopolitical or defense-export framing.",
+      "BBC News": "Headline and lede focus on destruction and drone footage; reports deaths and hundreds injured without specific numbers. Notably, the article body is almost entirely a list of unrelated European story links (Ukraine, Spain, France) with only a short top paragraph about Serbia \u2014 minimal substantive reporting on this event itself. Neutral, cautious phrasing ('a number of people have been killed').",
+      "CNN": "Emphasizes its own geolocation and video-verification work ('Video geolocated by CNN') as a central framing device, lending a forensic/investigative tone. Provides the most precise timeline (3:14 a.m.) and distance (24 km) and notes it sought comment from the company. Leads on casualties plus the mushroom-cloud/fireball imagery. Attributes heavily to Luka Causic and Reuters.",
+      "Newsweek": "No retrievable body text \u2014 page returned an error. Headline frames it as a 'Serbian Weapons Factory' and emphasizes 'thick smoke' video. Cannot be assessed for body-level framing.",
+      "The Independent (IN FULL)": "Carries the highest injury figure (700) and leads on confirmed deaths. Frames the location as 'Serbia's capital Belgrade' in headline despite the blast being in the Baric suburb. Uniquely adds geopolitical context: describes Prva Iskra as a state-owned defence plant tied to billions in Serbian military exports, and devotes a passage to Serbia's balancing act between Russia and the West and Serbian ammunition reaching Ukraine. Richest sourcing (multiple named officials and a surgeon).",
+      "The Independent (Bulletin)": "A shorter, earlier bulletin version with the lower figure (at least 300 injured per a doctor on state TV). Same 'capital Belgrade' headline framing. Functions as a condensed early feed pointing readers to the fuller article.",
+      "The Guardian": "Sourced to Reuters. Leads on injuries and the industrial destruction. Uses the fullest company name (Prva Iskra-Namenska Proizvodnja) and uniquely adds historical context \u2014 the plant was heavily damaged in the 1999 NATO bombing of Yugoslavia. Emphasizes evacuation, air-quality monitoring, and the drying-facility detail. Measured, cautious on casualties ('some fatalities feared')."
+    },
+    "primary_source_alignment": [
+      "No primary sources (official statements in full, company filings, seismological reports, or government releases) were located for this story. All claims derive from news outlets citing Serbian officials (Luka Causic/\u010cau\u0161i\u0107, Miroslav Cuckovic, Ivica Dacic, Milo\u0161 Pekovi\u0107) and Serbian state broadcaster RTS, largely relayed via Reuters and AP.",
+      "Because multiple outlets (CBS, CNN, The Guardian, The Independent) depend on the same wires (Reuters/AP) and the same named officials, apparent cross-outlet agreement should be treated as shared-source corroboration rather than fully independent confirmation."
+    ],
+    "missing_context": [
+      "The underlying cause of the explosion is unknown and unspecified by officials across all outlets; no source confirms whether it was an accident, equipment failure, or external cause.",
+      "The injury count varies widely (300 to 700) and reflects figures captured at different times during an evolving breaking-news event; no single reconciled official toll is available in the dossier.",
+      "No confirmed total death toll is given by any outlet \u2014 only that fatalities occurred/are feared and that a firefighter died.",
+      "The defense-export and geopolitical dimension (Prva Iskra's role in Serbian military exports and the Russia/Ukraine context) appears only in The Independent; the Guardian adds the 1999 NATO-bombing history. CBS, CNN, and BBC omit both, leaving readers of those outlets without this context.",
+      "Ownership of the plant is reported inconsistently \u2014 The Independent calls it state-owned; CBS and CNN cite only the company's self-description. No independent confirmation of ownership is provided.",
+      "Several outlets (CBS, CNN, The Guardian, The Independent) rely on overlapping Reuters/AP wire reporting and the same official sources, so the dossier has fewer truly independent eyes on the ground than the number of outlets suggests.",
+      "No article addresses the fate or safety status of factory workers specifically, versus town residents.",
+      "The BBC article body is dominated by unrelated story links and provides almost no original reporting on this event beyond a brief top paragraph \u2014 limiting its usefulness as corroboration."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Five outlets with full body text confirm the same core event \u2014 a major explosion at the Prva Iskra explosives factory in Baric with hundreds injured, fatalities, and an evacuation \u2014 and the framing differences (injury-count timing, geopolitical context) are notable but secondary rather than a fundamental divergence or a primary-source contradiction. The main hedge is that casualty figures are still in flux, which a REPORT can disclose.",
+    "confidence": 0.78
+  },
+  "articles": [
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDNWpPU1pFOTJhZ3JRZk1uQ29fNGxMaWZkZFd6dHViZUJPQXk3cTBDbXd3ejhrd3JNSEtjYmphbVUtTUZhMUp0NFUwb2tzZGRnNHB4anp1eUNNQ2JXZnBDWGRiYldiX0xJOVpmSEtqd2U4UVE?oc=5",
+      "title": "At least 600 injured after huge blast at explosives factory in Serbia - CBS News"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zbkg1ejV0cXFLSGxjSFY1YjB4YWVjUzIzV2x3RWJpRm11Q1l6NUFWLUdGaS1KcWtjSDhaUUxaYXlBblZDTDZCc19ISDQ2MHZWYTJVSjBzbWk?oc=5",
+      "title": "Drone footage shows destruction at Serbia explosives factory - BBC"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
+      "title": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory - CNN"
+    },
+    {
+      "outlet": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlF0Q2hfRjRLa2VnSzg2OXR0VWVqUGtSYS1ySjdLNFZWbXRxaHFNQlVRLThXQWJTeGh6N255NURsMHc4SXZ0cUZPN1pHS2FTM1pwb0tiRkJfNjI5cHI1U1ZaOThCWkhBOHdGeVA0OXNZc09qZzZhd3hZaUhHWUU4WXhkMWkyblRtM3k5Vk9n?oc=5",
+      "title": "Video Shows Thick Smoke After Huge Explosion Rocks Serbian Weapons Factory - Newsweek"
+    },
+    {
+      "outlet": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3AySVg5YkVPT2JsVWJjQUhjb1RhQWFBWFlIajBVUV94UXg2eHo3LXFXNUdXbnZQYzJoNjctYm1venpEWHd4LVNMU3plSmRmQjdFUnFGRGxzMDlzblpTQl9YUm5iYjkwSHo3NTdtVlYtSk9MS3ZKdGRyZjR0cnJpdi1kdTRUSmtaUjZydC15OEJ0c3FVWkFSUndVbHV6RlV3RXRoT0VTZlZrbG0yb0R0RGdR?oc=5",
+      "title": "Massive explosion rocks Serbia\u2019s capital Belgrade as people urged to evacuate and emergency services rush to scene - The Independent"
+    },
+    {
+      "outlet": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlFwdHplWlFkWDBGM1hPMk9udlNuX2xTLVV6Tm1JTERVNm5TNDRUYVdKcjBwQVgyQ29mSk9xandLYk4wN2ZLTzh4NFJ2N3JtbkpFb0VTUG9YUVFCWWhEbWNVZXExalRJR0lSMVdjVkczSV8zSnRsU2ZyMVpCMnQ4SGE5V0dLNXloaFVidzZQMTRCT050VjdSYjFn?oc=5",
+      "title": "Hundreds injured in huge blast at Serbian explosives factory - The Independent"
+    },
+    {
+      "outlet": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0VrVDdzWGtDcTNBZG5tQlBxczJUekpSU1EzY19zaTBkampfQU9ldHhnYXFnMmgyS205azdJbGt1UFR4ZVJwWnlqQWJXWnMtQ182N2FfWEtwZmlUZ2N3aVlEQW9BZlQtUDhBQmtKZUl6bVJISGgzOWlmdWN1Skg2ZS1uLUdUbFlyN2JRN1QtYlFXTjNyZElyMktPdlJfVTF1TUw3U0xDcEhGWFNhbTlyWk4xZzNCVjFfdmVXUFNHVHdXbERkRG9CTmpyYUQxN2dCcVE?oc=5",
+      "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area - The Guardian"
+    }
+  ]
+}
