@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-11T11:50:15.058900+00:00",
+  "last_updated": "2026-12-12T12:00:32.506203+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2131674814058582221",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-12T08:57:35.321118+00:00",
+      "created_at": "2026-12-12T08:57:34+00:00",
+      "topic": "Massive explosion rocks Serbian town home to explosives manufacturer - CNN",
+      "dossier_id": "2026-12-12-massive-explosion-rocks-serbian-f274724f43",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 79
+    },
+    {
+      "x_tweet_id": "2131641381336522761",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-12T06:44:44.357275+00:00",
+      "created_at": "2026-12-12T06:44:43+00:00",
+      "topic": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
+      "dossier_id": "2026-12-12-gunman-bearing-a-swastika-a9776aa4f8",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 6
+    },
+    {
+      "x_tweet_id": "2131376836626235614",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-11T13:13:31.995312+00:00",
+      "created_at": "2026-12-11T13:13:31+00:00",
+      "topic": "With a potential shutdown looming, Senate will vote on government funding bill - NPR",
+      "dossier_id": "2026-12-11-with-a-potential-shutdown-69bfff8a15",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 5
+    },
     {
       "x_tweet_id": "2131279667722367313",
       "post_type": "REPORT",
@@ -10,11 +49,11 @@
       "created_at": "2026-12-11T06:47:24+00:00",
       "topic": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
       "dossier_id": "2026-12-11-senate-lawmakers-shift-focus-7f23b3968d",
-      "likes": 0,
+      "likes": 1,
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 24
     },
     {
       "x_tweet_id": "2131004032714203484",
@@ -118,7 +157,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 7
+      "impressions": 8
     },
     {
       "x_tweet_id": "2129720974589546902",
@@ -366,42 +405,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 20
-    },
-    {
-      "x_tweet_id": "2126555243756351594",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-28T05:54:14.673002+00:00",
-      "created_at": "2026-11-28T05:54:14+00:00",
-      "topic": "Trump officials to speed president’s projects with special meeting before new Congress - The Washington Post",
-      "dossier_id": "2026-11-28-trump-officials-to-speed-5d2d2472b7",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 6
-    },
-    {
-      "x_tweet_id": "2126476124939309399",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-28T00:39:51.234747+00:00",
-      "created_at": "2026-11-28T00:39:50+00:00",
-      "topic": "Spanish PM and rivals rally supporters in final pitch for votes - BBC",
-      "dossier_id": "2026-11-27-spanish-pm-and-rivals-7c35e99a2d",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 27
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 24,
-      "likes": 0.21,
+      "count": 25,
+      "likes": 0.24,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 24.33
+      "impressions": 26.08
     },
     "BULLETIN": {
       "count": 6,
@@ -412,12 +425,12 @@
       "impressions": 44.17
     },
     "ALL": {
-      "count": 30,
-      "likes": 0.2,
+      "count": 31,
+      "likes": 0.23,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 28.3
+      "impressions": 29.58
     }
   }
 }
