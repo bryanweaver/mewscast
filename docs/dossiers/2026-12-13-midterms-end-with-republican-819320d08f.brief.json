@@ -1,0 +1,103 @@
+{
+  "story_id": "2026-12-13-midterms-end-with-republican-819320d08f",
+  "headline_seed": "Midterms End With Republican Victories in Louisiana House Runoffs - The New York Times",
+  "brief": {
+    "story_id": "2026-12-13-midterms-end-with-republican-819320d08f",
+    "consensus_facts": [
+      "Republicans won the final two U.S. House races of the 2026 midterms in Louisiana runoffs held Saturday, December 13, 2026.",
+      "Blake Miguez, a Republican state senator, won the 6th Congressional District, defeating Democrat Chauna Banks, a mental health counselor and former local elected official.",
+      "Gabe Firment, a Republican state lawmaker, won the 5th Congressional District, defeating Democrat Pat Moore, also a state legislator.",
+      "The runoffs occurred because no candidate won a majority in November, when candidates of all parties appeared on the same ballot and the top two advanced.",
+      "The 6th District was redrawn after a U.S. Supreme Court ruling on race and redistricting, eliminating one of Louisiana's two majority-Black districts.",
+      "Democratic Rep. Cleo Fields, a Black Democrat, declined to seek reelection under the redrawn 6th District map.",
+      "The 5th District seat was open because Republican Julia Letlow left the House after being elected to the U.S. Senate.",
+      "President Donald Trump endorsed both Republican candidates.",
+      "Democrats were backed by former Vice President Kamala Harris, and Illinois Gov. JB Pritzker helped them financially through his super PAC.",
+      "Democrats entered the runoffs having won their largest House majority since 1990, holding at least 260 seats against 173 for Republicans, and narrowly lost Louisiana's Senate race by less than 2 points.",
+      "Louisiana's other four districts were unchanged in last month's vote, with three Republicans and one Democrat winning reelection."
+    ],
+    "disagreements": [
+      {
+        "topic": "Republican House seat total after the runoffs",
+        "positions": {
+          "Associated Press": "States Republicans held 173 seats, 'now 175,' indicating the two Louisiana wins bring them to 175.",
+          "ABC News": "States Republicans held 173 seats (reported before the runoffs, no updated figure given)."
+        }
+      },
+      {
+        "topic": "Scope of the redistricting story",
+        "positions": {
+          "Associated Press": "Frames the Louisiana wins as a net Republican gain of one seat enabled by the Supreme Court ruling, with limited national framing.",
+          "CNN": "Frames the wins as a rare bright spot in a largely failed GOP mid-decade redistricting campaign, noting Republicans flipped only two of 15 targeted seats while Democrats flipped all six they targeted, and extends the story to Mississippi and future gerrymandering fights.",
+          "ABC News": "Focuses on the pre-election setup and the 'Callais decision,' with no national redistricting scorecard."
+        }
+      },
+      {
+        "topic": "Count of Republican redistricting pickups",
+        "positions": {
+          "CNN (within same article)": "States at one point that Miguez became 'just the third Republican to pick up a seat' from redistricting, and elsewhere that Republicans had flipped 'just two of the 15 House seats' before Saturday \u2014 an internal inconsistency on the running total."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Straight wire account. Leads with the Republican wins 'capping an otherwise brutal election year for the party.' Emphasizes the Voting Rights Act ruling that 'hollowed out' minority representation protections and the net GOP gain of one seat. Includes Trump's Truth Social congratulations and the Democratic backers. Neutral but foregrounds the racial-redistricting dimension.",
+      "The New York Times": "Three entries are headline-only (Articles 2, 4, 7) with no retrievable body text. Headlines frame the midterms as ending with Republican victories while emphasizing broader Democratic power ('Democrats Project Power as G.O.P. Reels in a Reordered Washington'). Body-level framing cannot be assessed from the dossier.",
+      "Politico": "Headline-only, no body text. Headline frames the result flatly as Republicans winning 'the last elections of the 2026 midterms.' No framing analysis possible.",
+      "CNN": "Most expansive national framing. Leads with CNN's Decision Desk projection and immediately contextualizes the wins as a 'rare victory for the GOP's aggressive mid-decade redistricting effort' that 'largely backfired.' Buries the GOP win inside a narrative of Democratic dominance and a stalled Republican gerrymander. Heavily sources Democratic-aligned activists (Black Voters Matter's Cliff Albright) and voting-rights framing, quotes a Banks ad about silencing Black voices, and extends to Mississippi and Jeffries's anti-gerrymandering legislation. Emphasizes that the districts backed Trump by 30+ points, framing the wins as expected rather than surprising.",
+      "ABC News": "Carries the Associated Press byline (Jonathan J. Cooper) and is essentially the AP pre-election preview, published December 11 before results. Frames the story as Republicans 'hoping to stem their losses.' Emphasizes the Supreme Court 'Callais decision' and that both seats 'lean strongly toward Republicans.' Content is cluttered with sponsored/Taboola material but the editorial substance mirrors AP."
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. No court filing, roll-call, or official certification was available to compare against the reporting, so primary-source alignment cannot be assessed."
+    ],
+    "missing_context": [
+      "No outlet in the dossier reported actual vote totals or margins from the Saturday runoffs \u2014 results are described as wins/projections without percentages.",
+      "The specific name of the Supreme Court decision ('Callais') appears only in the ABC News/AP preview; the AP and CNN final stories reference the ruling without naming the case, and no outlet explains its full holding.",
+      "CNN's article contains an internal inconsistency on how many seats Republicans picked up via redistricting ('the third Republican' versus 'just two of the 15 House seats'); no outlet reconciles this.",
+      "No outlet provides turnout figures for the runoffs, despite both AP and CNN noting Democratic strategists bet on Black voter turnout \u2014 the actual turnout outcome is not reported.",
+      "Only AP and ABC News (both AP-sourced) and CNN provided full body text; three New York Times entries and the Politico entry are headline-only, so the dossier's full-text reporting effectively rests on two independent reporting threads (AP and CNN).",
+      "ABC News's article was published before results were known (Dec. 11 preview) yet appears alongside post-result coverage; readers should know it is a preview, not a results report.",
+      "No primary source (election certification, official results) was available to verify the projected outcomes.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets reported the same event with materially different framing \u2014 AP treats it as a VRA-driven net GOP gain, CNN embeds it in a national narrative of a failed Republican gerrymander, and ABC runs an AP preview \u2014 and much of the dossier is headline-only, making the coverage-divergence the real story rather than any single confirmed detail set.",
+    "confidence": 0.62
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5",
+      "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs - AP News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWl4bm9CWnFSZGpxbHJfMnN3UnpRLUhnRExLV2tUc0dWaC1La2FFbjNka3hEVi1mVGRNVUFJWTFoc0pMVUxRVFQyc1Q1LWhRV2tkSHRNOFl2d3dNUV84SmhSd2lBNEJYVVc1RkdlbEhLN2hFSzhucGZtbFl1WllMcDMwMlZNN3R4Xy1FcVpCUmc?oc=5",
+      "title": "Midterms End With Republican Victories in Louisiana House Runoffs - The New York Times"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDdXhyTi1CSkF6RGZCZUZ5d3hCY2ZEZUY3cFkzQ2VlZmE4dzZzUV90MnNDSHR0ekttN3JTSjV2YTViSGUzcjM1cXl6ZHBiRGVGQV9Fb2U3LUdhbmYwZVpTYWJUVkF2RWxSNHZ5MmMzTXl4ZjMzUlNlOVBWOTZzUQ?oc=5",
+      "title": "Republicans win the last elections of the 2026 midterms - Politico"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmFhVkxFbndNMjM5WGxtNUhEd3hBZ3ZCZTZBREczRXJJeHdZQzg0OXd0MWpHUEpsdDZpWmRYY3V0MDNfODBQa2xtSmp3alhDNDAxYzQwMjJRc1E1SlFLVGRPRVdOQjlNU0xIMWw1V0Z5SENjdEpSQUl5dGhZc3RqdnFIeDduX3RPTjN4UXBiMV8wbGVtS1d2Ukc4dHp1RDUxYmNYQjJxWDVnVVNDZXJLZGV6Q3FDUUxOaE80ejhMY1VSXzcw?oc=5",
+      "title": "The Final Midterms: What to Know About Louisiana\u2019s House Runoffs on Saturday. - The New York Times"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5",
+      "title": "Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP\u2019s redistricting efforts - CNN"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTNSbU15a3RJejlzd1VPU0FMMGhGYkFXNVVwUjdlZFVFbnBPWHlhLVBSd0tWLTZSZWdiT2dzZGNMY0xkaUxtTGZfZlBWLS1QQ3NlLW5HTjJPeXc1bzBPTlFnUjRoXzcyNGc3MS0zTmMyMGZIaWw3VllGYUR2dkFwQ01YMWVpeW5jNVQ1M2FXUkxzbFNRc2pfb3BEbGfSAaIBQVVfeXFMTk1fc09iSnlhVHRMMThJak1vWHNEdmlISnlXaXNtWmNnSmtUTVA1dWJ1RU00dVRFZzhCbnhlOXdicXd4dDI2bmdXOHAySS1wOUVIak1tUmhycGdFZ2FoTHpEbmhvNXg4cTZaSFkzOC1NMzBpUW1zV0FOaF9tcW9vQVhOZVhlOUhFd2labzdRMEYySDdIemlMMC10Ulo3M1g4dFdR?oc=5",
+      "title": "Louisiana to decide final 2 midterm House seats in Saturday runoffs - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3N3bFh4Q1JsM0lqczM5Q2l5Wmx1WG90Q0hBV1hZRDVmdmJUTFdBWDhySHI0RGlFV2dZeUhlRGR0UEtGdVZkUS15WDZ6eXlSRVJIVFV6eEo5ODBXY3h4S1JWQUoyb1N1dW9YQXFTUEM1dFNTTXRxOW1vcGRpUmhKbmNQWQ?oc=5",
+      "title": "Midterm Elections Live Updates: Democrats Project Power as G.O.P. Reels in a Reordered Washington - The New York Times"
+    }
+  ]
+}
