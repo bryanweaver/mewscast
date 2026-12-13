@@ -1,0 +1,125 @@
+{
+  "story_id": "2026-12-13-family-of-slain-nyc-26e10bca03",
+  "headline_seed": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News",
+  "brief": {
+    "story_id": "2026-12-13-family-of-slain-nyc-26e10bca03",
+    "consensus_facts": [
+      "Liang Jie Cai, known as 'Jacky,' a 42-year-old Chinese immigrant chef, died after being beaten at a Brooklyn subway station; NBC News, BBC News, and CBS News all report this.",
+      "Liang's family arrived in the United States ahead of his funeral, which is scheduled for the following Friday; NBC News, BBC News, and CBS News all report this.",
+      "President Donald Trump announced the family's arrival and called it a 'great honor,' thanking Chinese President Xi Jinping for 'making this possible'; NBC News, BBC News, and CBS News all report this.",
+      "A 17-year-old has been charged with second-degree murder and will be tried as an adult; a boy who was 12 at the time of the attack (now 13) also faces a second-degree murder charge in family court; NBC News, BBC News, and CBS News all report this.",
+      "The maximum initial punishment for the youngest boy is 18 months, which a judge could later extend; BBC News and CBS News both report this.",
+      "The attack occurred on a D train / subway in Brooklyn following a confrontation, after which the two teens pursued and beat Liang on the platform; BBC News and CBS News both report this.",
+      "Saturday, December 12, 2026, was proclaimed National Jacky Liang Day by United Chinese Americans, with more than 100 rallies in at least 84 cities across 45 states and Canada; BBC News and CBS News both report this.",
+      "Mayor Zohran Mamdani requested that Trump approve the family's visas, and Trump granted them; NBC News and BBC News both report this (BBC frames it as 'the Trump administration granted visas').",
+      "A 15-year-old girl has also been charged with assault-related offenses; BBC News and CBS News both report this."
+    ],
+    "disagreements": [
+      {
+        "topic": "Date of Liang's death",
+        "positions": {
+          "CBS News": "States Liang died on Dec. 4, nine days after the Nov. 25 attack.",
+          "NBC News": "Does not give a specific death date, only that he died after being beaten.",
+          "BBC News": "Says he spent several days on life support before he died, following the alleged Nov. 25 attack; no specific date given."
+        }
+      },
+      {
+        "topic": "Scale of the nationwide rallies",
+        "positions": {
+          "BBC News": "Says 'hundreds of thousands of people marched across the US on Saturday.'",
+          "NBC News": "Says 'thousands of people took to the streets on Saturday.'",
+          "CBS News": "Does not give a total participant count, only the number of rallies and cities."
+        }
+      },
+      {
+        "topic": "Trump's rhetoric toward the youngest attacker",
+        "positions": {
+          "BBC News": "Quotes Trump branding the 13-year-old a 'sick and demented thug,' a 'ticking time bomb,' and saying 'we'll be watching him.'",
+          "NBC News": "Quotes Trump calling him 'a 12-year-old thug' in the context of the visa announcement but does not include the harsher Saturday post.",
+          "CBS News": "Does not quote any derogatory Trump characterization of the attacker."
+        }
+      },
+      {
+        "topic": "The 17-year-old's prior record",
+        "positions": {
+          "CBS News": "Reports the 17-year-old has a long criminal history, arrested seven times including for alleged assault, burglary and gun possession.",
+          "BBC News": "Does not mention the 17-year-old's prior arrest record.",
+          "NBC News": "Does not mention the 17-year-old's prior arrest record."
+        }
+      },
+      {
+        "topic": "Role of Xi Jinping / China",
+        "positions": {
+          "Reuters (headline-only)": "Headline emphasizes Trump saying the family 'has arrived.'",
+          "Bloomberg (headline-only)": "Headline emphasizes Trump saying he 'called Xi' about the killing.",
+          "USA Today (headline-only)": "Headline frames it as Trump working with both Mamdani and Xi.",
+          "NBC News": "Notes Trump thanked Xi but centers the Trump-Mamdani cooperation.",
+          "CBS News": "Quotes Trump thanking Xi for 'making this possible.'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier. Frames the story through Trump as the announcer ('Trump says') and foregrounds the victim's identity as a Chinese immigrant killed on the subway. Neutral wire label; no body text available to assess emphasis.",
+      "NBC News": "Leads on the bipartisan cooperation angle \u2014 'joint effort by Trump and Mamdani' \u2014 and centers the political reconciliation story. Gives substantial space to Mamdani: his visa request, his gratitude, his refusal of Trump's National Guard offer, and his NYPD reform record (use-of-force review, disbandment of the Strategic Response Group). Includes Trump's '12-year-old thug' quote but omits his harsher 'sick and demented thug' post. The attack details and victim's life are comparatively thin. The piece drifts into a long block of unrelated 'For Subscribers' promotional links.",
+      "BBC News": "Leads on the family's call for 'unity' and the nationwide/international scale of the rallies, opening with 'hundreds of thousands.' Most detailed on the attack mechanics, the differing legal fates of the two boys, and the Asian-American civil-rights context (quotes from lawyer Jennifer Wu, cousin Jimmy Wu's chopstick metaphor, Rep. Judy Chu invoking the 1871 Chinese massacre and the 2023 Monterey Park shooting). Prominently features Trump's inflammatory Saturday social-media attacks on the 13-year-old, framing them against the family's unity message. Most attentive to the China dimension and anti-Asian-hate framing.",
+      "Bloomberg": "Headline-only (body is a bot-check/paywall page). Headline uniquely foregrounds the Trump-Xi phone call as the news hook rather than the family's arrival. No body text available to assess emphasis.",
+      "USA Today": "Headline-only. Frames the event as a three-way diplomatic effort \u2014 Trump working with Mamdani and Xi \u2014 emphasizing cross-party and international cooperation. No body text available to assess emphasis.",
+      "The New York Times": "The dossier item is off-topic \u2014 a headline about a G.O.P.-led bill restricting loans to companies with Trump family ties. It does not cover the Jacky Liang story at all and provides no usable framing on this story.",
+      "CBS News": "Leads on the family's arrival and nationwide rallies, balancing the solidarity angle with the most granular account of the crime: video descriptions of the confrontation, the 17-year-old's seven prior arrests, and the victim's personal details (married, supporting a 75-year-old mother and 11-year-old son in China). Uniquely reports the $12 million GoFundMe and celebrity donations (Eileen Gu, Jackson Wang, Justin Sun). Quotes Trump thanking Xi but omits his derogatory remarks about the attacker. Links out to opinion pieces critical of New York's leaders."
+    },
+    "primary_source_alignment": [
+      "No primary sources (court filings, the indictment, visa paperwork, official transcripts of Trump's or Mamdani's statements) were located for this story, so no primary-source verification was possible.",
+      "Trump's and Mamdani's quoted statements originate from their own social-media posts (Truth Social and X) reproduced by the outlets; these are self-sourced claims, not independently verified documents."
+    ],
+    "missing_context": [
+      "No outlet provides the specific legal rationale for why prosecutors declined hate-crime charges, despite BBC noting critics (including Trump) object to the leniency.",
+      "No outlet reports the actual terms, type, or approval timeline of the visas granted, nor what diplomatic steps China took that Trump credited Xi for.",
+      "The outlets disagree on rally turnout (BBC: 'hundreds of thousands'; NBC: 'thousands') and none reconciles the figure or cites a source for the larger number.",
+      "No outlet provides detail on the confrontation's origin beyond brief video descriptions \u2014 what precipitated the initial dispute is largely unexplained.",
+      "The NBC article includes a large block of unrelated 'For Subscribers' promotional content that is not part of the reporting; readers of the raw feed could mistake it for related coverage.",
+      "The New York Times item in the dossier is unrelated to this story (a bill on loans to Trump-tied companies) and offers no coverage of the Liang case.",
+      "Three of the seven dossier items (Reuters, Bloomberg, USA Today) are headline-only; Bloomberg's body was an anti-bot/paywall page, so their framing could not be fully assessed.",
+      "No primary source was available, so all statements attributed to Trump, Mamdani, and family representatives rest on single-outlet reproductions of social-media posts or press remarks."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three outlets with full body text (NBC News, BBC News, CBS News) report the same core event but with materially different emphasis \u2014 NBC on Trump-Mamdani bipartisanship, BBC on anti-Asian-hate unity and Trump's inflammatory rhetoric, CBS on the crime details and the GoFundMe \u2014 making the divergence in framing the actual story. No primary source was available, which reinforces a coverage-comparison angle over a straight report.",
+    "confidence": 0.74
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHltS3RZcWRlZXhIX0JVV1ZwZU9tYnh4RVAzMks1djBfQTh4UUk1QTRCVEwycENGZUdONW81S3NMLU95Q0JsWlZpVkNod3pfak9oVUZMUHV4SUNvRDFnRVdiSVdtX3FzcjlHRHZSZmZnOC1NWkExcGJ3c18yZGltdEd4Vng5TlFXZlMwdWhDNFZuaVF4b3F2VkVKTHZwSFo0NlRRckh0OVhsWm1tM2NPdXQ1WGJhby1PTzlGaXF3?oc=5",
+      "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrTlRFcXp3eUg2UkpjVXZabVZOVEMxaWJjTnVHWlo4MEFoaWlkS3dOcFpKS0lWMWotTzkxU0oyaTM4QmdhbHd4SkRwdmlzNDJPNXEzd2lfQWhYVHc?oc=5",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US - BBC"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3hYYXZVQ3BvYlR1UXFpV3ZNX0NhNjg1RXFlQ1VXdlhpLXlNdEZZZVZZUUxkUUsxZUM3Vkk0Vlo2d3NyaXpLSVZDaFhjQWhWMVdKNDlKOXQ3V3ItY3ptZlZxaDFwaEJ6V1VROVltd044LUpDMnRQUjJCa0xXUnFGQ0Qwc2RibzFUejkxRlRva3kwVXQ5aG1leVNkWWF2VTJXUzh0NFRrbDVVUnYtb19ZeFJzd1ladw?oc=5",
+      "title": "Trump Says He Called Xi About Killing of Chinese Man in New York - Bloomberg.com"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1lmQXUxNU13bmhSSzB4UEs0OFlGZkc4WWZEdXhZcm5IbEVLS2lrbThGclUtVng5ZGVYbUcxeTNiV1RxXzdnMFVCUk5KOXlrSjhldjNyQkRvV3VjVnd5c1k5dkNKN0l6c0VnbTFRNkgxSU80N1Fhc2JyLURYTzkwd1ZjRnpVUWJaa0NSOUxNREFHQUJ6TXlLVjdSSjV3aVhZZUwwWG41VQ?oc=5",
+      "title": "Family of Jacky Liang in NYC, after Trump works with Mamdani and Xi - USA Today"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0RSR1FZa2ZGSGFUOG1ibTgxMnVLam1MS2x3Mml3eTQ0RzNxLVJYdUpPTmZzZEIzQlRXYjZreU93UGhRN0VXc0lheEhONFo5cGpHUlZIRlBxbUhQdHFWZjNIZXJlOFJRMHhQbDk3bDBnTkJ2X3A2b3pacFpsZ0FwOXFMVDlMcVNPRi1QZ0tmVXhnMzdKZ3J1OXN2YTE4MHVCT1E?oc=5",
+      "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties - The New York Times"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3p6NEpaX25XTjdhQ0VGN1pPVFo3b0FhMWZ0TDRZbWllQzh2U1ZydGZ5Q0kzejF5OXlUa1Rfak5YM1NrdlRjWTBtOWdNWkhrOEtUNUhyMjJrelJQMW5DTklQMHN5MG56LXlEQlN1bWZWZlhRTVpVd09Wd1AxR2xxYWNGOWdEcHRX?oc=5",
+      "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide - CBS News"
+    }
+  ]
+}
