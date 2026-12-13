@@ -1,0 +1,70 @@
+{
+  "story_id": "2026-12-13-judge-orders-trump-admin-7877739ed8",
+  "headline_seed": "Judge orders Trump admin to resume operation of East Potomac golf course - Politico",
+  "brief": {
+    "story_id": "2026-12-13-judge-orders-trump-admin-7877739ed8",
+    "consensus_facts": [
+      "All seven outlets headline the same core event: a federal judge ruled against the Trump administration's plan for the East Potomac golf course in Washington, D.C., ordering it to remain open/operational. Only one outlet (CBS News) provided full body text; the others are headline-only, so the following details below are single-source and attributed to CBS News in framing_analysis, not treated as multi-outlet consensus."
+    ],
+    "disagreements": [],
+    "framing_analysis": {
+      "Reuters": "Headline-only. Frames the ruling as a 'blow to Trump's Washington golf course project' \u2014 wire-style, emphasizes the setback to Trump personally and his project rather than the court or plaintiffs.",
+      "The New York Times": "Headline-only. Emphasizes the indefinite and blocking nature ('Indefinitely Blocks Trump Administration From Closing D.C. Golf Course'), foregrounding the durability of the judicial check.",
+      "Politico": "Headline-only. Most procedurally precise framing ('Judge orders Trump admin to resume operation'), emphasizing the affirmative order to resume operations.",
+      "The Washington Post": "Headline-only. Frames as a 'setback for Trump,' leading with the political loss, and notes the order to 'remain operational.'",
+      "NBC News": "Headline-only. Stresses the indefinite duration ('keeping East Potomac golf course open indefinitely').",
+      "CBS News": "Only outlet with full body text. CBS News reports that U.S. District Judge Ana Reyes granted a preliminary injunction on Saturday sought by a local preservation group (D.C. Preservation League) and two golfers, keeping East Potomac Golf Links and East Potomac Park (Hains Point) open indefinitely. CBS reports the 68-page memorandum ordered Interior and the National Park Service to 'maintain and operate' the course per historical practices. CBS details Trump's October announcement of a Nov. 15 closure to build a 'world class championship' 18-hole course designed by Tom Fazio; the cutting of more than 500 trees over one October weekend; the termination of the National Links Trust lease; the DOJ's seawall/safety and 'no finalized plan' arguments; plaintiffs' 'pretextual' and 'shifting, implausible' characterizations; the NCPC's preliminary approval and planned Dec. 31 final-approval meeting; and the DOJ's argument that a permitting reform law bars such injunctions. CBS frames the ruling within Trump's broader D.C. revamp (White House ballroom, Arlington arch, Kennedy Center, Lincoln Memorial promenade, Rose Garden patio). CBS notes DOJ is likely to appeal.",
+      "The Times of Israel": "Headline-only. Frames the ruling as 'in latest blow to US president's Washington revamp,' situating it within a broader pattern of Trump remaking Washington."
+    },
+    "primary_source_alignment": [
+      "No primary source (court order or the 68-page memorandum opinion) was included in the dossier. CBS News quotes the order directly ('East Potomac Golf Course shall remain open and accessible to the public...') but the underlying document could not be independently verified against the reporting."
+    ],
+    "missing_context": [
+      "Single-source limitation: Six of seven dossier articles are headline-only; only CBS News provided full body text. All substantive details (Judge Ana Reyes, the preliminary injunction, the 68-page opinion, the 500 trees, the Dec. 31 NCPC meeting, the lease termination, the permitting-law argument) rest on a single outlet and are not corroborated at body-text level within this dossier.",
+      "The underlying court order and 68-page memorandum opinion were not provided as a primary source, so the exact scope and legal reasoning of the injunction cannot be verified beyond CBS News's characterization.",
+      "No outlet in the dossier provided the Justice Department's or White House's direct on-the-record response; CBS notes only that DOJ was contacted and is 'likely to appeal.'",
+      "No reporting on the practical status of who has been maintaining the course since the lease termination beyond CBS's brief note that 'local golfers and residents have continued to use and maintain the area.'",
+      "No article contained any apparent instruction-injection attempt."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "All seven outlets agree on the core event at the headline level, but only one outlet (CBS News) has retrievable body text, so this cannot be a META coverage-divergence piece \u2014 there is only one substantive account to report. A straightforward REPORT built on CBS News's single-source body text, explicitly flagging the single-source limitation, is the responsible call.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
+      "title": "Judge deals blow to Trump's Washington golf course project - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2dyOGhuOVBjZGtBQnZmR2sxQ0ZXalp0OTJ6X3c0Skw3QTRCM1VTTVdxQ0FkYUd1Ynd0NnhFV3piWlhLaWtRbllTVmczRkVFRUNkUi1uM0pCUGk5UVlEUVp2VDNwbjVHN3F2dHR1MUZZTF9FR1dJQi1rMDdROEwzWUFOd2NhV0kxWVlyNUV5MGg?oc=5",
+      "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course - The New York Times"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02UWREM2hZQzh6S2lBR3RVbk5CZ2pUd0kyWmRuMWhEMlRISnpnQjZ5QUxCYXlCdXpiQlBERnBUYmN5Xy1NTmlROU1rdVMxbEFqTU01UjdHMkVNRWllZnRLLS1Ud1dxbGthY1RHQU9MLUhGM0o0R2xIRnAtYmg?oc=5",
+      "title": "Judge orders Trump admin to resume operation of East Potomac golf course - Politico"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXpaNGYzaUhfcnNuMVVQU3JHQVV5Y2xnY2U3bXFaV1hQbWw3UHBWSm1vQW5lUWlOZnNoX2dWX001OWZhVk51UFZtTHZpbjNhbUNlQ3pLZWcyWnZDdEFKdFZhV3JSelFDdFgteDF1S1hCRVhBZmwxWmhwb19tNC1jU3hySkdaUGdtZDROTHplNzA0ZUJfaC02SnJZNWhNeWl2UGQtUlZ4NGh0SUUxdUZRQnA2TWtUM19QQnBn?oc=5",
+      "title": "In setback for Trump, judge orders East Potomac golf course to remain operational - The Washington Post"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlpRQ3R5ci1wT3NRdUVMV2lzNGYzbkVPd1lDQTdXS243cHg2dzFFd0VLeEhpSEkzMl9BZnFFaXVzTjhkaVpEWUg1bzhfQ1hNT05UaWtOQmNNM1g0b0RLN1dkUVNZVFRkVE42N0hrM012ekZ4d1pNQ3JMcVdGclcxN2pZYVVLc2xUUVZRb0ZDLWF5TUdpSUV4QWhwNWdpZER0V0ZJc2RpY3c4RWVVd2VXVlh3VDhLOWZuQ3ptckluY3VNY0otakhWS0lMaC1RVG8?oc=5",
+      "title": "Judge issues order keeping East Potomac golf course open indefinitely - NBC News"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVTlNYzd4THhaRE95MThmd1c5dDUzY21Ua2FQeUgtY3gwbVJpakJRZ1F3cks5QllQZmpSXzZWT0ZycUdiZjlFSm4zRGE1Y1BKUUtZakkwbE5JTWh6YXVyYnpDdHlpNGpmZjc5VnZZRjJIVTJ6VmF1R1lSb0lJcXVlcVk3TG1wMWxUMExqRllRMGRxODlQa2lMd2diQQ?oc=5",
+      "title": "Judge orders D.C. golf course and park to remain open indefinitely - CBS News"
+    },
+    {
+      "outlet": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmNUZno5V1IzUVNwS1BqX2pPdUQ1T2E2b2dZWC1wMWI1ZTNLQkRZT1MwUnhuVU5uU2s1UWlfTXRzMjNYaWdyaUNCSzNvbkV3a3RCS3BNcEduY3dCcGpJVjV2LUtsYmJyamh2S3hkTDZ4eEl3cHdEbndGOHJSU1NBdGpYbVpFeVJPWFR6TUlpR1N6S0tad01xdm85S0NrTzNDQjZKVmFIYVJoR3M5WmY2cmlwTVhVaXNlN1RFSkd4a1E5TjJWMDVOcVItejM0ZUJj?oc=5",
+      "title": "Judge blocks Trump\u2019s DC golf course redo, in latest blow to US president\u2019s Washington revamp - The Times of Israel"
+    }
+  ]
+}
