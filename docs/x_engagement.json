@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-12T12:00:32.506203+00:00",
+  "last_updated": "2026-12-13T09:49:48.099312+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2132007957340860492",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-13T07:01:22.858970+00:00",
+      "created_at": "2026-12-13T07:01:22+00:00",
+      "topic": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News",
+      "dossier_id": "2026-12-13-family-of-slain-nyc-26e10bca03",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 3
+    },
+    {
+      "x_tweet_id": "2131983332741132505",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-13T05:23:32.030002+00:00",
+      "created_at": "2026-12-13T05:23:31+00:00",
+      "topic": "Midterms End With Republican Victories in Louisiana House Runoffs - The New York Times",
+      "dossier_id": "2026-12-13-midterms-end-with-republican-819320d08f",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 4
+    },
+    {
+      "x_tweet_id": "2131741301410267310",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-12T13:21:47.160076+00:00",
+      "created_at": "2026-12-12T13:21:46+00:00",
+      "topic": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
+      "dossier_id": "2026-12-12-russia-s-putin-agrees-32b33f899a",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 6
+    },
     {
       "x_tweet_id": "2131674814058582221",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 79
+      "impressions": 81
     },
     {
       "x_tweet_id": "2131641381336522761",
@@ -379,32 +418,6 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 13
-    },
-    {
-      "x_tweet_id": "2126812553493848103",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-28T22:56:42.119594+00:00",
-      "created_at": "2026-11-28T22:56:41+00:00",
-      "topic": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first - BBC",
-      "dossier_id": "2026-11-28-netanyahu-proposes-israeli-unity-ce02fdbac4",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 10
-    },
-    {
-      "x_tweet_id": "2126787170035773868",
-      "post_type": "REPORT",
-      "posted_at": "2026-11-28T21:15:50.225989+00:00",
-      "created_at": "2026-11-28T21:15:49+00:00",
-      "topic": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
-      "dossier_id": "2026-11-28-magnitude-5-earthquake-hits-235c697333",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 20
     }
   ],
   "averages": {
@@ -414,23 +427,23 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 26.08
+      "impressions": 25.32
     },
     "BULLETIN": {
-      "count": 6,
-      "likes": 0.17,
+      "count": 7,
+      "likes": 0.14,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 44.17
+      "impressions": 38.43
     },
     "ALL": {
-      "count": 31,
-      "likes": 0.23,
+      "count": 32,
+      "likes": 0.22,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 29.58
+      "impressions": 28.19
     }
   }
 }
