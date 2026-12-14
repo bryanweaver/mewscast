@@ -1,0 +1,95 @@
+{
+  "story_id": "2026-12-14-his-power-waning-trump-aca6803106",
+  "headline_seed": "His power waning, Trump summons world leaders to his golf resort for G20 - USA Today",
+  "brief": {
+    "story_id": "2026-12-14-his-power-waning-trump-aca6803106",
+    "consensus_facts": [
+      "The G20 summit is being held at Trump National Doral, Trump's golf resort near Miami, Florida, on Monday and Tuesday (Dec. 15-16, 2026), per Al Jazeera, AP, and CNBC.",
+      "Canada and India concluded a free trade agreement on Saturday, Dec. 12, 2026, that would reduce or eliminate tariffs on more than 95% of trade, per CNBC and AP.",
+      "Canadian PM Mark Carney and Indian PM Modi both arrived for the Miami G20, per Al Jazeera, CNBC, and AP.",
+      "Multiple leaders have pursued trade diversification away from the US in response to Trump's tariffs, per Al Jazeera, CNBC, and AP.",
+      "Carney's January 2026 Davos speech ('if we're not at the table, we're on the menu') is cited as a marker of his elevated global standing, per CNBC (referenced) and AP.",
+      "Trump's Republican Party lost control of Congress in the November 2026 midterm elections, per AP (Article 5 and Article 7)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Whether a Trump-Lula one-on-one is planned",
+        "positions": {
+          "Al Jazeera English": "No one-on-one with Trump is formally scheduled; Agencia Brasil expects the two to meet and Brazil's trade minister called it 'very likely,' but other Brazilian outlets report no meeting is planned and neither side has asked for one."
+        }
+      },
+      {
+        "topic": "Status of a US-India trade deal at the G20",
+        "positions": {
+          "CNBC (specialized)": "Trump said the US was 'getting very close with India'; Secretary of State Rubio said no deal is scheduled to be announced at the G20 but it is 'very close. And it's possible.' Analysts expect it could be signed on the sidelines."
+        }
+      },
+      {
+        "topic": "Whether Trump profits from hosting the G20 at Doral",
+        "positions": {
+          "Associated Press (Article 7)": "Trump says he will not make money and the club is hosting 'at cost'; a White House official says no profits accrue so emoluments clauses are not violated. Critics including Sen. Thom Tillis ('bad optics') and Rep. Jamie Raskin dispute this, with Raskin saying the framers barred 'payments of any kind.'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg (wire)": "Headline-only in the dossier ('Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading'). Body text is a bot-check/paywall notice with no reportable content. The headline frames the summit as an unmet spectacle with fading deal prospects, but nothing is corroborated by the body.",
+      "The New York Times (lean-left)": "Headline-only in the dossier. Body is just the RSS link markup. Headline ('Trump and China at Odds Over Nuclear Arms Control Ahead of G20') frames the summit through a US-China nuclear friction angle not covered in any retrievable body text.",
+      "Al Jazeera English (international)": "Full explainer framing the summit around Lula and the Global South/middle-power realignment. Leads on Lula meeting Xi and holding trilateral talks with Canada and Mexico while pointedly having no scheduled Trump one-on-one. Emphasizes Trump reshaping the guest list (excluding South Africa and Ukraine, Russia sending Lavrov), the likelihood of no joint declaration, and Brazil's tariff disputes with Washington. Subtly frames Trump as isolated host.",
+      "CNBC (specialized)": "Full text framing the story through trade and Modi's leverage. Leads on Trump calling an India deal 'very close' and Modi arriving fresh off a Canada deal and nearing an EU deal. Emphasizes expert commentary (Atlantic Council, Teneo) arguing Modi's wins pressure Trump. Business/markets lens; frames Trump's tariff wars as pushing allies toward alternative partners.",
+      "Reuters (wire)": "Headline-only in the dossier ('Weakened Trump goes to G20 in Florida in search of win'). Body is just RSS link markup. Headline explicitly frames Trump as weakened and seeking a win, but nothing is corroborated by retrievable body text.",
+      "Associated Press (wire)": "Two full-text articles with distinct frames. Article 5 (Carney) frames the summit around Canada's rising global clout and Carney as 'one of the strongest leaders of any democracy,' crediting Trump for emboldening allies. Article 7 (Doral optics) frames the venue choice as self-dealing, leading on 'bad optics,' emoluments concerns, midterm corruption rebuke, and incoming Democratic investigations, while giving space to the White House 'at cost' defense and noting prior furor has 'mostly vanished.'"
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. No court filings, roll-call votes, transcripts, or official declarations were available to verify or contrast against outlet reporting."
+    ],
+    "missing_context": [
+      "The headline seed and three outlet headlines (Reuters, Bloomberg) assert Trump's 'power is waning' or he is 'weakened,' but no retrievable body text in the dossier substantiates or quantifies that characterization beyond AP's references to midterm losses.",
+      "No retrievable body text covers the US-China nuclear arms control dispute that the NYT headline centers; that angle is entirely unverified within the dossier.",
+      "Bloomberg's body text is a robot-verification/paywall notice containing no article content; its headline claim about fading deal prospects cannot be assessed.",
+      "No outlet in the dossier provides the full G20 attendee/exclusion list with confirmation beyond Al Jazeera's single-source account (South Africa and Ukraine excluded, Russia sending Lavrov).",
+      "No independent audit or documentation is provided to verify or rebut the White House 'at cost, no profit' claim about Doral; the emoluments debate is presented as competing assertions.",
+      "No article quantifies the economic impact of the summit on the Doral property or the surrounding local economy beyond general statements about entourages spending money.",
+      "Four of seven dossier articles (Bloomberg, NYT, Reuters, and effectively the framing seeds) are headline-only or content-free; substantive reporting rests primarily on three sources (Al Jazeera, CNBC, and two AP articles)."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets covered the same Doral G20 event with materially different frames \u2014 Al Jazeera on Global South realignment, CNBC on trade leverage, AP on both Carney's clout and Doral self-dealing optics, while headline-only wires push a 'weakened Trump' angle none of the retrievable bodies substantiate. That framing divergence, plus the gap between provocative headlines and thin corroborating text, makes this a coverage-report story rather than a straight REPORT.",
+    "confidence": 0.58
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdfRERaQVh0LWxlX0tYMWVJN05GS0NTOVZVZnRhSW15dmhNeHZ3VS03eHItVmFsb3ZwdmdsbGs4M19JWXA1bTBRZHpQSGViQ2lnNXpwZGRacTdxZldHQ3M5S2lWamE1U0hDOVhRU3NtNHVRWlVkV3pENzZReEpWUnpVb1d6N3hMdDAzUDM0SHBDLUg0a0h2TDk2ZzJLcmIySHlpSXRwNzFtWXhzeVQ1VU1uWWQzeUtGYXdFVmgxbTY0QTBESVE?oc=5",
+      "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading - Bloomberg.com"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVcxWWNabDdXY3B2M2Q3U09YTGctamxsQmZhR0xSWmpnV1VBWmU1NkIzQ3VkRFY5bkEtbTNNNWVHc18xeG5Kblo0aFF6dlR0MnJDR0Uyeko2amJSVVM5YU50SVI4YndDZGtzM29tcHV2UkNnWVFJQkttTXMyLURmS3lnODduRkdRci1r?oc=5",
+      "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20 - The New York Times"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2VpeHRFcWp0VFFTZ19vZnNkRnRTWktLWWY5VEkxbTNDLUZtbHJsYmlocWVIRzJaaUJOd0xtc2RnSjZrd3AyV19RRkhXWUY1T0lHOFdycVlGZC1GcmhMc2tmTGFXdWFGRjhDdlZIZHhraVg0Y1JaZUNCOWFRVlJnVGkzY2NiQjItSFpVc3lxWTFXZ2l2OEFnTF95b29UWkZK0gGmAUFVX3lxTE9RZDVrVklNbTZ5SzBnTmNrXzJsNUJjcTZWenZtS3dvemNWbUZhZ1I1Z3RGcnFRWEc5ZlVyQkxwLS1fWm5Hc0oyT0d3bm9aU25YNm9lRWI3SEI4RGdMb1J6OXVjLXZMQWFlVncySl9FNGlmSGVaSUNZa0NfTDZMTlVXaGVoaEU1dDNxMEJsbFNlaUt5MjZ6R0dmenNwalRJTmhqbHJKWUE?oc=5",
+      "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump\u2019s G20? - Al Jazeera"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins - CNBC"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSU12QTgwU1lCQmdJbFJNbHMzNndpZ2VnRGgwUHVVc0VHU21vV1NybDRKN2M5WDVFSU8yVG1NX283VUxKXzR5TVZER0FxMXliZkxxTVJoemJUamhFTWVQSHNWU0dSZ01LQnhVMzJtenRwR2NuV1FIOWN1aWpWNURmcTlQS29zM05MUGdZR3ltYnpDemFsMEFtMUZRd2J4VURGUEhxSXBB?oc=5",
+      "title": "Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20 - AP News"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3VZQ0hnaDJLYVdBbWlkWjlGNE16cnJTRU9iV3lOcTBJSGVrSGVJcUhDajV5eWJzcVZpQ09PejhXcDJoYWJiWklOSmkxZkRDVF92R2FvYUNlcjlmMVNfU1dxc1N2VWxRMnliZDN3Q3dOWkdqdFNWcW1RQ1hROEJwdGVmSnpKQWtINXRZXzV4ZjhHZ0s5b3BtcU5n?oc=5",
+      "title": "Trump mixes his properties with the presidency for the G20, and some decry \u2018bad optics\u2019 - AP News"
+    }
+  ]
+}
