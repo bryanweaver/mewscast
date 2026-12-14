@@ -1,0 +1,125 @@
+{
+  "story_id": "2026-12-14-earthquake-in-china-kills-7bc8b00027",
+  "headline_seed": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures - NPR",
+  "brief": {
+    "story_id": "2026-12-14-earthquake-in-china-kills-7bc8b00027",
+    "consensus_facts": [
+      "A strong earthquake struck Huining County in Gansu province, northwestern China, at 5:13 a.m. local time on Monday, Dec. 14, 2026.",
+      "The earthquake occurred at a depth of 10 kilometers (6.2 miles).",
+      "Chinese state media reported the magnitude as 5.8, while the United States Geological Survey put it at 5.4.",
+      "The epicenter was in a rural, mountainous area where small villages are spread across hillsides.",
+      "State media reported 60 people died and 116 were injured in Gansu, and two died and five were injured in the neighboring Ningxia region.",
+      "Rescuers searched for 41 people believed trapped under debris, according to state broadcaster CCTV.",
+      "A rescue team of more than 900 people, 202 vehicles, and 26 sniffer dogs was deployed, according to the Xinhua state news agency.",
+      "Temperatures were around minus 3 degrees Celsius (27 degrees Fahrenheit) at midday, with snow blanketing the affected area.",
+      "President Xi Jinping, who was in Miami for the Group of 20 summit, instructed rescuers to conduct thorough search-and-rescue operations and keep those affected 'kept warm in the cold weather,' according to CCTV.",
+      "Authorities were sending relief items including winter tents, stoves and heavy coats to Gansu and Ningxia, and working to provide temporary shelter, according to Xinhua.",
+      "Footage aired by CCTV showed single-story stone homes with collapsed, snow-covered roofs and walls, and rescuers lifting a person covered by a blanket from rubble.",
+      "Local authorities restricted road access to the affected areas and banned filming, livestreaming, and unauthorized drone flights, according to CCTV."
+    ],
+    "disagreements": [
+      {
+        "topic": "Total death toll (headline vs. body)",
+        "positions": {
+          "Reuters": "Headline: at least 61 killed",
+          "NPR": "Headline and lead: at least 62 killed",
+          "Al Jazeera English": "At least 61 killed (59 in Gansu, 2 in Ningxia)",
+          "Associated Press": "Headline: at least 62; body text states 61 killed and separately cites 60 in Gansu + 2 in Ningxia",
+          "ABC News": "One article headlines 'at least 37' with body noting toll risen to 61; a second article headlines 'kills dozens' and states 61 dead",
+          "NBC News": "At least 62 killed"
+        }
+      },
+      {
+        "topic": "Deaths in Gansu province specifically",
+        "positions": {
+          "NPR": "60 people died in Gansu",
+          "Al Jazeera English": "At least 59 died in Gansu",
+          "Associated Press": "60 died in Gansu",
+          "ABC News": "37 died in Gansu (earlier version); 59 in Huining County (later version)",
+          "NBC News": "60 died in Gansu"
+        }
+      },
+      {
+        "topic": "Number of injured",
+        "positions": {
+          "NPR": "121 injured total (116 in Gansu, 5 in Ningxia)",
+          "Al Jazeera English": "116 injured",
+          "Associated Press": "121 injured; body also cites 116 in Gansu, 5 in Ningxia",
+          "ABC News": "88 injured (earlier version); 'more than 100' (later version)",
+          "NBC News": "116 injured in Gansu, 5 in Ningxia"
+        }
+      },
+      {
+        "topic": "Houses damaged or destroyed",
+        "positions": {
+          "Reuters": "Headline: thousands of houses damaged",
+          "Al Jazeera English": "More than 6,300 houses confirmed damaged or destroyed in Gansu",
+          "ABC News": "More than 6,000 homes thought destroyed or damaged",
+          "NPR": "Not quantified",
+          "Associated Press": "Not quantified in body",
+          "NBC News": "Not quantified"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier. Frames the story around both the human toll ('kills at least 61') and infrastructure damage ('damages thousands of houses'). Neutral wire phrasing; no body text available for deeper analysis.",
+      "NPR": "Runs the Associated Press copy. Leads with the human toll and the freezing-temperature rescue effort. Notably retains and foregrounds the detail that authorities banned filming, livestreaming and drone flights, placing it near the end but intact. Adds standard NPR disclaimer about not accepting money for coverage.",
+      "Al Jazeera English": "The most contextualized account. Beyond the AP/Reuters core, it adds expert analysis from structural geologist Chris Elders on substandard building construction, situates the quake within Gansu's seismic history (28 quakes in five years; 2023 quake that killed 150; Tibet quake in October), and includes on-the-ground reporting from correspondent Katrina Yu about poverty and vulnerability in remote communities. Frames the disaster as a story about preparedness and structural inequality.",
+      "Associated Press": "The wire origin for most other outlets. Straightforward disaster reporting led by casualty figures and the trapped-survivors search in freezing conditions. Emphasizes the rural stone-house construction and explicitly notes the government's restrictions on coverage. Internal inconsistency: headline says 62, body says 61.",
+      "ABC News": "Appears twice with different update states, exposing the rolling nature of the toll. The first article headlines 'at least 37' (a stale figure) while its own subhead and lead note the toll had risen to 61 \u2014 a visible headline/body mismatch. The second ABC piece ('kills dozens') carries original bylined reporting (Sarnoff, Yiu, Clennett) emphasizing the humanitarian stakes: thousands potentially spending nights outdoors in sub-zero temperatures, difficult rescue access, and property damage. Heavy sponsored-content clutter surrounds the copy.",
+      "NBC News": "Runs AP copy nearly verbatim. Leads with the toll and freezing-temperature search. Retains the coverage-restriction detail. Surrounding 'For Subscribers' module links to a related piece on 'U.S.-China relations face new strains as Trump and Xi meet in Florida for G20,' subtly tying the quake to the geopolitical backdrop of Xi's absence."
+    },
+    "primary_source_alignment": [
+      "No primary source (official government bulletin, USGS report, or China Earthquake Networks Center release) was included in the dossier. All casualty and magnitude figures trace back to Chinese state media (Xinhua, CCTV) relayed through AP and Reuters, plus the independently citable USGS magnitude of 5.4.",
+      "Because most outlets (NPR, AP, NBC, and both ABC pieces in part) carry Associated Press copy, the apparent cross-outlet agreement largely reflects a single wire source rather than independent corroboration. Al Jazeera's added expert and correspondent reporting is the main independent contribution."
+    ],
+    "missing_context": [
+      "No independent verification of casualty figures exists in the dossier; all tolls originate with Chinese state media (Xinhua/CCTV), and the government has restricted filming, livestreaming and drone flights in the affected area \u2014 a significant constraint on independent reporting that outlets note but do not interrogate.",
+      "The death toll was actively rising during the news cycle (figures range from 37 to 62 across articles), so any single number is a snapshot; no outlet flags that the final toll remained uncertain at publication.",
+      "Only Al Jazeera addresses the underlying cause of high casualties \u2014 substandard building construction and poverty in remote communities. Most outlets report collapsed stone houses without explaining why a magnitude 5.4\u20135.8 quake proved so deadly.",
+      "No outlet reports the status of the 41 trapped individuals at the latest update, nor the number of displaced residents needing shelter beyond the vague 'thousands' implied by the 6,000+ damaged homes.",
+      "The USGS vs. state-media magnitude discrepancy (5.4 vs. 5.8) is reported but never explained; readers are left without context on why the figures differ or which is more reliable.",
+      "No outlet details the aftershock situation or whether rescue operations faced ongoing seismic risk."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets reported the same event but with materially diverging casualty figures (37 to 62 dead, 88 to 121 injured) driven by a rolling toll and heavy reliance on a single wire (AP) sourced from state media, while only Al Jazeera supplied the critical context of construction standards and government coverage restrictions. The divergence in numbers and framing, plus the absence of any independent primary source, makes this a coverage-report story rather than a straight REPORT.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Kc3JhYUgyZzM0bVdybjI4Z295eUNSRm85WW9vMTExU1I0bjhEZjBRR3lFelZ5ZE03d1d5THBhRjJ1ZHBVV3pHUEhfSVh6WWpqa3hhZEpRU2dXanJOcmctakxreEVBaGgzbnhyN2VncmMycU5mOVF2bTZPWQ?oc=5",
+      "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures - NPR"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU82QmNqX1FVeDg1VDIwdlZHUEhCbmRtTmtMVzlFV1dqM2NBRHlKcWhJdXhKWGc1bFZHdmRzT05leTNvd2FlNXpsYmFIcmtRbWJrZVVjcEZyMU5ITjJjQ0dsbDBnb19PdzFWa0g5azU5eVI1QmQ5ZHRtZmdiQlpQeVAzTXZscThXelBvZUhYWFREb1nSAZgBQVVfeXFMUFlTMmNnWUxocnFON0Q1RTNxaU9YRXBHV0ZRbDExSlJIcXdDUTlUeUN5YTVoQ0sxRGpCY09PNUMybUN4QlI4OEdmSjFHd2p0Z3pHdklBLTF5MDI4QWUxdUZ2RGxRQzg0bGtoYk9SZEVBM0xjN21UakZ1MV9tMEdIYzhVTVBiU0lQYjdNUkdldTN0ZjZpQ0dpX2g?oc=5",
+      "title": "Earthquake in northwest China kills at least 61 people - Al Jazeera"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures - AP News"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmpKc0VydWdxeTRieDdORnlzTzNyYktsZTJqbDd2cnlvNHdfOXVRbWpFdDJPNmw2N3A0a28tSGpOUFRHRnFKRTdzZGZvUGNjS2xYX0lGaGdLcmtiZ1YxQ21QYkw0ZVB1aG9xR1Q1TGM5ZUpZQUhHVTNlS01FTUlvRG1UZ2xBVVNyMjQ5V3E0RVFJUUwwTGpjZWdsOC1BUdIBowFBVV95cUxQN3EwVTVSeWlqS1VTVlE5d3c3Wi1JdEdBRi00azFOTlZaTXp2QVlfRW5mT0oydHNxNHBHYjZmZTBWSjRPWlUxSmNKSHgwNExLcnNfSHNhZVN6T0JiVXN0ci16ajhMamc4YlliLTdGVkI0bjE2MG9INXNWN0EzZVdSbXJJNjdNNFhTTkZIQ1ZXcGxSQUVfUVJ1ekJhWklzOWQyZ0VR?oc=5",
+      "title": "Strong earthquake in northwest China has killed at least 37 and injured 88 - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNk5Ca3BXbk16aktIZGtmZU5Qb0dNazFGamc0N1U3UkJNY0RZMy0xNnlHZUI2dmJadHUtVTYtTE1DUWhEVmdKSTM4MllTS1pMWHpWZG0zTWFCYU51amR4bTFFZjc1MVptbjYzSF82dWVmTE5QXzRlTk41enYzdHhSRVRheWFfTmd2WHV4Xw?oc=5",
+      "title": "Strong earthquake in China kills at least 61 and injures over 100 - NBC News"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVYRjJoZEl4eXFWRXppYzlKZlBEV0toTFZ5UzRTRVRfT1JDNWVKbmkxNXY3YVZTb2pPV3RrVThEdUtiSDgyQ011bFVoWk9iRFNialBvaVhQVHptT0FoWm9PUXpMR19odnRYcjVJSm1hSG1YYldFSkJjSkRHU1JxYTJpVVdoaFFlc2tWTndvUkM4a09Bd2FIOWFmRTVWaV9mU0HSAacBQVVfeXFMUGR1RXNmeXdMdkRWTHFvSjMyejY0Wkk5bE5QNnA3bUZSTVBpR2MtdUdCaUNaVDd1SXhld0JleVZ4MnNJcWRtams2b0JodWZSSEhuMk9LNllBazJDR2VyakNZTE5fbTFlUHp3Wnp3V1JnYWI3Z1JyVEN6c0o0OExwb1hqakFzdTFNY00xbEpPcC1oekp0T3lsT1J3OTlac3NuckJHOC1ueTQ?oc=5",
+      "title": "Strong earthquake in China kills dozens, injures more than 100, state media reports - ABC News - Breaking News, Latest News and Videos"
+    }
+  ]
+}
