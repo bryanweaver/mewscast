@@ -1,0 +1,76 @@
+{
+  "story_id": "2026-12-15-india-us-agree-to-33d5861aef",
+  "headline_seed": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
+  "brief": {
+    "story_id": "2026-12-15-india-us-agree-to-33d5861aef",
+    "consensus_facts": [
+      "All four dossier outlets' headlines reference the United States and India agreeing to or signing a trade deal; this is headline-level consensus only, as the body-level details are unavailable.",
+      "Multiple headlines across the dossier reference a $500 billion trade target by 2030 (Reuters Article 1, plus aggregated headlines from DW, CNBC, and Al Jazeera inside Article 4); these are headline-level references, not corroborated body-text reporting."
+    ],
+    "disagreements": [
+      {
+        "topic": "Nature of the deal / specificity of terms",
+        "positions": {
+          "Reuters (Article 4 headline)": "Frames it as an 'interim trade deal' and asks 'what's in it for both sides?'",
+          "Bloomberg (aggregated in Article 4)": "'US, India Sign Trade Deal But Offer Scant Details on Terms' \u2014 emphasizes lack of detail",
+          "WSJ (aggregated in Article 4)": "'U.S. and India Sign Trade Deal, With Tariff Details Still Unclear' \u2014 emphasizes unresolved tariff specifics",
+          "CNBC (aggregated in Article 4)": "'Trump touts $500 billion India trade deal as one of the biggest ever' \u2014 emphasizes Trump's characterization"
+        }
+      },
+      {
+        "topic": "Framing of what India commits to",
+        "positions": {
+          "DW (aggregated in Article 4)": "'eyeing $500 billion target by 2030' \u2014 frames as a mutual target",
+          "Al Jazeera (aggregated in Article 4)": "'India to buy $500bn of US goods under trade deal' \u2014 frames as India purchasing US goods"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "All three standalone Reuters entries (Articles 1, 2, 3) are headline-only with no retrievable body text. Headlines range from the deal announcement ('India-US agree to trade deal, targeting $500 bln trade by 2030'), to the signing ('US and India sign trade deal'), to a reactions roundup ('Reactions to India-US trade deal'). Article 4 is a Reuters link paired with an aggregated Google News list; its Reuters headline frames the deal as 'interim' and poses an explanatory 'what's in it for both sides?' angle. Neutral wire phrasing throughout; no body-level detail available to analyze.",
+      "Bloomberg": "Appears only as an aggregated headline within Article 4. Leads on the gap between the signing and the substance \u2014 'But Offer Scant Details on Terms' \u2014 emphasizing that the announcement outran the specifics.",
+      "DW.com": "Aggregated headline within Article 4. Frames the deal around the forward-looking '$500 billion target by 2030' and uses 'interim,' presenting it as a mutual goal.",
+      "CNBC": "Aggregated headline within Article 4. Centers Trump's personal characterization ('one of the biggest ever') and promises '3 big takeaways,' a politics-and-personality angle.",
+      "The New York Times": "Aggregated headline within Article 4. Bundles India with Vietnam ('Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats'), framing the deal as de-escalation of prior tariff threats.",
+      "Al Jazeera": "Aggregated headline within Article 4. Frames the deal as India committing to buy '$500bn of US goods' and adds a backstory angle ('How did they get here?').",
+      "WSJ": "Aggregated headline within Article 4. Like Bloomberg, emphasizes unresolved specifics \u2014 'With Tariff Details Still Unclear.'",
+      "AP News": "Aggregated headline within Article 4. Frames the 'interim' deal as an effort 'to repair ties strained by Trump's tariffs,' foregrounding the diplomatic-repair motive.",
+      "The Hill": "Aggregated headline within Article 4. Anchors the announcement to the venue \u2014 'at G20' \u2014 a straightforward event-location frame."
+    },
+    "primary_source_alignment": [
+      "No primary source (deal text, joint statement, or official press release) was located for this story. No alignment check against an underlying document is possible."
+    ],
+    "missing_context": [
+      "EDITORIAL DISCLOSURE: Zero outlets in this dossier provided retrievable full body text. All four standalone Reuters entries are headline-only, and Article 4 is an aggregated Google News link list of headlines. No consensus_facts can be established at the body-text level; everything above is headline-level inference only.",
+      "The actual terms of the deal \u2014 specific tariff rates, which goods are covered, the mechanism for reaching $500 billion, and any enforcement or phase-in schedule \u2014 are absent from every retrievable headline. Multiple headlines (Bloomberg, WSJ) explicitly flag that these details were not disclosed.",
+      "Whether the $500 billion figure represents two-way trade volume, Indian purchases of US goods, or a combined target is ambiguous across headlines \u2014 DW and Reuters suggest a mutual 'target' while Al Jazeera frames it as India buying US goods.",
+      "No retrievable body text confirms the signing date, the signatories, or the exact venue beyond The Hill's headline reference to the G20.",
+      "No reactions from affected industries, opposition figures, or trade economists are available despite a Reuters 'Reactions' headline (Article 3) existing \u2014 the body was not retrievable.",
+      "No primary source (joint statement or deal text) was located, so none of the headline claims can be verified against the underlying document."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "The dossier contains no retrievable body text \u2014 only headlines and an aggregated link list \u2014 so the core facts cannot be independently corroborated at the body level, yet the story is time-sensitive and widely headlined. A same-day hedged BULLETIN noting the announced US-India deal and the $500bn/2030 target, while flagging that terms remain undisclosed, is the responsible call until fuller text is available.",
+    "confidence": 0.3
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+      "title": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
+      "title": "US and India sign trade deal - Reuters"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFFoWVdmYXZINkl2N1VMQW00dEpNVjVvR043ME1FenBfZjZULU44V3JDdjY1S28zdjVobExlb0NTaEYyOU9zak84bGJUQ2RlUG82c3VscnpXekY3emkxY2dnbG1BM243aU9XMG1WQk9vSVRaR0FJdktxaDNNZU8zQkg2Yw?oc=5",
+      "title": "Reactions to India-US trade deal - Reuters"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
+      "title": "India, US finalise interim trade deal: what's in it for both sides? - Reuters"
+    }
+  ]
+}
