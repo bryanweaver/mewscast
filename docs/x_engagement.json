@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-14T10:18:26.861695+00:00",
+  "last_updated": "2026-12-15T16:17:05.386081+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2132829491705606541",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-15T13:25:51.974179+00:00",
+      "created_at": "2026-12-15T13:25:51+00:00",
+      "topic": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
+      "dossier_id": "2026-12-15-india-us-agree-to-33d5861aef",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 5
+    },
+    {
+      "x_tweet_id": "2132792934559060121",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-15T11:00:36.032556+00:00",
+      "created_at": "2026-12-15T11:00:35+00:00",
+      "topic": "Judge tosses charges against James Comey - Axios",
+      "dossier_id": "2026-12-15-judge-tosses-charges-against-302509f182",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 10
+    },
+    {
+      "x_tweet_id": "2132445591951282206",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-14T12:00:23.174681+00:00",
+      "created_at": "2026-12-14T12:00:22+00:00",
+      "topic": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures - NPR",
+      "dossier_id": "2026-12-14-earthquake-in-china-kills-7bc8b00027",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 7
+    },
     {
       "x_tweet_id": "2132372564089729512",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 20
+      "impressions": 21
     },
     {
       "x_tweet_id": "2132333460261916895",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 17
     },
     {
       "x_tweet_id": "2132071341922594983",
@@ -53,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 6
+      "impressions": 7
     },
     {
       "x_tweet_id": "2131983332741132505",
@@ -379,63 +418,24 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 30
-    },
-    {
-      "x_tweet_id": "2127759768680849573",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-01T13:40:35.850155+00:00",
-      "created_at": "2026-12-01T13:40:35+00:00",
-      "topic": "Live Updates: Rain Pounds Southern California, Raising Fears of Flash Flooding - The New York Times",
-      "dossier_id": "2026-12-01-live-updates-rain-pounds-61c2452264",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 216
-    },
-    {
-      "x_tweet_id": "2127672163452760368",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-01T07:52:29.084803+00:00",
-      "created_at": "2026-12-01T07:52:28+00:00",
-      "topic": "North Korea's Kim Jong Un heads to China for first state visit - NPR",
-      "dossier_id": "2026-12-01-north-korea-s-kim-c6c7121ffe",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 14
-    },
-    {
-      "x_tweet_id": "2127615585609547807",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-01T04:07:39.880768+00:00",
-      "created_at": "2026-12-01T04:07:39+00:00",
-      "topic": "Judge halts Fort Hood shooter’s execution three days before firing squad - The Washington Post",
-      "dossier_id": "2026-12-01-judge-halts-fort-hood-72bea8d268",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 2
     }
   ],
   "averages": {
-    "REPORT": {
-      "count": 25,
-      "likes": 0.16,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 24.28
-    },
     "BULLETIN": {
       "count": 7,
       "likes": 0.14,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 38.43
+      "impressions": 8.29
+    },
+    "REPORT": {
+      "count": 25,
+      "likes": 0.16,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 24.52
     },
     "ALL": {
       "count": 32,
@@ -443,7 +443,7 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 27.38
+      "impressions": 20.97
     }
   }
 }
