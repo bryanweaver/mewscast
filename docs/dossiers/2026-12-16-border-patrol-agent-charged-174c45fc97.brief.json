@@ -1,0 +1,123 @@
+{
+  "story_id": "2026-12-16-border-patrol-agent-charged-174c45fc97",
+  "headline_seed": "Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis - The Washington Post",
+  "brief": {
+    "story_id": "2026-12-16-border-patrol-agent-charged-174c45fc97",
+    "consensus_facts": [
+      "A Minnesota (Hennepin County) prosecutor charged U.S. Border Patrol agent Jesus Ochoa, 44, with second-degree murder in the shooting death of Alex Pretti.",
+      "The charge stems from a Jan. 24, 2026 shooting in Minneapolis during protests against the Trump administration's immigration crackdown.",
+      "Pretti was an intensive care / former ICU nurse and a U.S. citizen.",
+      "A warrant was issued for Ochoa's arrest; he was not in custody and was reported to be in Texas, with prosecutors seeking a $1 million bond/bail.",
+      "The charge carries a maximum sentence of 40 years in prison.",
+      "The complaint/charging document alleges Pretti was shot after being disarmed of a holstered gun by another officer; Ochoa fired eight of the shots.",
+      "An autopsy/complaint documented about 10 gunshot wounds across Pretti's body.",
+      "Ochoa told federal investigators he did not have a clear view of Pretti's hands, heard someone shout about a gun, and decided to fire after seeing a 'reaching motion' toward the waistband.",
+      "Pretti's death followed the earlier killing of Renee Good, another U.S. citizen, by a federal immigration officer in Minneapolis.",
+      "The Justice Department said the matter falls under federal jurisdiction and that it is still investigating; DHS/DOJ invoked Minnesota's 'sanctuary policies' and called the state charges improper.",
+      "The National Border Patrol Council said it would continue to defend Ochoa.",
+      "Pretti's parents, Michael and Susan Pretti, said the evidence 'confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan.'",
+      "Minnesota previously sued/took legal action against the federal government over access to evidence in the case."
+    ],
+    "disagreements": [
+      {
+        "topic": "Number of counts charged",
+        "positions": {
+          "Associated Press": "Describes a single charge of second-degree murder.",
+          "BBC News": "Two counts of second-degree murder (with and without intent).",
+          "CBS News": "One count of second-degree intentional murder and one count of second-degree unintentional murder."
+        }
+      },
+      {
+        "topic": "Whether a second shooter is named",
+        "positions": {
+          "Associated Press": "Says Ochoa is the only person charged; another officer referenced only as 'W.Y.' who disarmed Pretti; does not name a second shooter.",
+          "BBC News": "Names a second shooter, Border Patrol agent Raymundo Gutierrez, who is under investigation with no charging decision made; states Pretti made a reaching motion near Gutierrez's chest.",
+          "CBS News": "Mentions two federal agents and that Ochoa fired eight of 10 shots but does not name a second shooter."
+        }
+      },
+      {
+        "topic": "DHS framing of the charges",
+        "positions": {
+          "Associated Press": "DHS called the move 'politically motivated retaliation by Democrats' and said federal officers can only be charged by federal agencies.",
+          "CBS News": "DHS echoed DOJ, emphasizing Minnesota's 'failed sanctuary policies' created chaotic conditions and that federal officers can only be charged by federal agencies.",
+          "BBC News": "Cites DOJ statement on sanctuary policies and jurisdiction; also cites former Border Patrol commander Greg Bovino calling Ochoa a 'hero.'"
+        }
+      },
+      {
+        "topic": "Which shooting in sequence Pretti's was",
+        "positions": {
+          "Associated Press": "Describes it as the second fatal shooting of a U.S. citizen by federal immigration authorities in Minneapolis in under three weeks.",
+          "CBS News": "States that at the time it was 'the third shooting by federal agents.'"
+        }
+      },
+      {
+        "topic": "Date of Ochoa's statement to investigators",
+        "positions": {
+          "BBC News": "States Ochoa provided a voluntary statement to federal investigators on 29 June 2026.",
+          "Associated Press": "References Ochoa's statement to investigators but does not provide a date."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Leads on the murder charge and immediately frames it within the broader 'aggressive immigration crackdown.' Emphasizes the human/political stakes (forced-out officials, ended surge, 'gone too far'), the near-contact-range shooting, Pretti's last words ('We didn't do anything'), and the administration's attempt to portray him as a domestic terrorist. Gives space to both the family's 'execution' language and DHS/union defenses. Notes six killed and ~10 shot by immigration officers since Trump returned.",
+      "The New York Times": "Headline-only (two entries: a live-updates feed and a '5 Takeaways' piece). Both frame around Minnesota charging the agent and the significance of the charges, but no body text is retrievable to analyze emphasis.",
+      "BBC News": "Leads on the international-reader framing of a 'US immigration agent charged with murder,' foregrounds the state-vs-federal jurisdiction battle and evidence-access dispute. Uniquely names the second shooter (Gutierrez) and former commander Bovino's 'hero' comment, and quotes Minnesota AG Keith Ellison on federal non-cooperation. Provides the most detailed timeline (ten shots in five seconds) and the voluntary-statement date.",
+      "Politico": "Headline-only. Frames straightforwardly as 'Minnesota prosecutors charge border patrol agent with murder.' No body text retrievable.",
+      "Bloomberg": "Headline-only in effect \u2014 body text is a bot/robot-check wall with no reportable content. Headline frames it neutrally as a Border Patrol agent charged in the Minnesota killing.",
+      "CBS News": "Leads on the state murder charges and specifies both counts. Emphasizes the investigative-access obstruction: DOJ initially not opening an investigation, DHS investigating its own agents, and Minnesota BCA investigators blocked from the crime scene. Names 'Operation Metro Surge' and the 3,000-plus officers deployed. Gives prominent space to DOJ/DHS sanctuary-policy statements and the union's defense."
+    },
+    "primary_source_alignment": [
+      "No primary source (charging document, complaint, or autopsy) was provided in the dossier. Details attributed to the complaint and autopsy come secondhand via AP, BBC, and CBS reporting and could not be independently verified against the underlying filing.",
+      "AP, BBC, and CBS all cite the charging document's core allegation that Pretti was disarmed before Ochoa fired; this is cross-corroborated among the full-text outlets but not checked against the document itself."
+    ],
+    "missing_context": [
+      "No primary source (the Hennepin County complaint, the autopsy report, or bystander video) was included in the dossier, so all legal and forensic specifics are reported secondhand.",
+      "Outlets disagree on whether Ochoa faces one count or two counts of second-degree murder; the charging document would resolve this but was not available.",
+      "Only AP, BBC, and CBS provided substantive body text; NYT (x2), Politico, and Bloomberg were headline-only or blocked, limiting the breadth of the comparison.",
+      "No outlet in the dossier provided a response or statement from Ochoa's own attorney, beyond the union's defense and former commander Bovino's comments.",
+      "The legal mechanics of the state-vs-federal jurisdiction dispute \u2014 including what precedent governs whether a state can prosecute a federal officer acting in official duties \u2014 are asserted by both sides but not independently explained in any outlet.",
+      "The status and identity of the second agent diverge (BBC names Gutierrez as a second shooter under investigation; AP references only 'W.Y.,' the officer who disarmed Pretti) \u2014 the relationship between these two figures is not clarified across outlets.",
+      "None of the available outlets detailed the extradition process or how Minnesota intends to secure custody of Ochoa, who is in Texas."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three full-text outlets (AP, BBC, CBS) reported the same charging event with materially different emphasis \u2014 on jurisdiction, the number of counts, the naming of a second shooter, and the administration's framing \u2014 while four other outlets were headline-only or blocked, making the coverage patterns themselves the story.",
+    "confidence": 0.74
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+      "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis - AP News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zb2pHTzM4aGJCLVFFaVN0c1c0a0VXZ0pZLWlsVHNPemFUOWpIRFIxTnVjNWNOTmF6b19ISUFwQ0c1YkhEUnhrcUpjQ0w0RExETklXR1U5VUpneFg1ZzRCdHd4QVYzSjJWc1pPaEFYb2VrclV1TzZ3?oc=5",
+      "title": "Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting - The New York Times"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBucTdsRUllQzZ5Wmw5NGhzcmZLaTRBNl9kRnlINmRSRUhMWUpJeWFkdWgzdzFrbGRMblFVc3I0X2s2Ykh4dmdRSG5HNk54YWNpX2tIdFRjVFB4Nk0?oc=5",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting - BBC"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTTNMWExibFZ1S0pETmhzLVdHNm5IZTNsR1YtQm40VEFqd0xHY1kwUU5aRHhETDhqWGFfOVFXakxBNVBZMXRpd1ZTQXZ0MVB4WVItbTNNYk11LW1ZdWxkLUNWZkxIR2hjQ3UyQWkyaC1JNVlUckZ4Yk8wTzFOU1lYc0tPWnNPZEFBS3ZscHhGcEhsYURrZ1F5WnR3?oc=5",
+      "title": "Minnesota prosecutors charge border patrol agent with murder in Alex Pretti killing - Politico"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0wyR3NFR2lsQkpiU180UW8xaGJWZzJZQmNXZW9KY2dsNkJDWnZjRnZuQmJ2azM5N0JET1JWbkpHTTVHZGFLNXRCLU9lRURRLTZMYTdXeXBQamtQZzJwamluZVY4a2xuaFlwcEVyTkhqdHVseWh2aUprbzBidzNnNGRDQWdoemh4a01YUUQ4S0VON0dKc1gwNnVNVWxIQjZrWFYyOTMwNE9ITm1ubVdpVkdRMXQ?oc=5",
+      "title": "Border Patrol Agent Charged in Minnesota Killing of Alex Pretti - Bloomberg"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnpXakd0aU5nUGtPeDVZd1pXSzJ3Rnl2LVRxMnZvUjAzajdZSmZ4R1RtRFlURWdhejZoV2ZaUWgydnJlZXJURHhheTZ1bzdrQkNIRHlmX0RsMVM5N0FpRXlOcGJKelo4b1RLU25mQWM5dFZhMV9KTlJ4aTU1dEZhTE1IX05aZTVLUXlxWlFYZ2ttUm02Mzc4Z19kWXM?oc=5",
+      "title": "Border Patrol agent charged in shooting death of protester Alex Pretti in Minneapolis - CBS News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjNXdW9sa2tYNUgxZE5sS294YjNPOEFiNW9wWXdjQngxc0MydlZ5OUtWTVZZa0dsU1dSWTJUTHVVSWE2bHJtZmQtNDhDS2dubDY0VHhla1JNYjhWSW0zcmpGTEN4bGVLZHdMaXNRWThORm9TamJFUEZzeW1fMVg3XzFRRG9WM2gySnJGZksycVRoQQ?oc=5",
+      "title": "5 Takeaways on the Charges in Alex Pretti\u2019s Death - The New York Times"
+    }
+  ]
+}
