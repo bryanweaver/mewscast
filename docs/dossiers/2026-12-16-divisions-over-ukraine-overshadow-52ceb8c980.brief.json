@@ -1,0 +1,99 @@
+{
+  "story_id": "2026-12-16-divisions-over-ukraine-overshadow-52ceb8c980",
+  "headline_seed": "Divisions over Ukraine overshadow Trump's G20 summit - BBC",
+  "brief": {
+    "story_id": "2026-12-16-divisions-over-ukraine-overshadow-52ceb8c980",
+    "consensus_facts": [
+      "President Donald Trump hosted the G20 summit in Florida, with sessions at his Doral golf resort and Mar-a-Lago.",
+      "Russian President Vladimir Putin did not attend in person but addressed the summit via video, having last appeared in person at the G20 in 2019.",
+      "In his video address, Putin claimed the war in Ukraine was 'not an invasion' but an operation to protect the right of self-determination for people in the region.",
+      "UK Prime Minister Andy Burnham said that Putin was the one person who could end the killing now and bring about a permanent ceasefire.",
+      "European leaders condemned Putin's remarks and argued Russia was the cause of the conflict.",
+      "Trump argued he was a neutral party and said 'it takes two to tango,' claiming Ukraine's President Volodymyr Zelensky also played a part in the conflict.",
+      "Russian Foreign Minister Sergei Lavrov attended in person and was photographed in conversation with Trump administration figures including Secretary of State Marco Rubio and special envoy Steve Witkoff.",
+      "Burnham warned on the sidelines that a dangerous AI incident could be months, possibly weeks away, after meeting industry executives.",
+      "Britain (the UK) assumes the G20 presidency and will host next year's summit, with AI expected to feature prominently.",
+      "The summit exposed divisions between the US and its allies over Ukraine, and also over AI governance and trade."
+    ],
+    "disagreements": [
+      {
+        "topic": "Where the next UK-hosted G20 summit will be held and when",
+        "positions": {
+          "BBC News (Article 4)": "States Britain will host next year's summit in Manchester in November; also quotes Burnham referring to UK presidency 'in 2027'",
+          "The Economic Times": "States the UK's upcoming G20 presidency is in 2027 (does not name a city)",
+          "BBC News (Article 3)": "States the UK hosts the G20 'next year' and references UK presidency; one caption references 2027"
+        }
+      },
+      {
+        "topic": "Tone of Putin's video remarks",
+        "positions": {
+          "BBC News (Articles 3 and 4)": "Frames Putin's remarks as defiant and provocative, emphasizing the invasion denial that 'upended' the summit",
+          "The Economic Times": "Characterizes Putin as offering a 'measured suggestion' that he's willing to work with the US and Europe on ending the war, alongside the invasion denial"
+        }
+      },
+      {
+        "topic": "Trump's closing assessment of who wants a deal",
+        "positions": {
+          "BBC News (Article 4)": "Reports Trump said he had a 'gut feeling' Putin wants a deal but he does not believe Zelensky wants one; includes ISW and Rubio counterpoints that Putin is the obstacle",
+          "The Hill (headline-only)": "Headline frames Trump as taking 'closing shots at Zelensky,' underlining the G20 divide",
+          "The Economic Times": "Does not cover the closing remarks; focuses on opening-session divisions"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier ('Western leaders denounce Putin over Ukraine at Trump's G20'). No retrievable body text. The headline frames the story around Western leaders' condemnation of Putin rather than Trump's role.",
+      "The New York Times": "Headline-only in this dossier ('Divisions Over War in Ukraine Show as Putin Addresses Summit'). No retrievable body text. The headline centers the division narrative and Putin's address.",
+      "BBC News (Article 3)": "Leads with Trump's personal theatrics \u2014 showing off his golf resort and gilded residence, 'playing favourites' with Xi, Erdogan and Lavrov. Frames Russia as being 'welcomed in from the cold' and emphasizes the blurred lines between Trump's business interests and the presidency. Heavily foregrounds the US-Europe rift and Trump's sympathy toward Russia.",
+      "BBC News (Article 4)": "Leads with Trump's closing claim that Putin wants a deal and Zelensky does not. Notably balances Trump's framing with external counter-evidence: cites the Institute for the Study of War calling Putin the obstacle, and reports Rubio warned allies Russia is not serious. Gives substantial space to Zelensky's offer to step down and his 'ready for this tango' response. Includes the leaked UK ambassador memo detail.",
+      "The Hill": "Headline-only in this dossier ('Trump underlines G20 divide over Ukraine with closing shots at Zelensky'). No retrievable body text. The headline frames Trump as the driver of division and emphasizes his attacks on Zelensky.",
+      "The Economic Times": "Frames the summit as a three-way division over AI, trade and Ukraine, leading with Xi Jinping's defense of 'unfettered trade' against US protectionism. Gives the most detail on the Nvidia/Megaspeed chip espionage case and US export restrictions, and quotes a wider range of European leaders (Meloni, von der Leyen, Merz) plus Qatar's PM. Presents Putin's remarks as somewhat 'measured.'"
+    },
+    "primary_source_alignment": [
+      "No primary sources (transcripts of Putin's address, the final G20 declaration, the leaked UK ambassador memo, or the ISW statement) were provided in the dossier, so direct report-versus-document verification is not possible.",
+      "Multiple quotes are attributed consistently across outlets (Burnham's 'one person who could end the killing,' Putin's 'not an invasion' framing), but these could not be checked against original transcripts."
+    ],
+    "missing_context": [
+      "Two of six outlets (BBC) provided full body text; Reuters, The New York Times, and The Hill are headline-only, and The Economic Times provided full text. Consensus facts are drawn from the BBC articles and The Economic Times where they corroborate; wire-level corroboration from Reuters/NYT/Hill could not be verified.",
+      "No primary source documents were available \u2014 Putin's full video address, the final G20 declaration Macron said omitted Ukraine, and the leaked UK ambassador memo were referenced but not provided.",
+      "No outlet in the dossier provides casualty figures or an independent accounting of the war's status as of the summit date.",
+      "The duration of the war is described inconsistently in phrasing ('nearly five-year-long,' 'five-year conflict') without a precise start-date anchor in any single piece.",
+      "Details of what was actually agreed at the summit on trade (e.g., the India-US trade agreement referenced in The Economic Times link teaser) and AI guardrails are thin; outcomes beyond the Ukraine dispute are largely unexplored.",
+      "No Russian or Ukrainian government response to the summit's final declaration (beyond Putin's and Zelensky's pre-closing comments) is reported."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Six outlets covered the same event with materially different emphases \u2014 BBC foregrounds Trump's pro-Russia tilt and theatrics, The Economic Times centers Xi, trade and the chip dispute, and the headline-only outlets split between blaming Putin and blaming Trump \u2014 making this a coverage-divergence story rather than a straight report, especially since no primary source was available to adjudicate.",
+    "confidence": 0.6
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+      "title": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5",
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit - The New York Times"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5",
+      "title": "Divisions over Ukraine overshadow Trump's G20 summit - BBC"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not - BBC"
+    },
+    {
+      "outlet": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlpCbG5JMlVBTDlpLXRMd19WNXh2enRLUXZNUEZFQjN5ZHdONG5JanlRRzRUM094QlhHNEMyX1VRR25kUzQtT3drbUdkeXFXeGJSd1ZTbHVzSjhhWTlKUzRnc2NLSnRXQk9XRjNqMmU0UzU0anJQOS00RTA1ZmRqTTZOUTUzVExWRXBUUC1kSdIBlAFBVV95cUxQOU1EZHJlNGpDVEpqRkRpc25xQ0p5UmFKd0g3YlFKckJzdloycWxGME1vbE9laERoUU5wZEZGaFhZYlNFUHNCNmNvdVBnZHBTT2FWTXc2QXo2ODU4aUpSOVY1WThMY2YxUlcxeTNNMVNmZHVLYU9fSnlVSUNERU1wQ3hWdjlQNVpCZnN1OWlWQ3JFaWtJ?oc=5",
+      "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky - The Hill"
+    },
+    {
+      "outlet": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNN3J2bjB6cFNydzJQajBKYTh5Qk5lSjg0SUMtV1p5OTZ2empYRlBmcGx6TldiN1RMUTlFdTRkMmFldkFuT09TY2NIV1lCQmpVMFdnUTQ2VGo0UHpDTlhwbUswWGRYeXJtQXBLS3ZVblVCYXpWZFdKWExlVkdpTTl5MjRPa1B5Z0ctMDFwSXFaYjAyTFdMV1Q4LTdBcjM0SDVCNXFqakZWRWowdERBOTFtQkJBMWhKQzN5aS14S3JCQ2hYbDVvMnQzcnJWSHdSVDh2N0JoclJlWmpzRjBYSUJMWXpJRWxPUnJvQll2a08yZG0wZGR3OERTa1h6emFfSXkxWkU1Y0dGTTXSAY4CQVVfeXFMT1NyUFVWbnVxUUNmZTFianFLa2xNQTU1ZXNPMmlhVW1iTjB4OGYwTzNoNDFaV2NwT3RScGxkWVFmVHM4eXQ0RzZOTElPcE1BdTJYMTY1bk5iQkx1dGx1NkdQanUzZ0VwaktQV25Gb2YwNGNNc0dpbDdvSVB2WV9rT0RYeGxrVk5VWkI2bnFnbV9SMndVdEpzczlPQ1J2S1E1QWhrQnEyRFd0dWRET1EzeHVMSGdpWDhmWVRWM1RQM1JVNUhPdWlpRkE2TFB3cVYta1lVdmZ0Z0dNOEhIUTQ2VGhpVnZVbEVES1g2UEtFQ0dSZk1iU091S0RCaU02SDNOSVBuN05QWExreFVZanZ3?oc=5",
+      "title": "G20 summit exposes global divisions on AI, trade and Ukraine as Trump hosts leaders in Florida - The Economic Times"
+    }
+  ]
+}
