@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-16T10:00:02.634784+00:00",
+  "last_updated": "2026-12-17T02:54:50.075894+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2133344518288372134",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-16T23:32:23.879144+00:00",
+      "created_at": "2026-12-16T23:32:23+00:00",
+      "topic": "Howard Lutnick will testify Thursday. He's already started answering questions - CNBC",
+      "dossier_id": "2026-12-16-howard-lutnick-will-testify-91178b4cc5",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 11
+    },
+    {
+      "x_tweet_id": "2133320315254223134",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-16T21:56:13.290368+00:00",
+      "created_at": "2026-12-16T21:56:12+00:00",
+      "topic": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment - Axios",
+      "dossier_id": "2026-12-16-scotus-takes-up-trump-ecadc816eb",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 5
+    },
+    {
+      "x_tweet_id": "2133152766180602249",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-16T10:50:26.516599+00:00",
+      "created_at": "2026-12-16T10:50:26+00:00",
+      "topic": "Divisions over Ukraine overshadow Trump's G20 summit - BBC",
+      "dossier_id": "2026-12-16-divisions-over-ukraine-overshadow-52ceb8c980",
+      "likes": 1,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 11
+    },
     {
       "x_tweet_id": "2133112433556242510",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 50
+      "impressions": 62
     },
     {
       "x_tweet_id": "2133091819059830956",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 18
     },
     {
       "x_tweet_id": "2132829491705606541",
@@ -448,12 +487,12 @@
   ],
   "averages": {
     "REPORT": {
-      "count": 27,
-      "likes": 0.15,
+      "count": 30,
+      "likes": 0.2,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 25.19
+      "impressions": 24.1
     },
     "BULLETIN": {
       "count": 7,
@@ -464,12 +503,12 @@
       "impressions": 8.29
     },
     "ALL": {
-      "count": 34,
-      "likes": 0.15,
+      "count": 37,
+      "likes": 0.19,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.71
+      "impressions": 21.11
     }
   }
 }
