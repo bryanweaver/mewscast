@@ -1,0 +1,78 @@
+{
+  "story_id": "2026-12-18-defiant-lutnick-deflects-blame-9bfe6a0542",
+  "headline_seed": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
+  "brief": {
+    "story_id": "2026-12-18-defiant-lutnick-deflects-blame-9bfe6a0542",
+    "consensus_facts": [
+      "All seven outlets' headlines reference Commerce Secretary Howard Lutnick testifying before the Senate over Nvidia chips allegedly reaching China; however, only one article (ABC News) has retrievable full body text, so body-level details below are single-source and not wire consensus.",
+      "Multiple outlet headlines (The New York Times, Politico, NPR, ABC News, CBS News) characterize the hearing as combative/fiery and frame Lutnick as defending his approach or deflecting blame \u2014 a headline-level characterization shared across outlets."
+    ],
+    "disagreements": [
+      {
+        "topic": "Framing of Lutnick's performance",
+        "positions": {
+          "Politico": "Headline asserts Lutnick's 'blame game backfires' \u2014 frames his deflection as a failure.",
+          "NPR": "Headline frames it more neutrally as Lutnick 'defends his approach' in a combative hearing.",
+          "ABC News": "Frames it as a 'grilling' with Lutnick 'repeatedly passing the blame,' but reports his claims without declaring they backfired."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "The New York Times": "Headline-only in dossier ('Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China'). Frames the event as a live civic moment \u2014 neutral, event-driven, no judgment of Lutnick's performance. No body text retrievable.",
+      "Politico": "Headline-only ('Lutnick's Nvidia blame game backfires in Senate'). Most editorially loaded of the headlines \u2014 asserts a negative outcome ('backfires') and characterizes his strategy as a 'blame game.' No body text retrievable.",
+      "NPR": "Headline-only ('In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia'). Balances conflict ('combative') with a more neutral verb ('defends'). No body text retrievable.",
+      "ABC News": "Only outlet with full body text. Reports Lutnick 'continued to place much of the blame for the scandal on others in the Trump administration,' naming Treasury Secretary Scott Bessent and USTR Jamieson Greer as having 'traded away' an export rule in a rare-earths deal with China. ABC reports Lutnick claimed alleged Chinese spy Alice Huang and associate Kang Wei would be indicted 'very, very soon,' and that Attorney General Todd Blanche distanced himself, saying he did not authorize the disclosure. ABC reports Lutnick said he wasn't involved in BIS investigations ('asking the governor what the detective in Brooklyn is investigating'), that Megaspeed was added to the Entity List Nov. 23, that Chairman Tim Scott will call Bessent and Greer to testify, and that Lutnick was open to Jensen Huang being investigated when pressed by Sen. Jim Banks. Lead framing: 'Passing the buck.' Reported by Nicholas Kerr, Mariam Khan, Sarah Kolinovsky, and Molly Nagle. Article body also contains unrelated site-navigation and breaking-news chrome (e.g., Elizabeth Holmes, Maduro).",
+      "CBS News": "Three separate CBS entries ('Highlights,' 'Takeaways,' 'What to know') all returned only site navigation boilerplate and no substantive article text. Headlines frame the hearing as a 'fiery Senate hearing over Nvidia chip scandal.' No usable body content retrievable."
+    },
+    "primary_source_alignment": [
+      "No primary sources (hearing transcript, committee statements, DOJ filings) were located for this story. The ABC News body text paraphrases and quotes testimony but the underlying hearing record was not provided, so claims such as Lutnick's 'very, very soon' indictment prediction and Blanche's rebuttal cannot be verified against a primary document within this dossier."
+    ],
+    "missing_context": [
+      "Only one of seven dossier articles (ABC News) has retrievable full body text; the three CBS News entries returned only site boilerplate, and NYT, Politico, and NPR were headline-only. The specific claims attributed to the hearing are therefore single-source (ABC News), not corroborated wire consensus \u2014 an editorial disclosure, not a pipeline complaint.",
+      "No primary source \u2014 hearing transcript, Senate Banking Committee statement, or DOJ record \u2014 was available to verify the testimony quotes or the indictment claims.",
+      "The ABC News body contains apparent unrelated breaking-news chrome and navigation text (Elizabeth Holmes, Maduro, life-expectancy items) scraped from the page; this is site clutter, not part of the Lutnick story.",
+      "No outlet body text in the dossier provides Lutnick's full defense in his own extended framing, the response from Bessent or Greer to being named, or independent confirmation that Alice Huang's indictment is actually pending beyond Lutnick's and Blanche's conflicting characterizations.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "Only one outlet (ABC News) provided substantive body text, making this a single-source, time-sensitive story rather than corroborated multi-outlet consensus; a same-day hedged BULLETIN is appropriate until additional full-text reporting or the hearing transcript can corroborate the testimony claims.",
+    "confidence": 0.35
+  },
+  "articles": [
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
+      "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China - The New York Times"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2VDMmdmd09mSHd3MDVwNkd3eWpiNEp1U0Y5cEhJNHg1SlU3cEQ3Q2hRaGtxRUdVTlllbFZnSEZfck04ZEpvZmduYmtBWGw5OFExQjFkZlFtclVSa2oyV25OWUlXcnFsSV9pQ3pmTkNsY1NMVVU2czhMRFRzN3FmTl9Bd3dkTzM0ODdubHRyQm1xckw4VWZnT0tMYUY2Y0FzX20zb0ZaN3BSZDR4RzJvTQ?oc=5",
+      "title": "Lutnick\u2019s Nvidia blame game backfires in Senate - Politico"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWoxaFU3RjM0dUxnM1ZZVUNuYkdYQk4teHlmeXN4cUpLRzl0RUNmSkhucU5ZbWRhRFd2WDNNWEZFLS1iVlVmUUEtakIzZmdzbnNXdjZIR09VYkRqdHc2R0hpSDF2TlpZMngtQ05WRDBPYnFkMTBYV2Q0bTFkSlRBN0hGWDJoNVhaOVBDT0Z3?oc=5",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia - NPR"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1hzUUloQXVRbFVJQWdLMmdVUHktQmxIVzVOUHBVaU96M29vQ2U4NDhSbC1mREJqWU1QNkJaUkFOWDVFcDhBVDNKdXFyZk9ZR0xQbVAtQ3V2QXFOTW0yYjE5WnhtNHVHU3FkVGRFYXFPR292QnFmOThLbGR3aGxReW0wNHp5MU8xeDJjYVVtalF0N3VlZDlCbGZkTDlqb1pxMWNCb1pfeW_SAa4BQVVfeXFMTTNwaTVLRGJmQzZVUVB2X3pOOXlBeFFRTGtpY3AyQ3ZPd1R3S1JpQWxsRkU2ekp0ZFFQWVVhR3BHZUdEbzNVT3NsX2F6Y0dmTUl0VEVGOHI4dzB6TGI5amhJSjdyMVAxUFNHaW1EMDRHWVFCMFptUVpCbkg2Mm00SHdveUlOUnBvT3kxWGpRSm54WW8tOUFkM0JUai1VbUxZZlQ0dVA3YnVVYngxaTVn?oc=5",
+      "title": "Key takeaways from Howard Lutnick's Senate grilling over Nvidia chip scandal - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTElTY0NYS2ppUy15SG85aEl0Q285bzY3cFZxdGQ4bHRSaVk2WF9HRjdDRFpVQlZtMUtHM1pfZ2pHN1RBQTBCVnZmOXNXQTFFQjY1SGo4aG16d0RjTmh1aTM1cUNuLXZTd183d0VNU1ZwSjdtdTBxbk9vUkRZbThpWDNjOC01YVM2MjRsMjA5OXhWeW5kVlM1UHNoWnZjY1BQS0lXdHdHQlJmd2tJalluc0FLckRQTUk?oc=5",
+      "title": "Highlights from Howard Lutnick's Senate testimony over Nvidia chip scandal - CBS News"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFRkWTRFOE5GNzlEaTVhTmRMZGJpUUZsY3UyZnF3dkd2LW5EcE93dEFpZmdFZUxjMERKay1sa05mMGh6bnpfcUx1VU1qWlJ5NGZ6bThsMTJGUVBqU0xpX2p2aHQwTlFhRXFIWmc4aXZYLTlqSzduUjI1Rm9mV2hMMVpWelZJRVZ2cWk2TjlyelR6NWJkXzhjRGVPMDRBa3JXX09KdFJlYmh1ZFZ4?oc=5",
+      "title": "Takeaways from Howard Lutnick's Senate testimony over the Nvidia chip schedule - CBS News"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTdpNmtzckZVTVlLdmlFb3Foci1lY0FhRXNPVVJlS1Ztb0dTU3VMdUp3ZlVucl9Xd2tieEM3ZURrN1Rjc0wxcm55NVBxSFBMelJZMkJzMVl2b3oyYXZuY1ZSTUZnSmlkelFwTFdqTG9oT3BLNHY5VnZiVndiVTRmeUwySDAyYkhtWnNJcWgxSzh0UHNodmlqVlZNVThNOTdwbmlxLXg4R3E3cnZRQXRGU3JxdkYwampT?oc=5",
+      "title": "What to know after Lutnick's testimony in fiery Senate hearing over Nvidia chip scandal - CBS News"
+    }
+  ]
+}
