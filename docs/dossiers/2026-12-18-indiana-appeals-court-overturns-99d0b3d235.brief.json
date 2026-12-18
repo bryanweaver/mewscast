@@ -1,0 +1,82 @@
+{
+  "story_id": "2026-12-18-indiana-appeals-court-overturns-99d0b3d235",
+  "headline_seed": "Indiana appeals court overturns 130-year sentence of man in teen murder case - The Guardian",
+  "brief": {
+    "story_id": "2026-12-18-indiana-appeals-court-overturns-99d0b3d235",
+    "consensus_facts": [
+      "An Indiana appeals court on Friday, Dec. 18, 2026, overturned Richard Allen's murder conviction and ordered a new trial.",
+      "Allen had been sentenced to 130 years in prison for killing two teenage girls in Delphi, Indiana.",
+      "The victims were Abigail Williams, 13, and Liberty German, 14, known as Abby and Libby, killed in 2017.",
+      "Allen was convicted in 2024.",
+      "The ruling was a 2-1 decision from a three-judge panel.",
+      "The court found that Allen's confessions were improperly admitted because he was suffering from psychosis.",
+      "The court found that vital defense evidence was excluded at trial.",
+      "Judges Elaine Brown and Nancy Vaidik formed the majority.",
+      "Allen's confessions included a jail phone recording to his wife and statements to a prison psychologist.",
+      "Allen's lawyers, including attorney Mark Leeman, argued police used confessions obtained during psychosis and withheld exculpatory evidence.",
+      "Prosecutors argued the confessions were admissible because Allen also gave incriminating statements before and after his mental problems, and that any trial errors were harmless.",
+      "The case went unsolved for more than five years before Allen, who worked at a local CVS pharmacy, was arrested in October 2022.",
+      "The girls' throats were cut and their bodies were found down a hill near a hiking trail; prosecutors said Allen forced them off the trail armed with a gun."
+    ],
+    "disagreements": [
+      {
+        "topic": "Length of the appeals court opinion",
+        "positions": {
+          "news.google.com (The Guardian)": "Describes the ruling as a '130-page opinion.'",
+          "Los Angeles Times": "References Judge Altice's dissent calling the majority's opinion 'ninety-nine-page,' implying a different page count for the majority portion."
+        }
+      },
+      {
+        "topic": "The dissent",
+        "positions": {
+          "news.google.com (The Guardian)": "Does not mention or name a dissenting judge.",
+          "Los Angeles Times": "Reports Judge Robert Altice dissented, saying the majority overreached by reweighing evidence and stepping into the trial court's shoes."
+        }
+      },
+      {
+        "topic": "Details of Allen's psychological decline",
+        "positions": {
+          "news.google.com (The Guardian)": "Notes Allen had a long history of mental illness per a sentencing memorandum, but does not detail the solitary-confinement decline.",
+          "Los Angeles Times": "Reports Allen was held in solitary confinement, began drinking toilet water and playing with his own waste, and convinced himself he killed the girls."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "NBC News": "Headline-only entry; no retrievable body text beyond a single summary sentence. NBC frames it plainly as an appeals court overturning the conviction and ordering a new trial for Richard Allen in the Delphi teen murders. No framing analysis possible beyond the neutral headline.",
+      "news.google.com (The Guardian)": "Leads on the overturning of the 130-year sentence and the finding of an unfair trial. Emphasizes the dramatic jail-phone 'confession' ('I did it, I killed Abby') and the wife's disbelief, as well as the ritual-sacrifice defense claim and Judge Gull's sentencing remarks ('right up there with the most hideous crimes'). Highlights the misfiled 'lead sheet' that brought Allen to investigators' attention. Omits the dissent entirely and does not name the dissenting judge, presenting a cleaner majority-focused narrative.",
+      "Los Angeles Times": "Most detailed of the full-text articles (an AP byline by Jeffrey Collins). Leads on the confessions being improperly admitted due to psychosis from months of isolation. Uniquely surfaces the dissent of Judge Robert Altice and his 'reweighing of the evidence' critique, giving the ruling procedural contestation. Emphasizes the weakness of the physical case against Allen (no fingerprint, DNA, or forensic evidence; no explicit identification) and the vivid details of his psychological collapse in solitary. Includes forensic specifics such as the cycled unspent bullet and the pagan-ritual expert testimony that was barred."
+    },
+    "primary_source_alignment": [
+      "No primary source (the appeals court opinion or dissent) was located for this story. The 2-1 ruling, the majority authorship by Judges Brown and Vaidik, and quoted passages are reported secondhand via the Guardian and the LA Times/AP and could not be verified against the underlying document.",
+      "The two full-text outlets give conflicting figures for the opinion's length (130 pages per the Guardian vs. a 99-page majority referenced in the LA Times via the dissent), which the actual opinion would resolve."
+    ],
+    "missing_context": [
+      "No outlet reports whether the Indiana Attorney General's Office will appeal the ruling; the LA Times notes it did not immediately comment.",
+      "The full-text coverage relies heavily on a single wire source \u2014 the LA Times article carries an AP byline (Jeffrey Collins) and the Guardian article credits AP contributions \u2014 so these are not fully independent reports despite being separate outlets.",
+      "No outlet details the current custody status of Allen or whether he will be released, held, or retried pending the new trial.",
+      "The complete grounds the appeals court cited for excluding defense evidence are only partially summarized; the full legal reasoning is not provided.",
+      "The NBC News article was headline-only with a single summary sentence, limiting independent corroboration of the detailed facts drawn from the Guardian and LA Times.",
+      "No primary court document was available to verify quoted passages from the majority opinion or the dissent."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Two outlets with substantial body text (the Guardian and the LA Times) corroborate the core facts with no major framing conflict \u2014 the main divergence is the LA Times surfacing the dissent and additional detail rather than any contradiction. This is a straightforward wire-corroborated event, best filed as a REPORT.",
+    "confidence": 0.7
+  },
+  "articles": [
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDVNWHVpbFJSQjBTUFV2elRlWEh2RGlnN2lubU9rb1lqRGl6R0d3TXdaRmx4UHJSdGw5UnhRazJncy1sVV96Y0h0WlhWWUhkOGdMSkExMmkzZGJwc0E4OTF2Z2wxdkFQZEt1RngzQTVtUjNUcV9JYmpyY2xoSmdKWnNGNWVBTmM5R2xqeGkwUkh1UUVWUkZ2OGFXelgyVHVRbklTeS1Fd2JzWW85Q1JaMnR3?oc=5",
+      "title": "Indiana appeals court overturns conviction in Delphi teen murders - NBC News"
+    },
+    {
+      "outlet": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOam0tR192VGJFODdYRDBMUWJMdldmSzhwOHR6cHRQeUVDNmVxSE0xU2hma3k0RkIyU0NQNmpsS3JYejV6cVFhMFBlNjRSZk5BVDlYcV9wTnhFTHdoTmNZblM3RG12eWU1NldMWnRXRlRWc1drTU15Qk5VZXBWX00wMWpkczhSVm5tMERmUlZlbmJ3OExXeUxzUTl2NXg?oc=5",
+      "title": ""
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWwtVEYxV0IwXzBGakx5UzBxVjF6a2YxdFpLUlo5OEJEYmhjODVNNEN5TTIyM0dxSGsyR1E4QVNteHg0aVo5TXNETUpIT2d1T0s4SVRtVTFGY0lVNG9ZekJLYktfbGMxQVl3WG13YTY1UXVjWkhWR2JLTU84cFAxZko5SjFuMzE3akZIV0NTbHNXS3F6UjVKRlh2X3FpNlpYVWFnbERwZ1dSbnIyMHhBMFd5aEt2djU0VUdHeEZfSWZpZUNjMjBYdlk3d2tsc0k?oc=5",
+      "title": "Indiana appeals court overturns Richard Allen\u2019s 130-year sentence in teen murders - Los Angeles Times"
+    }
+  ]
+}
