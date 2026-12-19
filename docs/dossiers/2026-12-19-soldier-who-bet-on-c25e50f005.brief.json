@@ -1,0 +1,110 @@
+{
+  "story_id": "2026-12-19-soldier-who-bet-on-c25e50f005",
+  "headline_seed": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges - The New York Times",
+  "brief": {
+    "story_id": "2026-12-19-soldier-who-bet-on-c25e50f005",
+    "consensus_facts": [
+      "A U.S. Army Special Forces soldier named Gannon Ken Van Dyke, 38, was convicted of wire fraud by a Manhattan federal court jury on Friday.",
+      "Van Dyke was acquitted on four other charges, including unlawful use of confidential government information for personal gain.",
+      "The case involved bets Van Dyke placed on the prediction market Polymarket related to the removal/capture of Venezuelan leader Nicol\u00e1s Maduro.",
+      "Van Dyke profited more than $400,000 from the bets, according to prosecutors.",
+      "Van Dyke pleaded not guilty and argued he believed the bets were legal and based on publicly available media reports rather than classified information.",
+      "Van Dyke has served in the U.S. Army since 2008 and was involved in the January 3 operation that captured Maduro.",
+      "Criminal charges were first brought against Van Dyke in April.",
+      "Defense attorney Zach Intrater argued Van Dyke could not have known his bets were prohibited because the military only implemented restrictions on prediction market use after he placed the wagers.",
+      "Prosecutors stated the verdict shows government employees who misuse sensitive or classified information for personal gain will be held criminally accountable."
+    ],
+    "disagreements": [
+      {
+        "topic": "Profit amount from the bets",
+        "positions": {
+          "BBC News": "More than $400,000 (\u00a3304,000)",
+          "CNBC": "More than $400,000",
+          "ABC News": "US$400,000, described in the headline and body as $560,000 (Australian dollars)"
+        }
+      },
+      {
+        "topic": "Number and size of bets / where they were placed",
+        "positions": {
+          "BBC News": "Purchased tens of thousands of dollars' worth of 'yes' shares between Dec 27, 2025 and Jan 2, 2026; created Polymarket account Dec 26, 2025",
+          "ABC News": "Admitted to placing more than $30,000 in 13 bets while aboard the aircraft carrier preparing for the mission",
+          "CNBC": "Does not specify number of bets or exact amounts wagered"
+        }
+      },
+      {
+        "topic": "Significance of the case as a legal first",
+        "positions": {
+          "CNBC": "Describes it as the conclusion of the first prosecuted insider trading case on a prediction market platform, noting a pending related case against Google employee Michele Spagnuolo",
+          "ABC News": "Describes it as among the highest-profile incidents of alleged insider trading on prediction markets",
+          "BBC News": "Does not frame it as a legal first"
+        }
+      },
+      {
+        "topic": "Defense attorney identification",
+        "positions": {
+          "BBC News": "Attributes statements to both Mark Geragos (representing Van Dyke) and Zach Intrater (closing arguments)",
+          "ABC News": "Attributes closing arguments to Zach Intrater; does not mention Geragos",
+          "CNBC": "States attorneys for Van Dyke declined to comment"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg": "Headline-only in the dossier; body text is a bot-check/paywall page with no reportable content. Headline frames the story straightforwardly as 'Soldier Found Guilty of Wire Fraud in Maduro Betting Case.'",
+      "NBC News": "Three separate headline-only entries, all variations on 'Soldier who bet on Maduro... found guilty of wire fraud, acquitted of other charges.' No retrievable body text. Framing emphasizes the split verdict (guilty on one, acquitted on others) consistent with the broader coverage.",
+      "BBC News": "Full body text. Leads on the conviction and the $400,000 figure, giving substantial space to both prosecution and defense. Quotes defense lawyer Mark Geragos prominently ('enormously gratified'), relays jurors' sympathetic comment that Van Dyke 'just made a mistake,' and details the defense timeline argument about the February 2026 Polymarket policy. Balanced between the government's 'classified war plans' framing and the defense's 'follows orders' portrayal.",
+      "CNBC": "Full body text with a business/markets lens. Frames the story primarily as an insider trading case and emphasizes its status as 'the first prosecuted insider trading case on a prediction market platform.' Leads with KEY POINTS bullets, quotes the Deputy U.S. Attorney on market integrity, and uniquely surfaces the pending related case against Google employee Michele Spagnuolo (trial slated June 2027). Notes Van Dyke's attorneys declined to comment.",
+      "ABC News (Australian Broadcasting Corporation)": "Full body text, the most detailed. Leads with the larger-sounding $560,000 (AUD) figure. Provides the richest human-interest framing: Van Dyke placing bets 'aboard the aircraft carrier,' testifying he viewed the wagers as 'bets on his own life,' and his panic when media cited his account ('like a punch in the face'). Includes unique details: 13 bets totaling $30,000+, Polymarket flagging the activity to the government, a superior officer testifying under pseudonym 'Ethan Green,' and the defense's 9/11-inspired hero narrative. Also contextualizes Maduro's own pending drug trafficking and torture charges."
+    },
+    "primary_source_alignment": [
+      "No primary sources (court filings, verdict sheet, DOJ press release, or trial transcript) were located for this story. All claims rest on secondary reporting, so direct document-level verification of the verdict, charge list, and dollar figures is not possible from this dossier."
+    ],
+    "missing_context": [
+      "No outlet reports a sentencing date or the actual sentence; BBC notes wire fraud carries up to 20 years but none indicate what Van Dyke will receive.",
+      "No primary source (verdict sheet or DOJ release) was available to independently confirm the exact charges, the acquittal counts, or the profit figure.",
+      "Outlets differ on key quantitative details (total wagered, number of bets, when and where bets were placed) and none reconcile these discrepancies.",
+      "Of the seven dossier entries, only three (BBC, CNBC, ABC) contain retrievable body text; the Bloomberg entry is a bot-check page and the three NBC entries are headline-only, so NBC and Bloomberg contribute labels but no reportable detail.",
+      "No outlet explains the legal mechanism by which the jury could convict on wire fraud while acquitting on the four charges tied to misuse of classified information \u2014 a tension a reader would want clarified.",
+      "No outlet provides Van Dyke's or his defense's reaction specifically to the wire fraud conviction (as opposed to the acquittals), nor whether an appeal is planned."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets (BBC, CNBC, ABC) reported the same split verdict with materially different emphasis \u2014 business/legal-first framing vs. human-interest hero narrative \u2014 and quantitative details diverge across sources, making this a coverage-comparison story rather than a straight REPORT, especially given no primary source was available to arbitrate.",
+    "confidence": 0.68
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFk0dWJkZENVakM4OVp4VEtUZlRiUlcyYlVMWlR1Q2oxVnVpcWFKRkVnQW1mWm1kVFRXSzdfRWdqVk9MdkJvOHdLaWVZSURTS2JQUVcyMk9uLXFzRk1VdEVWVGFybGFTTFEwZTg5YnpGelIweC01LVlpVVFGeDlBMTEtaUc4elFmekRtMnVJcEJySXhTYm8tTHpBaHBZWnZxQnh2WTFPcXlqdVo3?oc=5",
+      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case - Bloomberg"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE5vRWNtRTFXOFA1T3EyeEpnVFptb2dPVVFhS09tVmdocW1vYUo5QmhtejdiR1BIdUZtNWt6RElrTVMxUVhhUVNZVzJEWjJKLXJuU0pRMWxRcUxlRTdab1VtUnh0cUdrcFlKTmZLOVNuNEMtbTVyQjUwUlJuNlRqLXBMOWdmVkgtdVRSWWdSVHI2YzlPTzM1LXpVTVVibWdScUh4TmFNYXBlTXJ1dGRLSzYxLXFZbXBO?oc=5",
+      "title": "Soldier who bet on Maduro\u2019s capture is found guilty of wire fraud, acquitted of other charges - NBC News"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1FIdlB6U2dmTDZPdXdWUnNMbXJ2SjlmcUk5MDNaYXZkUk56SGFJaXF6NTFqc1JmRjlzWTZQbHFveXFnYXl6aEcwaFJXcTZNcHdFYV9EalhzU1k?oc=5",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster - BBC"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYW5pOEZWQ0NzMHlDNlc1NXNmaXFiS1oxWS1OcnhnVjQxWlRXU1drbHZLeWk1Y2o4YkRhXzE3aXU2WE1XN2J0VWhiZXphdTg3bVJzYVlFM3RmY3RZQUtGU0NIWF93XzZvaWJqejNuQWdrcldoVlg1bGZTSjBmQmRsYlp3V2c2Ty1nQWNKLVdtbVZTMVVseExFLUF30gGfAUFVX3lxTE5sbUVVanhCcm1VR0VKSkE4X056YVN2RGZlN0ZuWGRZNHM0MlJPVkd5azF4SU8zR2RCZHp6ZGlkLWdUOHo4a3JnR2I5aU5EV01pZVd4S0haNmlUMG5GN1hXbm1xQS1pYnJzME9Kc0Nzd2owd0FvbGJFZ0hYVG1MRGtETXFSTzY5NlJKWWxPSEdrZFUzdFNWN2ZMQnByd2twcw?oc=5",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid - CNBC"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZzc3ZDhpblFRNkVMTmlaVUVFZ1ZORG9OYWowM2NJUWllVFBHRGMyNy1BZGlGNkh1RUNfam84cU1tTFBuX0NEczFHeHVvcjlMYmdtcDI2UmRrZ2JlMXllajQ5QmJxSUxZd0dhbmJjbGRmLWlybXRKUXhSVzdKbmhRd0IweExmejBjTUNXU0pwd0pxVUExUUlKdFVtTFUzYTFSR091R1FKSU51ZjFKU180aXJCR0Ntam1IOUszTFRnNG9RNEpWWnZqOElIcWdlSXM?oc=5",
+      "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges - NBC News"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWd1c01aeHFUM0JwR1RKNTg5VU9LRDh3czZNQmJxOFBja3lNSmVLOTl1VEZ2ZEFMcGI0YzY0dkZzQklnRzRXeW1WdlpwWnpSLXcxWFhrelk4Y3lLSDRCQUV0YjloLTFadnloRmhLR3lndFpvckpWcjNNSkxzLVJTRW0xdFlFTmU5dHFGR09QMlU5T1NiWExBdXJqUktmdnVxbmJSSWkzaHcybjg?oc=5",
+      "title": "Soldier who bet on Maduro raid found guilty of wire fraud - NBC News"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1BaTlVEV25XM19IRy05YkpFckFJZENhNlRVZW4yZkdmczRXaC1VZG1RYlBocnJxSkhIZjJuTHZCamgzTVFPc3VBalI1LVJ1R09ZLWJfVUg5UlZ2RXFjN2l0Z3Vnbk5xemNHamdUUV9pQkpIZjBSM2JHdjhvdXdVUXZBa0RLeV9NTWZuRVZNUHVwaUFzZi13TDMxN1JJNWd4RTNBY25WaVA?oc=5",
+      "title": "US soldier who won bet on Nicol\u00e1s Maduro removal found guilty of wire fraud - ABC News & Headlines \u2013 Australian Broadcasting Corporation"
+    }
+  ]
+}
