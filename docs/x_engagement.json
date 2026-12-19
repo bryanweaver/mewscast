@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-18T01:50:28.199538+00:00",
+  "last_updated": "2026-12-19T01:45:48.188095+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2134035502818824442",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-18T21:18:07.463839+00:00",
+      "created_at": "2026-12-18T21:18:06+00:00",
+      "topic": "Indiana appeals court overturns 130-year sentence of man in teen murder case - The Guardian",
+      "dossier_id": "2026-12-18-indiana-appeals-court-overturns-99d0b3d235",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 1
+    },
+    {
+      "x_tweet_id": "2133991018999803942",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-18T18:21:21.673205+00:00",
+      "created_at": "2026-12-18T18:21:21+00:00",
+      "topic": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
+      "dossier_id": "2026-12-18-congress-passes-long-awaited-3f84e0ee4e",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 2
+    },
+    {
+      "x_tweet_id": "2133768697319956765",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-18T03:37:55.976951+00:00",
+      "created_at": "2026-12-18T03:37:55+00:00",
+      "topic": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
+      "dossier_id": "2026-12-18-defiant-lutnick-deflects-blame-9bfe6a0542",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 10
+    },
     {
       "x_tweet_id": "2133675418460823635",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 15
     },
     {
       "x_tweet_id": "2133632790688092573",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 96
+      "impressions": 98
     },
     {
       "x_tweet_id": "2133416532189278320",
@@ -40,7 +79,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 38
+      "impressions": 49
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -79,7 +118,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 12
+      "impressions": 13
     },
     {
       "x_tweet_id": "2133112433556242510",
@@ -92,7 +131,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 62
+      "impressions": 64
     },
     {
       "x_tweet_id": "2133091819059830956",
@@ -196,7 +235,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 8
+      "impressions": 9
     },
     {
       "x_tweet_id": "2131983332741132505",
@@ -444,63 +483,24 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 15
-    },
-    {
-      "x_tweet_id": "2129003509479858491",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-05T00:02:46.647449+00:00",
-      "created_at": "2026-12-05T00:02:46+00:00",
-      "topic": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions - The New York Times",
-      "dossier_id": "2026-12-04-small-plane-drops-leaflets-3b56514740",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 52
-    },
-    {
-      "x_tweet_id": "2128966931902325032",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-04T21:37:26.055328+00:00",
-      "created_at": "2026-12-04T21:37:25+00:00",
-      "topic": "John Bolton sentenced to 6 months in prison over sharing classified materials - NPR",
-      "dossier_id": "2026-12-04-john-bolton-sentenced-to-d682ea2a66",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 11
-    },
-    {
-      "x_tweet_id": "2128829216481267881",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-04T12:30:12.044644+00:00",
-      "created_at": "2026-12-04T12:30:11+00:00",
-      "topic": "Five staff at Russian nuclear arms research facility killed in unspecified incident - Reuters",
-      "dossier_id": "2026-12-04-five-staff-at-russian-e125944aca",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 40
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 31,
+      "count": 30,
       "likes": 0.23,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 27.13
+      "impressions": 25.3
     },
     "BULLETIN": {
-      "count": 6,
+      "count": 7,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 4.67
+      "impressions": 5.43
     },
     "ALL": {
       "count": 37,
@@ -508,7 +508,7 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 23.49
+      "impressions": 21.54
     }
   }
 }
