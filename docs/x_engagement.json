@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-19T01:45:48.188095+00:00",
+  "last_updated": "2026-12-20T01:30:09.832893+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2134129918480884207",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-19T03:33:17.915939+00:00",
+      "created_at": "2026-12-19T03:33:17+00:00",
+      "topic": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges - The New York Times",
+      "dossier_id": "2026-12-19-soldier-who-bet-on-c25e50f005",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 14
+    },
     {
       "x_tweet_id": "2134035502818824442",
       "post_type": "REPORT",
@@ -14,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 1
+      "impressions": 3
     },
     {
       "x_tweet_id": "2133991018999803942",
@@ -79,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 49
+      "impressions": 53
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -235,7 +248,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 9
+      "impressions": 10
     },
     {
       "x_tweet_id": "2131983332741132505",
@@ -444,55 +457,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 5
-    },
-    {
-      "x_tweet_id": "2129356535407202699",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-05T23:25:34.550074+00:00",
-      "created_at": "2026-12-05T23:25:34+00:00",
-      "topic": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary - NBC News",
-      "dossier_id": "2026-12-05-trump-says-u-n-0905214849",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 16
-    },
-    {
-      "x_tweet_id": "2129327085743149519",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-05T21:28:33.313720+00:00",
-      "created_at": "2026-12-05T21:28:32+00:00",
-      "topic": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR",
-      "dossier_id": "2026-12-05-i-am-certainly-not-7e44aa0d4b",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 18
-    },
-    {
-      "x_tweet_id": "2129088737720017037",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-05T05:41:26.804520+00:00",
-      "created_at": "2026-12-05T05:41:26+00:00",
-      "topic": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-      "dossier_id": "2026-12-05-us-f-16-fighter-cad74f3e08",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 15
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 30,
-      "likes": 0.23,
+      "count": 28,
+      "likes": 0.25,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 25.3
+      "impressions": 26.11
     },
     "BULLETIN": {
       "count": 7,
@@ -503,12 +477,12 @@
       "impressions": 5.43
     },
     "ALL": {
-      "count": 37,
-      "likes": 0.19,
+      "count": 35,
+      "likes": 0.2,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.54
+      "impressions": 21.97
     }
   }
 }
