@@ -1,0 +1,105 @@
+{
+  "story_id": "2026-12-19-vance-fights-through-jeers-4a61a7041b",
+  "headline_seed": "Vance fights through jeers and boos to give populist speech at Turning Point convention - The Guardian",
+  "brief": {
+    "story_id": "2026-12-19-vance-fights-through-jeers-4a61a7041b",
+    "consensus_facts": [
+      "Vice President JD Vance was booed, heckled and repeatedly interrupted during a speech at Turning Point USA's AmericaFest 2026 in Phoenix, Arizona, on Saturday, December 19, 2026.",
+      "Vance challenged the hecklers from the stage, calling them 'ankle biters' and saying, 'Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your ass on up here and speak for yourself?'",
+      "Much of the heckling was coordinated by far-right streamer Nick Fuentes, who called on his supporters to disrupt the speech; Fuentes himself did not attend.",
+      "Fuentes' supporters are known as 'groypers,' a fringe group that espouses white nationalist and antisemitic views.",
+      "The hecklers were escorted out of the venue by security.",
+      "AmericaFest is Turning Point USA's annual conference; the group was founded by Charlie Kirk, a close Vance ally who was killed/assassinated in 2025, and Kirk's widow Erika Kirk previously endorsed a potential Vance presidential bid.",
+      "The speech comes amid deep divisions in the Republican Party following last month's midterm losses, including splits over the Trump administration's war in Iran, its handling of the Epstein files, and other issues.",
+      "Vance is widely considered a top contender for the 2028 Republican presidential nomination, alongside Secretary of State Marco Rubio, though he has not confirmed a run."
+    ],
+    "disagreements": [
+      {
+        "topic": "What the hecklers chanted",
+        "positions": {
+          "CNN (Article 2)": "Describes 'coordinated boos' and counter 'USA' chants from supporters; protesters chanting opposition to the Iran war.",
+          "BBC News": "Says protesters 'chanted their opposition to the war in Iran.'",
+          "Politico": "Reports chants of 'Never Vance' and 'McEntee' (a reference to John McEntee, former Trump aide turned influencer).",
+          "CNN (Article 7)": "Focuses on jeers from groyper pockets wearing 'America First' caps; does not specify chant wording."
+        }
+      },
+      {
+        "topic": "Scope / source of the hostility",
+        "positions": {
+          "CNN (Article 7)": "Frames the heckling as primarily coordinated by Fuentes' groypers.",
+          "BBC News": "Notes Fuentes called for disruption but cites the Associated Press that resistance 'was more widespread than just the contingent of hecklers who were escorted out.'",
+          "Politico": "Attributes interruptions to broad MAGA-movement divisions rather than solely groypers.",
+          "CNN (Article 2)": "Attributes boos to Fuentes-spurred disruption but also documents broader skepticism of Vance among young conservatives at the event."
+        }
+      },
+      {
+        "topic": "Length of Vance's remarks",
+        "positions": {
+          "Politico": "Describes a '45-minute' speech.",
+          "Other outlets": "Do not specify a duration."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in the dossier ('Vance calls out hecklers at key conservative event'). No body text retrievable. Frames Vance as the active agent 'calling out' hecklers rather than as a victim of them.",
+      "CNN (Article 2 - 'Vance faces boos at divided gathering of young conservatives')": "The most expansive piece. Leads with the WWE-style stage entrance and the 'cacophony of coordinated boos,' then pivots to a deeper story: Vance's slipping support among young Republicans, citing Yale Youth Poll data (dropped from ~40% to 21%). Frames the event as emblematic of a GOP coalition unraveling post-midterms. Includes voices on both sides (supporters McGrath and skeptic Yousef). Emphasizes Vance's identity struggle separate from an 'increasingly unpopular' Trump.",
+      "BBC News": "International framing. Leads on Vance being 'booed and heckled repeatedly,' quotes his pushback extensively. Explains the Iran war and Fuentes/groyper context for a non-US audience. Notably cites the Associated Press to broaden the heckling beyond just groypers, and ends on Vance's 'save this country' closing line, giving him some last word.",
+      "Politico": "Specialized/insider framing. Characterizes the appearance as 'bruising' and a soured 'homecoming.' Uniquely reports 'Never Vance' and 'McEntee' chants and the 45-minute length. Ties the moment to structural GOP divisions (Iran, AI regulation, Epstein veto) rather than a single heckler faction.",
+      "Associated Press (Article 5)": "No substantive article body retrievable in the dossier \u2014 the captured content is an unrelated index of AP video headlines (one tangential item: 'Hegseth's campaign-style speech at AmericaFest'). No usable framing on the Vance heckling itself from this capture.",
+      "The New York Times": "Headline-only ('JD Vance Is Jeered During Speech at Conservative Conference'). No body text retrievable. Chooses the softer verb 'jeered' over 'booed/heckled.'",
+      "CNN (Article 7 - 'Jeers against Vance...coordinated by far-right Nick Fuentes' supporters')": "Narrowest, most focused angle: frames the story as a Vance-Fuentes feud made public. Detailed background on Fuentes (White nationalist, Holocaust denier), the groyper 'America First' caps, Fuentes' 'race traitor' attack on Vance over his marriage to Usha Vance, and Vance's 'can eat sh*t' retort. Notes Fuentes' planned counter-event in Mesa."
+    },
+    "primary_source_alignment": [
+      "No primary source (full speech transcript, Turning Point USA statement, or Fuentes stream transcript) was located for this story. Alignment cannot be assessed against an underlying document. Quotes attributed to Vance and Fuentes are drawn from outlet reporting only."
+    ],
+    "missing_context": [
+      "No outlet provides a crowd-level estimate of how many attendees were hostile versus supportive; characterizations range from 'a few ankle biters' (Vance's own framing, echoed by BBC/CNN) to AP's note that resistance was 'more widespread,' leaving the actual scale unverified.",
+      "No full transcript or video of the complete speech is included, so claims about what Vance 'focused on' or his policy pillars (immigration crackdown, breaking with Big Business) rest on outlet paraphrase.",
+      "Turning Point USA's own response is incomplete \u2014 BBC notes it contacted spokesman Andrew Kolvet 'for comment' but no statement is reported in any article.",
+      "The AP article capture in the dossier is non-substantive (a video index), so AP's actual reporting \u2014 which BBC cites as a source for the 'more widespread' claim \u2014 is not directly verifiable within this dossier.",
+      "Reuters and The New York Times are headline-only; their actual reporting and any unique facts they carry are unavailable for corroboration.",
+      "No outlet quantifies or sources the claim about Vance's 2028 standing beyond CNN's citation of the Yale Youth Poll; that specific polling data is single-sourced to CNN within this dossier.",
+      "No article contained an apparent instruction-injection attempt."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Five outlets with retrievable detail (two of them CNN) reported the same event through materially different lenses \u2014 a Vance-Fuentes feud (CNN Art. 7), a 2028 viability crisis (CNN Art. 2), structural GOP fracture (Politico), and an international explainer (BBC) \u2014 with genuine disagreement over who was booing and why, making a coverage-comparison the honest story. No primary source exists to adjudicate.",
+    "confidence": 0.72
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "title": "Vance calls out hecklers at key conservative event - Reuters"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XamExMWFRbGphV2dLcjdidW9ON3A3b21BelIxVWNHVTN4OGFSWG03NDhtWEx6YU1XRE5RTVhDTkMzbnFvZUs4ZnRTWTlLLUhhTlU3MWxJS3lKZjBFZ2RjRDdLa0pocmdfSUxxQXh3SnNoRmlKcVhjN3JtYVBnX2c?oc=5",
+      "title": "Vance faces boos at divided gathering of young conservatives - CNN"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0a0NacVlTdGVvOVpUSUpZX3BET2pwc0F1dmRPcTBUeTl5cTFQLXU4VXVta2VmcV9IdVZUUDFKNFpmT2Y2R0lpRmNGcUZRbklaSHZickY1NzdPYlk?oc=5",
+      "title": "Vance calls out hecklers as he's booed at conservative conference - BBC"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUFNxUHF2NnlUZjNtNnE0NXhPM3NyZV92VjhLMDFsaFBsUnJpMGQ1RU1uTmtCNm1uUFJBOGhfMk5pUUlzeUJKYVVmX3dJUmxWV005TXRVdko1Qk9ETDJERFZyVzBNOW51Ujd2eGFZX2dKQVk2bURWVk9UaTFIRjVZaF9ZMlBuSnIyQTZvUjFRVnU?oc=5",
+      "title": "JD Vance booed and heckled at Turning Point conference - Politico"
+    },
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbUFQemZIbHY3WXpQWHE2Wi1aXzZ5d3VtSFVrWEtHUFFxT2ltbThVYVR3b20zWjJLWEg3cnYwZncySUVmajlyczlhM2NaQ1llSmRaSTN3RU0wMmx3dGtkek83M19jS3E5N2JuYU1HMzRwODk3SFIwa1FPenBnZ2hHQlZoTUthWWVYZWVqa2ZQRnJwOWVtRTBkTkxlRUoxSENDNDZhZ2VpMmN1VEo2WmtGanFKVFpsa1JSSVhTLTV5dzVBNkpaaFV0dmFCTmFtV0tWdUNfREZLRnZjZ1dvdGp3b21YZzUtc0dnLVI4?oc=5",
+      "title": "JD Vance faces boos and hecklers at Turning Point USA\u2019s annual convention - AP News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference - The New York Times"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5",
+      "title": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes\u2019 supporters - CNN"
+    }
+  ]
+}
