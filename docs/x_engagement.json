@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-20T01:30:09.832893+00:00",
+  "last_updated": "2026-12-21T01:38:39.820715+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2134750889953161326",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-20T20:40:49.002966+00:00",
+      "created_at": "2026-12-20T20:40:48+00:00",
+      "topic": "Winter storms could hit much of the US ahead of Christmas - USA Today",
+      "dossier_id": "2026-12-20-winter-storms-could-hit-bc213bce08",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 6
+    },
+    {
+      "x_tweet_id": "2134709690865221948",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-20T17:57:06.329125+00:00",
+      "created_at": "2026-12-20T17:57:05+00:00",
+      "topic": "Vance fights through jeers and boos to give populist speech at Turning Point convention - The Guardian",
+      "dossier_id": "2026-12-19-vance-fights-through-jeers-4a61a7041b",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 22
+    },
+    {
+      "x_tweet_id": "2134487887584608308",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-20T03:15:44.353664+00:00",
+      "created_at": "2026-12-20T03:15:43+00:00",
+      "topic": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "dossier_id": "2026-12-20-netanyahu-calls-for-toppling-1f91e27ff0",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 11
+    },
     {
       "x_tweet_id": "2134129918480884207",
       "post_type": "REPORT",
@@ -92,7 +131,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 53
+      "impressions": 59
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -431,58 +470,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 8
-    },
-    {
-      "x_tweet_id": "2129720974589546902",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-06T23:33:43.674255+00:00",
-      "created_at": "2026-12-06T23:33:43+00:00",
-      "topic": "Pete Hegseth told some soldiers to film execution of Nidal Hasan for possible social media posts: report - The Independent",
-      "dossier_id": "2026-12-06-pete-hegseth-told-some-049da17505",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 59
-    },
-    {
-      "x_tweet_id": "2129689579427139959",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-06T21:28:58.518687+00:00",
-      "created_at": "2026-12-06T21:28:58+00:00",
-      "topic": "Schumer Vows to Fight Trump, Expand Senate Majority Before Leaving Office - The New York Times",
-      "dossier_id": "2026-12-06-schumer-vows-to-fight-59f628ddcf",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 5
     }
   ],
   "averages": {
-    "REPORT": {
-      "count": 28,
-      "likes": 0.25,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 26.11
-    },
     "BULLETIN": {
       "count": 7,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 5.43
+      "impressions": 5.57
     },
-    "ALL": {
-      "count": 35,
-      "likes": 0.2,
+    "REPORT": {
+      "count": 29,
+      "likes": 0.24,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.97
+      "impressions": 24.52
+    },
+    "ALL": {
+      "count": 36,
+      "likes": 0.19,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 20.83
     }
   }
 }
