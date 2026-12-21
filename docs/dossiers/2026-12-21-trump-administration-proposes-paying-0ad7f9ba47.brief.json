@@ -1,0 +1,100 @@
+{
+  "story_id": "2026-12-21-trump-administration-proposes-paying-0ad7f9ba47",
+  "headline_seed": "Trump Administration Proposes Paying Married Stay-at-Home Parents - The New York Times",
+  "brief": {
+    "story_id": "2026-12-21-trump-administration-proposes-paying-0ad7f9ba47",
+    "consensus_facts": [
+      "The Trump administration's Department of Health and Human Services proposed a new rule that would allow some families with a married stay-at-home parent to collect childcare subsidies from the Child Care and Development Fund.",
+      "The Child Care and Development Fund has traditionally subsidized childcare for low-income working families; the proposed rule creates a new eligibility category for one stay-at-home parent.",
+      "Under the proposal, one married parent could receive assistance while the spouse works at least 35 hours per week.",
+      "States would be allowed to opt in to the program and would not be required to participate.",
+      "The proposed rule is open for a 60-day public comment period.",
+      "Vice President JD Vance is associated with the effort; both NBC News and CBS News tie him to the policy, with CBS quoting his statement that parents, not the federal government, should decide how to raise their kids.",
+      "HHS framed the rule as expanding parental choice, including care at home by a parent."
+    ],
+    "disagreements": [
+      {
+        "topic": "Funding mechanism",
+        "positions": {
+          "NBC News": "Describes the proposal as diverting some money from the Child Care and Development Fund to pay stay-at-home parents, offsetting lost income from the stay-at-home parent.",
+          "CBS News": "States the rule would make some families eligible for the fund 'with no new funding provided,' and emphasizes it is distributed to states via block grants."
+        }
+      },
+      {
+        "topic": "Immigration-related eligibility changes",
+        "positions": {
+          "CBS News": "Prominently reports the rule would cut off some immigrant parents with U.S.-citizen children from subsidies, require parents to be U.S. citizens or 'qualified aliens,' and cites HHS's estimate that 3.9% of current recipients might be made ineligible.",
+          "NBC News": "Does not mention the immigration-status eligibility changes at all."
+        }
+      },
+      {
+        "topic": "Stated motive / framing of intent",
+        "positions": {
+          "NBC News": "Characterizes the move as part of the administration's 'pronatalist agenda,' aiming to encourage Americans to marry younger, have children, and pursue a traditional family arrangement; notes Vance's skepticism of public childcare funding and view that women should prioritize motherhood over careers.",
+          "CBS News": "Frames it in HHS's own terms as expanding options and affordability, citing research that parents prefer home-based care, and emphasizes anti-fraud/'American families' protection language."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Associated Press": "Headline-only in this dossier (no retrievable body text). Headline frames the story as the administration wanting to 'pay some parents to stay at home with their children.' The NBC article is sourced to the AP, so NBC's body likely reflects AP wire content.",
+      "The New York Times": "Headline-only; body returned a 503 error. Headline uses 'Proposes Paying Married Stay-at-Home Parents,' emphasizing the 'married' qualifier.",
+      "Reuters": "Headline-only (no retrievable body). Headline uniquely foregrounds Vance ('Vance-backed plan') and the state opt-in mechanism ('would let states pay married parents to stay home').",
+      "The Washington Post": "Headline-only. Headline frames it in benefit-continuity terms: 'Administration to let stay-at-home parents collect child care subsidies,' emphasizing the subsidy-access angle rather than ideology.",
+      "NBC News": "Full body text, credited to The Associated Press. Leads on the departure from the program's traditional work-supporting purpose and the diversion of funds. Explicitly frames the proposal within the administration's 'pronatalist agenda' and highlights Vance's views that women should prioritize motherhood over careers. Omits the immigration-eligibility changes entirely.",
+      "Los Angeles Times": "Headline-only (no retrievable body). Headline mirrors the AP wire phrasing: 'wants to pay some parents to stay at home with their children.'",
+      "CBS News": "Full body text by Kathryn Watson. Leads on the dual nature of the rule \u2014 granting subsidies to married stay-at-home parents while simultaneously cutting off some immigrant families with U.S.-citizen children. Provides the most eligibility detail (85% of state median income, $1 million asset cap, under-13 children, ~$8,000 average benefit, 3.9% ineligibility estimate). Quotes Vance and HHS officials' affordability and anti-fraud framing. Emphasizes 'no new funding provided.'"
+    },
+    "primary_source_alignment": [
+      "No primary source (the HHS proposed rule) was located in this dossier. The proposed rule text, cost projections, and full eligibility criteria could not be independently verified against outlet reporting.",
+      "CBS News and NBC News both attribute specific figures and quotes to HHS; without the primary rule document these cannot be cross-checked here."
+    ],
+    "missing_context": [
+      "Only two of the seven dossier articles (NBC News and CBS News) have retrievable full body text. The AP, New York Times, Reuters, Washington Post, and Los Angeles Times entries are headline-only, so their framing can only be inferred from headlines.",
+      "NBC News and CBS News are not fully independent of one another on the core facts \u2014 NBC's article is explicitly credited to The Associated Press, meaning much of the shared factual core traces to a single wire origin.",
+      "The underlying HHS proposed rule was not available as a primary source; eligibility thresholds, cost estimates, and the 3.9% ineligibility figure come only from CBS's reporting of HHS and could not be verified.",
+      "No outlet in the retrievable text quantifies how much total money could be diverted from working-family childcare subsidies or how many current recipients might lose access to care if states opt in.",
+      "No reaction from childcare advocacy groups, Democratic lawmakers, economists, or affected families appears in the retrievable text \u2014 coverage is sourced primarily to administration officials.",
+      "The NBC and CBS bodies diverge on whether the proposal involves 'diverting' existing funds (NBC) versus adding eligibility 'with no new funding' (CBS); the practical budget impact is not reconciled in available coverage."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Two full-text outlets (NBC News and CBS News) cover the same HHS proposal but surface materially different elements \u2014 NBC emphasizes the pronatalist motive and fund diversion while CBS leads on the immigrant-eligibility cutoff and detailed thresholds \u2014 and five outlets are headline-only with divergent emphasis, making this a coverage-comparison story rather than a straight REPORT.",
+    "confidence": 0.55
+  },
+  "articles": [
+    {
+      "outlet": "Associated Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnZWN1JEMTk2SzBWcE9lcS1ZaktBTjZxMFBTMDBXUlNORDJQbHpPWUEySHZ2eUdLYWJxOHN3WTdMTFgxejB0cmhDWS1zQUxyZXNfVFFqcnRQTkp5ZlNld3FtU0xYQ0szc3Z1YkJ0bEVOQXZDWTNKVkJmLUk2YXdoeHJEUW1EZ01qeTViUkhSSWpuTXZRTW51ZERqdVAxQ0R4?oc=5",
+      "title": "Trump administration wants to pay some parents to stay at home with their children - AP News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUhERDlBNkVnU1gxdHNOMjNwN2JaQVdINU5WMjYwWWE3S0VWY05oZW5iUG5xS3NBOHItR1pQVVlvc0NlalRGWU0zbFhIeEJsdkk5ak16dUlac0QyMk5tWE1ySDFGMy1BNUQ3WnpjWlZ5MFcwMmZlZU04ekFaY1hpeVo0c2V0cTY1TnpnUDFJZ2pzZ1R5YVVUaGdJMA?oc=5",
+      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents - The New York Times"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
+      "title": "Vance-backed plan would let states pay married parents to stay home with children - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHRzUWk5NExlZHkwNng2RkZQcjEwM1oyVGtLS2Q2V3JIRE15MWxjMHlzX1h4amszbmxaeU5pa3hlSDlwNmFMc01ELWw2NGF3WkZrQmhadG04dXBrQ3J3OGhpZ0VCYURaamhuZEFWMmFycEg2ekNHbWdoaVZRaFlOU3llRDd0OVFOREFUSHRGTkdTdkNxOXM2czAwUWxfdDFNQjcyRHZlSjFkTVg3Q0dhYlVPcw?oc=5",
+      "title": "Administration to let stay-at-home parents collect child care subsidies - The Washington Post"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzNMS2JkNkpfWkcxOFBzOUZUdzBmWWJUanQ1eE51b0x2d2Fva3dxb1NBMVhhenBGUVVkWWFyWmNGTUdOam00ZktZSnh5TTR0YUlYLVRnWlhUV1A5Q3U1WndHYUdLc05tQWxzaFdpZFg2UHFLSFdZQkJFSTluRmplcjItY19tc1owQ3VTUUJhUzNtQnJTOXc0dzFiQ21aVmpJV1kwbmdlSFFTT09HUDFib2lLZXN5RTJUUHlCdA?oc=5",
+      "title": "Trump administration wants to pay some parents to stay at home with their children - NBC News"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOG5SOTdZNzUxVERTTDMxRFpEUnlZdlZDQ2ZxemxPcFJvMldrcDRUa0JKMVoyd3hyZHUwX3pPdkFiSVBqRlQ2WDdBRlZhTXI5VDdDaGNhRmlYZHJFblRiUGdzY3VyQTF3c1c2MzllV1ZsRXNYN3l2dy1kRFR6MmNKT3RHU2RVS3NETllYZ3JDc2trbWpieWVldHQtYjBJcnhlRWNveVRiU2xkeWtQcHNxNkJZTHdPcnNYNVFZaXN4dms1U18yNHFJcTVqaWVQZzZWblE?oc=5",
+      "title": "Trump administration wants to pay some parents to stay at home with their children - Los Angeles Times"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDdJQng5WEZxeXBtZ0dBWmZmRkUyak9OMWlwcVdkQ1BxNGVHV28zQVJLSUFPa29aXzQxZzMwNlBnZTB4U1U1Qzl4UXZzdEdYRFItVjZaenAyUGZqaVMzcWpiYTRTVTdDaW8wOXJkYU9ZTkVZZWlQM1FGMDVqOTNGaDBrQWM4Zkl3?oc=5",
+      "title": "Trump administration would give childcare subsidies to some married stay-at-home parents - CBS News"
+    }
+  ]
+}
