@@ -1,0 +1,85 @@
+{
+  "story_id": "2026-12-20-lebanon-s-president-hits-74060abacc",
+  "headline_seed": "Lebanon\u2019s president hits back at Hezbollah as power struggle intensifies - Al Jazeera",
+  "brief": {
+    "story_id": "2026-12-20-lebanon-s-president-hits-74060abacc",
+    "consensus_facts": [
+      "All seven dossier headlines concern a Hezbollah protest/rally in Beirut on or around December 20, 2026; multiple headlines (Bloomberg, Reuters, Al Jazeera) reference one person killed in connection with the event.",
+      "Multiple outlet headlines (Reuters, NPR, The New York Times, Bloomberg) characterize the event as an anti-government protest or rally by Hezbollah supporters in Beirut."
+    ],
+    "disagreements": [
+      {
+        "topic": "crowd size at the Beirut rally",
+        "positions": {
+          "Al Jazeera English": "Headline cites 75,000 supporters, while the body text cites a security source via AFP estimating about 200,000 in attendance \u2014 an internal discrepancy within the single full-text article."
+        }
+      },
+      {
+        "topic": "framing of the event (protest vs. power struggle)",
+        "positions": {
+          "Al Jazeera English": "Frames it as a 'power struggle' with the president 'hitting back' at Hezbollah",
+          "Reuters": "Headline frames it as the 'largest anti-government rally yet'",
+          "NPR": "Headline frames it as supporters streaming in for an 'anti-government protest'",
+          "The New York Times": "One headline frames it as a test of 'whether Hezbollah still calls the shots'"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg": "Headline-only in dossier; body text is a robot/paywall notice with no retrievable reporting. Headline leads with the fatality ('One Shot Dead') and frames the event as continuing Hezbollah protests. Emphasis on the death as the news hook.",
+      "The New York Times": "Three separate headline-only entries. One is a straight protest report ('Hezbollah Supporters Protest Lebanese Government'), one is a video piece, and one ('Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots') takes an analytical angle framing the story as a measure of Hezbollah's waning dominance. No retrievable body text for any; framing inferred from headlines only.",
+      "Al Jazeera English": "Only outlet with full body text. Leads on the political confrontation \u2014 President Joseph Aoun rejecting accusations he acts under US/Saudi pressure, and Hezbollah leader Naim Qassem's defiant speech. Al Jazeera reports: one killed and 23 injured in a shooting in Beirut's Kola district as supporters left the rally; the army arrested the suspected gunman; PM Nawaf Salam ordered an expedited investigation and 'harshest punishment'; the rally followed daily protests over the Dec. 1 referral of a Hezbollah-linked half-tonne explosives-smuggling case to the Judicial Council; Hezbollah demands release of suspects and lifting of the March 2 ban on its military/security activities; over 150 soldiers/security personnel wounded at protests; protesters blocked roads including to Beirut's airport and halted rubbish collection. Qassem called for expelling US ambassador Michel Issa and warned of 'no limits or ceilings' to the movement while claiming it would remain peaceful. Framing centers the state-versus-Hezbollah authority struggle amid continued Israeli occupation of southern Lebanon.",
+      "Reuters": "Headline-only in dossier. Frames the event as the 'largest anti-government rally yet in Beirut' and leads with the fatality ('One killed'). Emphasis on scale and escalation. No retrievable body text.",
+      "NPR": "Headline-only in dossier. Frames the event around supporters 'streaming into Beirut' for an anti-government protest \u2014 emphasis on mobilization rather than the fatality. No retrievable body text."
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story, so no document-versus-coverage alignment can be assessed."
+    ],
+    "missing_context": [
+      "Only one of seven dossier articles (Al Jazeera English) has retrievable full body text. Bloomberg, Reuters, NPR, and all three New York Times entries are headline-only, so most detailed claims in this brief rest on a single outlet and cannot be treated as cross-outlet consensus.",
+      "The Al Jazeera body text contains an internal discrepancy on crowd size (75,000 in the headline vs. ~200,000 from a security source via AFP) that no corroborating outlet body text is available to reconcile.",
+      "No dossier outlet with body text provides the identity or affiliation of the shooter who killed one person in the Kola district, nor independent confirmation of the casualty figures (1 killed, 23 injured).",
+      "No primary sources were included \u2014 e.g., the text of Aoun's statement, Qassem's full speech transcript, the Dec. 1 Judicial Council referral, or the March 2 ban order \u2014 so claims about the explosives-smuggling case and the disarmament dispute cannot be checked against underlying documents.",
+      "No outlet in the dossier presents the Lebanese government's or US/Saudi side in their own words beyond what Al Jazeera paraphrases; the US embassy response to Qassem's call to expel Ambassador Michel Issa is absent."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Only one outlet (Al Jazeera English) provided retrievable body text, so there is no genuine cross-outlet consensus or divergent framing to compare at the body level \u2014 a META coverage-report would overstate the dossier. A REPORT attributing the substantive details to Al Jazeera, while noting the single-source limitation, is the honest call.",
+    "confidence": 0.45
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2hIdGFCNUV3Zk1VT3U2ZlBhRVFnWElRWHQ0SmVDVVBOVDhHcnlyV3BqZno4eWlmNHFwUnVtUFFRVXBDRksyVHNrRTJ6dFBpTDRkcjR0YWRGMzNhY0laOUVLVXgxYUVUZi1JcG9fQk0tRmJuMkg5eVVDUVN5ZGNQSi0wOXdjajIxcnJqMGJ3QkVJSW44bXNrMlVjR1EtcW5GYlQtX1k5QWxaYlRCcW5HS1hLdlhuUQ?oc=5",
+      "title": "One Shot Dead in Lebanon\u2019s Beirut as Hezbollah Protests Continue - Bloomberg.com"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut - The New York Times"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+      "title": "Lebanon\u2019s president hits back at Hezbollah as power struggle intensifies - Al Jazeera"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest - NPR"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajNPY3psZDZiMmJOd0xydTVPRHNrM0lKTGI5S1hjNkkzN2ZxWE9mMm9MbnFEMHFjWkFMc1BONENkSFhoOHlNdzJYQjZWQkNLTGNWSXlzUXpMTXZTSjhiaWhKUTJVeHhnRzM1a3BmUExDcl9uaWNPTGFHMGZTYmQzNVdYNGxzRFBFRVBaM3JSLU9TbXdKWFgycktjMHhzUjg?oc=5",
+      "title": "Video: Hezbollah Supporters Protest Lebanon\u2019s Government - The New York Times"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZUZOcTc2WEJ2M0x3NFdlTzJZd0ExUzY3UmhLekdZc2NsN2JuWnF1NlVUWm5PcWQ3ZkVqLUJ6ZW9VMWtLLTRiRzFnRWM0Y1BCcjVRQ05UUEVvUFBjN3BkdjRUV29CVm4wcVRVZkhfaXllOExhcExid08xVEFtaVU?oc=5",
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots - The New York Times"
+    }
+  ]
+}
