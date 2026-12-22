@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-21T01:38:39.820715+00:00",
+  "last_updated": "2026-12-22T03:36:03.302337+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2135160252370661541",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-21T23:47:28.607779+00:00",
+      "created_at": "2026-12-21T23:47:28+00:00",
+      "topic": "The lawsuits are starting. When could we see more Epstein files? - NPR",
+      "dossier_id": "2026-12-21-the-lawsuits-are-starting-9860f5badc",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 9
+    },
+    {
+      "x_tweet_id": "2135131322922213791",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-21T21:52:31.238132+00:00",
+      "created_at": "2026-12-21T21:52:30+00:00",
+      "topic": "Trump Administration Proposes Paying Married Stay-at-Home Parents - The New York Times",
+      "dossier_id": "2026-12-21-trump-administration-proposes-paying-0ad7f9ba47",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 3
+    },
+    {
+      "x_tweet_id": "2134855798845235275",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-21T03:37:41.151062+00:00",
+      "created_at": "2026-12-21T03:37:40+00:00",
+      "topic": "Lebanon’s president hits back at Hezbollah as power struggle intensifies - Al Jazeera",
+      "dossier_id": "2026-12-20-lebanon-s-president-hits-74060abacc",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 11
+    },
     {
       "x_tweet_id": "2134750889953161326",
       "post_type": "BULLETIN",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 6
+      "impressions": 7
     },
     {
       "x_tweet_id": "2134709690865221948",
@@ -27,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 22
+      "impressions": 25
     },
     {
       "x_tweet_id": "2134487887584608308",
@@ -131,7 +170,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 59
+      "impressions": 61
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -444,58 +483,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 4
-    },
-    {
-      "x_tweet_id": "2130137887953850544",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-08T03:10:23.642912+00:00",
-      "created_at": "2026-12-08T03:10:23+00:00",
-      "topic": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
-      "dossier_id": "2026-12-07-a-17-year-old-28c2fdd6c8",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 20
-    },
-    {
-      "x_tweet_id": "2129814526014968199",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-07T05:45:28.150374+00:00",
-      "created_at": "2026-12-07T05:45:27+00:00",
-      "topic": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
-      "dossier_id": "2026-12-07-israel-s-eisenkot-says-13d9b47a91",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 8
     }
   ],
   "averages": {
     "BULLETIN": {
-      "count": 7,
+      "count": 8,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 5.57
+      "impressions": 6.12
     },
     "REPORT": {
       "count": 29,
-      "likes": 0.24,
+      "likes": 0.21,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 24.52
+      "impressions": 24.21
     },
     "ALL": {
-      "count": 36,
-      "likes": 0.19,
+      "count": 37,
+      "likes": 0.16,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 20.83
+      "impressions": 20.3
     }
   }
 }
