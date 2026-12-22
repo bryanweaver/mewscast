@@ -1,0 +1,77 @@
+{
+  "story_id": "2026-12-22-trump-says-his-administration-6bfe188a70",
+  "headline_seed": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News",
+  "brief": {
+    "story_id": "2026-12-22-trump-says-his-administration-6bfe188a70",
+    "consensus_facts": [
+      "All seven outlets' headlines reference Trump saying his administration will sell the American Red Cross headquarters in Washington, D.C. to his presidential library foundation; only one outlet (BBC News) provided retrievable full body text, so body-level details below are single-source and reported in framing_analysis, not treated as consensus."
+    ],
+    "disagreements": [
+      {
+        "topic": "Assessed/appraised value of the property versus sale price",
+        "positions": {
+          "BBC News": "Reports the sale price is $25 million, which the BBC's US partner CBS News and the Washington Post said is less than a quarter of the property's assessed value, cited as $111 million; a Trump administration official countered that $25 million is at least 45% above the appraised value, starting from a $17.2 million appraisal. BBC states it has not independently verified the assessed value."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only (body text returned a 503 error). Neutral wire framing: 'Trump announces sale of Red Cross HQ in Washington to his library foundation' \u2014 states the event without characterization.",
+      "The Washington Post": "Headline-only (body text returned a 429 error). Headline flagged as wire-derived. Framing emphasizes the transactional 'signs deal' and foregrounds that the buyer is 'president's library foundation,' subtly highlighting the self-dealing angle. BBC credits the Post as first to report the deal and as the source of the $111m assessed-value figure.",
+      "Politico": "Headline-only (body text returned a 503 error). Wire-derived headline focuses narrowly on procedure: 'Trump says contract signed to purchase Red Cross headquarters' \u2014 frames it as a done contractual step.",
+      "CNN": "Headline-only (body text returned a 429 error). Wire-derived headline is the most pointed: 'Trump says he's turning Red Cross HQ into a White House extension \u2014 by selling it to his library foundation,' foregrounding the apparent contradiction between the stated White House-expansion rationale and selling to a private foundation.",
+      "The New York Times": "Headline-only. Frames the story through the Red Cross's position: 'Red Cross Wants White House Meeting Over Sale of D.C. Headquarters,' centering the affected nonprofit and its lack of consultation rather than Trump's announcement.",
+      "NBC News": "Headline-only (this is the seed outlet). Straightforward descriptive headline centering Trump's statement and the foundation as buyer.",
+      "BBC News": "Only outlet with full body text. BBC reports Trump said his administration agreed to sell the historic Red Cross HQ to the Trump presidential library foundation, with the stated main purpose being White House expansion. BBC reports GSA (led by a Trump appointee) plans to sell for $25m; Eric Trump sits on the foundation board; the foundation has announced plans for a Trump library in a Miami skyscraper. BBC presents both sides: Democrats (Schumer, Walkinshaw, Raskin) calling it 'corrupt self-dealing' and vowing to block it, versus GSA and an administration official saying all laws were followed and the price exceeds appraisal. BBC notes the Red Cross CEO Cliff Holtz said the organization had not been consulted and sees 'no legal basis' for the sale, that the Red Cross was granted permanent use of the building by Congress in 1913, and that the GSA Inspector General is 'actively monitoring' the matter. BBC explicitly flags facts it has not independently verified."
+    },
+    "primary_source_alignment": [
+      "No primary sources (deal documents, GSA statements in full, the 1913 statute, or Trump's social media statement in full) were located in the dossier. Quoted statements from GSA, the administration official, Schumer, Walkinshaw, Raskin, and Red Cross CEO Holtz appear only as relayed by BBC News and cannot be cross-checked against original texts within this dossier."
+    ],
+    "missing_context": [
+      "Single-source limitation: six of seven outlets (Reuters, Washington Post, Politico, CNN, NYT, NBC) returned headline-only or error-page content, so all substantive detail in this brief derives from BBC News alone. No body-level fact can be labeled consensus.",
+      "The dossier contains no primary documents \u2014 not the sale contract, the GSA statement in full, the 1913 statute, or Trump's social media post \u2014 so the central value dispute ($111m assessed vs. $17.2m appraised vs. $25m sale price) cannot be independently resolved from the sources provided.",
+      "Reuters, Washington Post, Politico, and CNN headlines are flagged as wire-derived, meaning several of these 'outlets' may trace to the same underlying wire report rather than independent reporting.",
+      "No outlet in the retrievable text explains the legal mechanism by which the GSA can sell a property whose use was granted to the Red Cross by an act of Congress in 1913, beyond competing assertions from the GSA and the Red Cross.",
+      "No independent appraisal or neutral real-estate valuation of the property is present in the dossier to adjudicate the $111m vs. $17.2m figures."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "Only one outlet (BBC News) yielded full body text while the other six are headline-only or error pages, so the facts cannot be corroborated at body level; this is a time-sensitive, single-source situation warranting a hedged same-day post rather than a REPORT or META that would overstate consensus.",
+    "confidence": 0.4
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+      "title": "Trump announces sale of Red Cross HQ in Washington to his library foundation - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUxDZWMwMll1bUptaWZ2YnNpcHJBcElSRk9zRzl0anJsZnM2SkxVU050WXI1NEtrR0lUcVVpNTdpenp1WjYxbUFRY09sMzZETFl1a2hpNVhKTDQ5bnlLZXhOcXhORG1Kb0c1LWY1eFFYTDVaSEViUjNJSm02QjRsVGhnVTc3N2dBYWhta0JyTzdIUHJZbE9zeGpOTGZHTTAzYUd5cnhaYTNhN29MSmE0ckRKaGd6S251T2FiSWhPcVNjQllNNGw2WjdKWGlkR09IdXZCaHFORjg4eVc4RUlvMA?oc=5",
+      "title": "Trump administration signs deal to sell Red Cross headquarters to president\u2019s library foundation - The Washington Post"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1OU5rMWhyN1FuUVdnMlQ0MWdLSXU3T1p2U0F2OU5uUXNockk4N0FJVVp4QlFaRzd3akxtcVlZd1RBWGtVb0RUZkVhSkdmQS1WVVc4WGpYSGFRbHM?oc=5",
+      "title": "Trump announces deal to sell Red Cross building to his library foundation - BBC"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXJfdDR0Rkt4b2FmVHBVZWVtWkNZMFY4clB5RC0xOE5RcVNNRXpmQkV6VEIyM29NWHAxTXNlQVZVQk9DTDUzemZYUkFFSUhkVXpCVFB6LXY5ZjRqLUdCT09iNGNnMzRPZ0Utci1qU2tUci1XT1JmYVNBVEE3eDlvanc2R3k?oc=5",
+      "title": "Trump says contract signed to purchase Red Cross headquarters - Politico"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
+      "title": "Trump says he\u2019s turning Red Cross HQ into a White House extension \u2014 by selling it to his library foundation - CNN"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnRsSWI5cjZZMU96LTlSUDRXR2xkTFJ6dEtPNzNESmIzSmJNM09xak5WX0lVcDRGcDV1NVd5c29TUWNPd0ZHY2thYlFLenU3WEhqU01ONWlhUUZISlg1eVBLM2l0bDFzZkg3TlhKakJOUVhoTXU1MDlTTzM5SWVhV0xZbU1RRU1yT3UzaTVn?oc=5",
+      "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters - The New York Times"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcGYybEhtZGtobEctWVEzR3pZaTlmV1JxSjA3ZWU3SVdUb1BiMUhQMTFnWGpsYTU5bkYzQTVPem5JdTdvSGk4Y3Y0bTQ2cGU5OEREbTRCTXJsZjB4eWpuR3M0eUZuOGlWbkNYaWJpODBvV3ExVEtrMHMyQTM2aDVsTHhhaVFwSExuSG9tWndGNG55YzRfMXZvRVNzX2g2TzFNS2xuNkJVZktLRlRCOFlsNk8ybk1taEU0Ti03ZWZuZ2w4U0l4SkhVbEFFMkc?oc=5",
+      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation - NBC News"
+    }
+  ]
+}
