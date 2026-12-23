@@ -1,0 +1,84 @@
+{
+  "story_id": "2026-12-23-spacex-says-it-throttled-f5b7ac1361",
+  "headline_seed": "SpaceX says it throttled Ukraine\u2019s drone forces - Politico",
+  "brief": {
+    "story_id": "2026-12-23-spacex-says-it-throttled-f5b7ac1361",
+    "consensus_facts": [
+      "All seven outlets' headlines agree on the core event: SpaceX acknowledged it throttled, slowed, or restricted Starlink service in Ukraine in response to unauthorized drone use. (Headline-level consensus only; no body text was retrievable to corroborate specifics.)"
+    ],
+    "disagreements": [
+      {
+        "topic": "verb framing of SpaceX's action",
+        "positions": {
+          "Reuters": "Headline uses 'slowed Starlink ... over unauthorized drone use'.",
+          "The New York Times": "Headline uses 'Throttled Starlink ... Over Unauthorized Drone Use'.",
+          "CNN": "Headline uses 'restricted Ukraine's use of Starlink over its use of attack drones on network against Russia' and foregrounds Musk by name.",
+          "The Independent": "Headline uses 'unauthorized drone use led to Starlink slowdown'.",
+          "Forbes": "Headline emphasizes 'Found \u2018Extensive\u2019 Unauthorized Drone Use ... Leading To Slowdown'.",
+          "The Hill": "Headline frames it as SpaceX 'acknowledges it limited Starlink, drone warfare in Ukraine for first time'."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only; body text returned HTTP 429 and is unavailable. Neutral wire phrasing: 'slowed Starlink ... over unauthorized drone use.' Attributes the action to SpaceX and frames it as a response to unauthorized use.",
+      "The New York Times": "Headline-only; body text is just the RSS link markup, no usable content. Uses the stronger verb 'Throttled' and mirrors the 'Unauthorized Drone Use' framing.",
+      "CNN": "Headline-only; body returned HTTP 503. Of all outlets, foregrounds Musk by name ('Musk's SpaceX') and is most explicit about the military context ('attack drones on network against Russia'). Noted as wire-derived.",
+      "news.google.com": "Headline-only and in fact title-less; body returned HTTP 429. No usable framing content; appears to be a Google News aggregator entry for the same story.",
+      "The Independent": "Headline-only; body resolved to a redirect-notice error page with no content. Uses softer causal framing ('unauthorized drone use led to Starlink slowdown').",
+      "Forbes": "Headline-only; body returned HTTP 429. Emphasizes the word 'Extensive' (in quotes) to characterize the scale of unauthorized drone use as SpaceX's stated justification for the slowdown.",
+      "The Hill": "Headline-only; body is just the RSS link markup. Frames the news angle as a first-time acknowledgment ('for first time'), emphasizing that this is new on-record confirmation rather than the throttling itself."
+    },
+    "primary_source_alignment": [
+      "No primary source was located for this story. The reported underlying document appears to be a SpaceX statement (per Politico's headline seed and multiple outlet references), but no filing, transcript, or press release was available in the dossier to verify the reports against."
+    ],
+    "missing_context": [
+      "EDITORIAL DISCLOSURE: Zero of the seven dossier articles have retrievable body text longer than ~500 characters. Every entry is either a headline, an RSS link stub, or an HTTP error page (429/503) or redirect notice. 'Consensus' here is strictly headline-level and cannot be corroborated at the body level.",
+      "No outlet body text is available to establish when the throttling occurred, how long it lasted, or whether it is ongoing.",
+      "No retrievable detail on what 'unauthorized' means contractually \u2014 i.e., what SpaceX's terms permit regarding drone/military use.",
+      "No Ukrainian government or military response is captured in any available text.",
+      "No specifics on the scale of the 'extensive' unauthorized use alluded to in the Forbes headline, nor on how SpaceX detected it.",
+      "The original Politico report named in the headline seed is not present in the dossier as a retrievable source.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "No article in the dossier has retrievable body text \u2014 only headlines and error pages are available \u2014 so the core event cannot be verified beyond a shared headline claim. This warrants a short, same-day hedge post flagging the story while body-level corroboration is still pending, not a full REPORT or META.",
+    "confidence": 0.3
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWktDNVNYdUpmU1hmTnRQOTdJRHRrdVQ3eGRxUGNHeFpvN1RNSi1Mazg4b3NmRU5PV3ZmOWFkbElVdUxFX2dTTTVYS3RXb3ZLM2hLT2dEbGpneGVfeUJGaHljRmp1RGE4bnZ5eG5qUmRaT2g1LTZMb3RpUlYyb3MwdU9Fcl9yUQ?oc=5",
+      "title": "SpaceX Throttled Starlink in Ukraine Over Unauthorized Drone Use - The New York Times"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE5UamxFdXR4NklpZ0xHQmhSenRmeTdlVEhHOUt5cmhwREp2a3BKUWhNMjRvS0FOY0pIZ1ZaMGxJMUZLMGtqSmRkY2hRRTJsaWlfTnhBd3ZWM0VlZl93X2laeHJnTXVRWFZoOVJLTXM5SUNCcFlFaXVXT0F6Q1pGNndsUnBtYmVCQmRxY0lGYmdNSk81U0stUDVmLXBfUQ?oc=5",
+      "title": "Musk\u2019s SpaceX says it restricted Ukraine\u2019s use of Starlink over its use of attack drones on network against Russia - CNN"
+    },
+    {
+      "outlet": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5",
+      "title": ""
+    },
+    {
+      "outlet": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaTBiTk1hZEhPYUNWUEFkSktvSHFTTVh6SU94a1ladnpzakFsMks3OE1TTndvSTlGUWJJTXNjZ3pwTWZtazBsVmxRWlpJLUt6WndFSzhXVGNqejVPZnNCQlB0QmtYRVNYcU9YT2ZTYmVwWUVkLVlTTFdHY2UzUndld3ZTelZZVERXbzZQV2VMQW5pUjN5MV94QjJYNWU0SDV1eHlwVHZlX19hcDds?oc=5",
+      "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine - The Independent"
+    },
+    {
+      "outlet": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOTF5NENNLTN4cjdGN21Kd2F6U0Nhemo4WXgxSW1LZ19mR3lGdTI0UVIxNmh3VWhfUExyNkVjY0JWUEJ2SzBUQlVpMk1XM1RiNC1DSjJCTUkxNWgwTW5FbHpwZURPX3U0ZE5rWkxwR0NDeTBMWGYwVkQ0Y1VZMXAxcEU0NlhpU0FLcDdVdTRpUlcwdFBfRGdYMC01MkZMSEVfMVRqUXE5MFBTRE9mZ29xemhmN3Y4bi1VZW5zWnFmMXB2S2lXbTFQUWlSQVJCeXVmRTM3SnZCbHNoYVNrNUlQRkVhQQ?oc=5",
+      "title": "SpaceX Found \u2018Extensive\u2019 Unauthorized Drone Use On Starlink Network In Ukraine\u2014Leading To Slowdown - Forbes"
+    },
+    {
+      "outlet": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEh4ZVhXOEFxQjcxUENFQVJ1VmdhbUFWUjhvLXFmMlg4b2dlNXhuSmE0NWdvQVg1VUZUZFVueFF4WlRIVTVwSWRIR21OY0pEajZCc2MteXJnN0VLZzFPM0E2VnhaUHdvTnpVUlRwdFhFZVYxRHVzNTRoei1IaDVfWloxT09Vdl9xWUY3eE5xN2XSAZYBQVVfeXFMTWtKaWl6bFA1RGtxVXRqejlXZlRIdS1Od2h5WldCX096TmNCZU1BMkhyd2JpZkZkbk50Ri1RMXhQbFFIdEp6VVo3SXZkMDZBRWZsVDZhU1FrdV94Qk5raGtGU1hOWlJSVjBmWF9zRGF5V0paTmpUWktCX0M2VC1tUGlKOFVHZHFMMTFwQzZsQVZhcGpSX3hB?oc=5",
+      "title": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time - The Hill"
+    }
+  ]
+}
