@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T03:36:03.302337+00:00",
+  "last_updated": "2026-12-23T02:58:56.423256+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
@@ -40,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 11
+      "impressions": 12
     },
     {
       "x_tweet_id": "2134750889953161326",
@@ -53,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 7
+      "impressions": 8
     },
     {
       "x_tweet_id": "2134709690865221948",
@@ -92,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 14
+      "impressions": 15
     },
     {
       "x_tweet_id": "2134035502818824442",
@@ -170,7 +170,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 61
+      "impressions": 64
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -209,7 +209,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 13
+      "impressions": 14
     },
     {
       "x_tweet_id": "2133112433556242510",
@@ -444,71 +444,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 11
-    },
-    {
-      "x_tweet_id": "2130495834416456176",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-09T02:52:44.711275+00:00",
-      "created_at": "2026-12-09T02:52:44+00:00",
-      "topic": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal - CBS News",
-      "dossier_id": "2026-12-08-house-unveils-short-term-2dbac04e5a",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 103
-    },
-    {
-      "x_tweet_id": "2130456853612294638",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-09T00:17:50.906518+00:00",
-      "created_at": "2026-12-09T00:17:50+00:00",
-      "topic": "Ocasio-Cortez’s Senate bid threatens to fracture the left’s path to 2028 - The Washington Post",
-      "dossier_id": "2026-12-08-ocasio-cortez-s-senate-ef7324b9db",
-      "likes": 2,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 32
-    },
-    {
-      "x_tweet_id": "2130177338768080982",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-08T05:47:09.355597+00:00",
-      "created_at": "2026-12-08T05:47:09+00:00",
-      "topic": "Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals - Politico",
-      "dossier_id": "2026-12-08-hegseth-says-no-budget-f765a0085f",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 4
     }
   ],
   "averages": {
     "BULLETIN": {
-      "count": 8,
+      "count": 7,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 6.12
+      "impressions": 6.57
     },
     "REPORT": {
-      "count": 29,
-      "likes": 0.21,
+      "count": 27,
+      "likes": 0.15,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 24.21
+      "impressions": 21.22
     },
     "ALL": {
-      "count": 37,
-      "likes": 0.16,
+      "count": 34,
+      "likes": 0.12,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 20.3
+      "impressions": 18.21
     }
   }
 }
