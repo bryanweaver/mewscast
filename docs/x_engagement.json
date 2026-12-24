@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-23T02:58:56.423256+00:00",
+  "last_updated": "2026-12-24T02:57:31.821370+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2135858981793083718",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-23T22:03:58.624735+00:00",
+      "created_at": "2026-12-23T22:03:58+00:00",
+      "topic": "SpaceX says it throttled Ukraine’s drone forces - Politico",
+      "dossier_id": "2026-12-23-spacex-says-it-throttled-f5b7ac1361",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 5
+    },
+    {
+      "x_tweet_id": "2135593480281825385",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-23T04:28:58.209333+00:00",
+      "created_at": "2026-12-23T04:28:57+00:00",
+      "topic": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New York Times",
+      "dossier_id": "2026-12-23-trump-after-meeting-with-829f78d4b1",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 7
+    },
     {
       "x_tweet_id": "2135160252370661541",
       "post_type": "BULLETIN",
@@ -53,7 +79,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 8
+      "impressions": 9
     },
     {
       "x_tweet_id": "2134709690865221948",
@@ -170,7 +196,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 64
+      "impressions": 66
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -431,29 +457,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 5
-    },
-    {
-      "x_tweet_id": "2130589047701795019",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-09T09:03:08.438184+00:00",
-      "created_at": "2026-12-09T09:03:08+00:00",
-      "topic": "Mamdani’s NYC Tax Plan Pushes Muni Yields to 11% for City’s Rich - Bloomberg",
-      "dossier_id": "2026-12-08-mamdani-s-nyc-tax-8f751eeda7",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 11
     }
   ],
   "averages": {
     "BULLETIN": {
-      "count": 7,
+      "count": 8,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 6.57
+      "impressions": 6.5
     },
     "REPORT": {
       "count": 27,
@@ -461,15 +474,15 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.22
+      "impressions": 21.15
     },
     "ALL": {
-      "count": 34,
-      "likes": 0.12,
+      "count": 35,
+      "likes": 0.11,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 18.21
+      "impressions": 17.8
     }
   }
 }
