@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T02:57:31.821370+00:00",
+  "last_updated": "2026-12-25T02:49:19.494351+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
@@ -14,7 +14,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 5
+      "impressions": 9
     },
     {
       "x_tweet_id": "2135593480281825385",
@@ -27,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 7
+      "impressions": 9
     },
     {
       "x_tweet_id": "2135160252370661541",
@@ -40,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 9
+      "impressions": 12
     },
     {
       "x_tweet_id": "2135131322922213791",
@@ -53,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 3
+      "impressions": 4
     },
     {
       "x_tweet_id": "2134855798845235275",
@@ -196,7 +196,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 66
+      "impressions": 68
     },
     {
       "x_tweet_id": "2133344518288372134",
@@ -431,42 +431,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 24
-    },
-    {
-      "x_tweet_id": "2131004032714203484",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-10T12:32:08.586023+00:00",
-      "created_at": "2026-12-10T12:32:08+00:00",
-      "topic": "Education Dept. strips American Bar Association’s ability to oversee law schools - The Washington Post",
-      "dossier_id": "2026-12-10-education-dept-strips-american-0c02061219",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 5
-    },
-    {
-      "x_tweet_id": "2130882748512600416",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-10T04:30:12.150038+00:00",
-      "created_at": "2026-12-10T04:30:11+00:00",
-      "topic": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
-      "dossier_id": "2026-12-09-senate-democrats-block-shell-6c18a14bf4",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 5
     }
   ],
   "averages": {
     "BULLETIN": {
-      "count": 8,
+      "count": 6,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 6.5
+      "impressions": 8.17
     },
     "REPORT": {
       "count": 27,
@@ -474,15 +448,15 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.15
+      "impressions": 21.33
     },
     "ALL": {
-      "count": 35,
-      "likes": 0.11,
+      "count": 33,
+      "likes": 0.12,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 17.8
+      "impressions": 18.94
     }
   }
 }

@@ -1,35 +1,30 @@
 # Mewscast Nightly Report
-_Generated: 2026-12-24T02:57:32.954437+00:00_
+_Generated: 2026-12-25T02:49:20.869631+00:00_
 
 ## Quick Stats
-- Posts (last 24h): **4** (X: 2, Bluesky: 2) across 2 unique stories
-- Engagement (24h, latest snapshots): **1 likes / 0 reposts / 2 replies / 0 impressions**
-- Follower delta (24h): X 0 | Bluesky 1
-- Follower delta (7d):  X -1 | Bluesky 7
-- Issues detected: **1** (high: 0, med: 0, low: 1)
+- Posts (last 24h): **0** (X: 0, Bluesky: 0) across 0 unique stories
+- Engagement (24h, latest snapshots): **0 likes / 0 reposts / 0 replies / 0 impressions**
+- Follower delta (24h): X 0 | Bluesky 2
+- Follower delta (7d):  X -1 | Bluesky 6
+- Issues detected: **2** (high: 1, med: 1, low: 0)
 - META posts (24h): **0**
 
 ## 1. Daily Performance Summary
-**Posts in last 24h:** 4 total — X: 2, Bluesky: 2 (2 unique stories)
-**Total engagement (latest snapshots):** 1 likes, 0 reposts, 2 replies, 0 impressions
+⚠️ **No posts in the last 24 hours.** Last post was at 2026-12-23T22:03:58.624735+00:00 (28.8h ago).
 
-**Top 3 performing posts:**
-1. [bluesky] eng=2 (L:1 R:0 Re:1 Impr:0) — [journalism/BULLETIN] Reuters: SpaceX says it throttled Ukraine’s drone forces - Politico (2026-12-23T22:03:58.624735+00:00)
-2. [bluesky] eng=1 (L:0 R:0 Re:1 Impr:0) — [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
-3. [x] eng=0 (L:0 R:0 Re:0 Impr:0) — [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
-
-**Bottom 3 performing posts:**
-1. [x] eng=0 (L:0 R:0 Re:0 Impr:0) — [journalism/BULLETIN] Reuters: SpaceX says it throttled Ukraine’s drone forces - Politico (2026-12-23T22:03:58.624735+00:00)
-2. [x] eng=0 (L:0 R:0 Re:0 Impr:0) — [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
-3. [bluesky] eng=1 (L:0 R:0 Re:1 Impr:0) — [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
+**Last 5 posts (for context):**
+- [journalism/BULLETIN] Reuters: SpaceX says it throttled Ukraine’s drone forces - Politico (2026-12-23T22:03:58.624735+00:00)
+- [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
+- [journalism/BULLETIN] Reuters: Trump says his administration will sell the Red Cross headquarters in D.C. to... (2026-12-22T20:03:51.606012+00:00)
+- [journalism/BULLETIN] NPR: The lawsuits are starting. When could we see more Epstein files? - NPR (2026-12-21T23:47:28.607779+00:00)
+- [journalism/REPORT] Associated Press: Trump Administration Proposes Paying Married Stay-at-Home Parents - The New Y... (2026-12-21T21:52:31.238132+00:00)
 
 **Follower counts:**
 - X: 71 followers, following 333 (24h delta: 0, 7d delta: -1)
-- Bluesky: 527 followers, following 1315 (24h delta: 1, 7d delta: 7)
-- Analytics last_updated: 2026-12-24T02:57:31.556171+00:00 (0.0h ago)
+- Bluesky: 528 followers, following 1318 (24h delta: 2, 7d delta: 6)
+- Analytics last_updated: 2026-12-25T02:49:19.229050+00:00 (0.0h ago)
 
-**Zero-engagement posts older than 6h (in window):** 1
-- [x] [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
+**Zero-engagement posts older than 6h (in window):** 0
 
 ## 2. A/B Test: Legacy vs Journalism Pipeline (all time)
 **legacy** — 60 posts with analytics: avg likes=0.77, reposts=0.13, replies=1.88, impressions=31.13, total-engagement=2.78
@@ -42,7 +37,7 @@ _Generated: 2026-12-24T02:57:32.954437+00:00_
 
 **Rolling 7-day trend:**
 - legacy: 0 posts in last 7d
-- journalism: 16 posts — avg likes=0.62, reposts=0.00, replies=1.00, impressions=0.00, total-eng=1.62
+- journalism: 13 posts — avg likes=0.46, reposts=0.00, replies=1.00, impressions=0.00, total-eng=1.46
 
 _Note: post_pipeline populated on 738/738 posts. post_type populated on 678/738 posts (only journalism-pipeline posts carry post_type)._
 
@@ -50,5 +45,8 @@ _Note: post_pipeline populated on 738/738 posts. post_type populated on 678/738 
 _No META posts in the last 24 hours._
 
 ## 4. Bug & Improvement Detection
-**Low severity (1):**
-- [zero_engagement_6h] x post has 0 engagement after >6h (key=x:2135593480281825385) — [journalism/REPORT] Reuters: Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’ - The New... (2026-12-23T04:28:58.209333+00:00)
+**High severity (1):**
+- [bot_silence] No posts in last 24h. Last post was 2026-12-23T22:03:58.624735+00:00 (28.8h ago).
+
+**Medium severity (1):**
+- [cross_platform_miss] Missing on x — [journalism/BULLETIN] Reuters: Trump says his administration will sell the Red Cross headquarters in D.C. to... (2026-12-22T20:03:51.606012+00:00)
