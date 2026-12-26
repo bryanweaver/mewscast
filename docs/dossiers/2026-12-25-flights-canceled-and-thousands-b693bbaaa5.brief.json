@@ -1,0 +1,127 @@
+{
+  "story_id": "2026-12-25-flights-canceled-and-thousands-b693bbaaa5",
+  "headline_seed": "Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News",
+  "brief": {
+    "story_id": "2026-12-25-flights-canceled-and-thousands-b693bbaaa5",
+    "consensus_facts": [
+      "Winter storms disrupted Christmas travel across the US, causing flight delays, cancellations, flooding and power outages (BBC, NBC, Al Jazeera, Time).",
+      "A Delta Air Lines plane carrying 190 passengers slid off an icy taxiway at Minneapolis-Saint Paul International Airport with no injuries reported (BBC, NBC, Al Jazeera).",
+      "On Christmas Day (Friday), more than 400 flights were canceled in the US, with figures for delays reported in the range of roughly 2,000 to 3,100 (BBC, NBC, Al Jazeera, Time).",
+      "Roughly 185,000 to 200,000 customers were without power, with Maine among the hardest-hit states (BBC, NBC, Al Jazeera, Time).",
+      "Georgia Governor Brian Kemp declared a state of emergency over flooding after heavy rainfall in southern Georgia (NBC, Al Jazeera).",
+      "The AAA forecast that more than 121 million Americans (approximately 121.46 million) would travel at least 50 miles from home during the holiday period (BBC, Al Jazeera, Time).",
+      "Around 8 million of those travelers were projected to fly, with more than 305,000 flights scheduled for the week (BBC, Al Jazeera, Time).",
+      "Environment Canada issued orange-level winter storm, blizzard and wind warnings across multiple provinces including Ontario, Manitoba, New Brunswick, Newfoundland and Labrador, Nunavut and Quebec, plus coastal flooding warnings (BBC).",
+      "Power companies Con Edison and PSEG brought in extra crews to respond to outages across New York and New Jersey (BBC).",
+      "Connecticut experienced significant flooding and was among the hardest-hit Northeastern states for power outages (BBC, Al Jazeera, NBC).",
+      "A strong El Ni\u00f1o pattern was cited as a factor intensifying the weather, with a notably mild, snow-free early winter season (Al Jazeera, Time).",
+      "Forecasters warned of additional storm systems and continued hazardous travel over the weekend and into the following week (Al Jazeera, Time)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Number of flight delays on Christmas Day (Friday)",
+        "positions": {
+          "BBC News": "More than 2,600 flights originating from or bound for the US delayed as of Friday afternoon, 400 cancelled",
+          "news.google.com (NBC)": "More than 3,100 delayed Friday, more than 400 canceled",
+          "Time Magazine": "Over 2,000 delayed and 400 cancelled on Christmas Day"
+        }
+      },
+      {
+        "topic": "Thursday (Christmas Eve) flight cancellation/delay counts",
+        "positions": {
+          "BBC News (Article 2)": "Nearly 800 flights cancelled on Christmas Eve",
+          "BBC News (Article 5)": "More than 1,200 flights cancelled and more than 6,800 delayed on Thursday",
+          "Al Jazeera English": "More than 700 cancelled and 7,600 delayed on Thursday; day before, delays surpassed 10,000"
+        }
+      },
+      {
+        "topic": "Power outage totals and distribution",
+        "positions": {
+          "BBC News (Article 2)": "About 150,000 without power as of 16:00 EST; more than 200,000 at midday, including 100,000+ in Maine, 22,000 in Connecticut, 11,000 in New York",
+          "BBC News (Article 5)": "About 185,000 as of 20:00 EST; 39,000+ in Connecticut, almost 29,000 in Maine, 12,000 in New York",
+          "news.google.com (NBC)": "More than 200,000 Friday morning, 90,000+ still out by nightfall; 118,000 in Maine Friday morning dropping to 56,000, nearly 11,000 in Connecticut",
+          "Al Jazeera English": "Upwards of 200,000 late Thursday; Connecticut hardest-hit with 45,000+",
+          "Time Magazine": "Close to 200,000 in the region, most in Maine"
+        }
+      },
+      {
+        "topic": "Storm-related deaths",
+        "positions": {
+          "Al Jazeera English": "Two deaths attributed to the storm, one in Minnesota and one in Texas (tornado in southeast Texas killed at least one on Tuesday)",
+          "BBC News / NBC / Time": "No death toll reported",
+          "Al Jazeera English (Minnesota)": "State police counted 290 vehicles off the road and one fatal crash over 41 hours"
+        }
+      },
+      {
+        "topic": "Which coast/region is emphasized",
+        "positions": {
+          "Al Jazeera English": "Detailed on Northeast flooding, Midwest blizzards, Florida Panhandle and New England river flooding",
+          "Time Magazine": "Frames as a cross-country/both-coasts storm with West Coast King Tides and Pacific Northwest snow forecasts",
+          "news.google.com (NBC)": "Covers both East Coast and West Coast, including a Pacific Coast Highway landslide in California"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "NPR": "Headline-only in this dossier ('The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads'). The playful holiday-song framing centers on traveler inconvenience rather than casualties or power loss. No body text available to corroborate claims.",
+      "BBC News (Article 2)": "Leads with scale \u2014 'thousands without power and travel disrupted on Christmas Day.' Emphasizes numbers (150,000 outages, 2,600 delays), the record-busy travel season framing from the FAA, and gives substantial attention to Canadian weather impacts. Neutral, data-forward wire tone.",
+      "BBC News (Article 5)": "An earlier Christmas Eve-dated piece leading on 'flight chaos and flood warnings.' More scene-setting and human texture (Howard Beach flooding, ponchos in NYC, downed trees in Queens), quotes an NWS meteorologist explaining the 'two-sided storm system,' and highlights official guidance (Gov. Hochul, basement-apartment warnings). Heavier on Canada coverage than the US outlets.",
+      "NBC News (Article 3)": "Minimal substantive body text \u2014 a video segment description. Leads narrowly on the Delta taxiway incident and generic 'thousands delayed, hundreds cancelled' framing. The bulk of the page is privacy/cookie boilerplate, so framing is thin and incident-focused.",
+      "Al Jazeera English": "Most comprehensive, structured as an explainer with Q&A subheads (worst airports, Midwest, flooding, casualties, power, travel volume, outlook, next storm). Uniquely surfaces the death toll (two deaths), evacuations along the Yantic River in Connecticut, dam-failure risk, the fatal Minnesota crash, Florida Panhandle flooding, and the El Ni\u00f1o attribution. Most casualty- and consequence-forward of all outlets.",
+      "news.google.com (NBC)": "The headline-seed NBC article, updated on Christmas Day. Leads on the storm 'stretching into Christmas Day' with specific Friday figures (400+ canceled, 3,100+ delayed, 90,000 still without power). Strong on granular regional detail \u2014 Erie County snow, Maine outage recovery numbers, Georgia flooding, California PCH landslide, San Francisco coastal flood warning. Note: page is cluttered with unrelated 'For Subscribers' promotional links.",
+      "Time Magazine": "Frames the event as a 'cross-country storm' hitting both coasts, uniquely tying in the West Coast's earlier Pacific storms and King Tides. Emphasizes the El Ni\u00f1o / mild-winter context and leads forward on the 'more bad weather on the way' angle for Pacific Northwest and California snow. Consequence-and-context oriented."
+    },
+    "primary_source_alignment": [
+      "No primary sources (official NWS advisories, FAA statements, FlightAware data exports, or state emergency declarations) were included in the dossier, so no direct report-versus-document comparison is possible.",
+      "All outage and flight figures trace to the same two tracking services \u2014 PowerOutage.us and FlightAware \u2014 meaning the numerical 'consensus' rests on shared third-party sources sampled at different times, not independent corroboration."
+    ],
+    "missing_context": [
+      "Flight and outage figures are snapshots taken at different hours (midday vs. 16:00 EST vs. 20:00 EST vs. Friday morning vs. Friday night), which explains most of the apparent numerical disagreement; no outlet reconciles the timestamps for the reader.",
+      "Only Al Jazeera reports a death toll (two deaths plus a fatal Minnesota crash); the other outlets omit casualties entirely, leaving the human cost underreported in most coverage.",
+      "FlightAware and PowerOutage.us are the single underlying data sources behind nearly all the numbers across outlets \u2014 effectively one source each for flights and power, not independent verification.",
+      "No outlet provides restoration timelines or utility estimates for when power would be fully restored in Maine or Connecticut.",
+      "The economic cost of the disruption, airline refund/waiver policy details beyond a brief Al Jazeera mention, and any federal response are largely absent.",
+      "NPR and NBC News (Article 3) provided essentially no usable body text, so their framing could not be fully assessed against the fuller reports.",
+      "No apparent instruction-injection attempts were detected in any article body; the NBC (Article 3) and news.google.com bodies contained boilerplate privacy/subscriber text that is noise, not injection."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Five outlets with full body text corroborate the same core event with broadly consistent framing \u2014 this is a straightforward weather-disruption story. The numerical differences are almost entirely attributable to different measurement timestamps rather than genuine editorial divergence, and there is no primary source to contradict, so a clean REPORT fits better than a META.",
+    "confidence": 0.82
+  },
+  "articles": [
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dDhGRWRsaw?oc=5",
+      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - NPR"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day - BBC"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVExzYVlkazBNREUwOWdZYWtER2RBSTR4SS1UbFJ0RUFsdGotNGl4NU0xaHAyOXVVTVRmWTVvOFNQc0k0Zmk2THRQWXN3NldvcnMtelhLcXp3dnhNRG8xNXAzdlMxck5Jb2hyc1NJV2JUYzFHN21FWEZmZFJnTC1qWS16UjIxbm5nOHJUb1BNQW95SkRseTZjbnY5bEVJb1dEalVuUWhnMDNzeVpUNElwU2ZsQQ?oc=5",
+      "title": "Winter storm delays thousands of flights on Christmas Eve - NBC News"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5",
+      "title": "Christmas travel disrupted as storms, floods hit US: What\u2019s the latest? - Al Jazeera"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US - BBC"
+    },
+    {
+      "outlet": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5",
+      "title": ""
+    },
+    {
+      "outlet": "Time Magazine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNV1pBNENLWVRWVXR4bWdadTRyNmktR0NXczlocGZBNWpRQkM5bGZGWkNsNXBwOEhqR1dpNTd1MFRrV0ZLV0dJTjJvZVJCR25kSzdYQTdfVk9kQTN3bjBTLWVIZ1AtY0phUVFnWk9LVWNXSHdaY1RN?oc=5",
+      "title": "Cross-Country Storm Disrupts Christmas Travel\u2014And More Bad Weather Is On the Way - Time Magazine"
+    }
+  ]
+}
