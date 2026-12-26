@@ -1,6 +1,6 @@
 {
   "account": "mewscast",
-  "last_updated": "2026-12-25T02:49:20.081566+00:00",
+  "last_updated": "2026-12-26T02:41:02.712676+00:00",
   "since_id": "2120613228862718057",
   "items": [
     {
@@ -651,10 +651,10 @@
     }
   ],
   "last_run": {
-    "finished_at": "2026-12-25T02:49:20.081566+00:00",
+    "finished_at": "2026-12-26T02:41:02.712676+00:00",
     "request_counts": {
       "get_me": 1,
-      "get_quote_tweets": 2,
+      "get_quote_tweets": 3,
       "get_users_mentions": 1
     },
     "rate_limit_headers": [
@@ -663,7 +663,7 @@
         "error": false,
         "headers": {
           "x-rate-limit-limit": "75",
-          "x-rate-limit-reset": "1798167859",
+          "x-rate-limit-reset": "1798253761",
           "x-rate-limit-remaining": "73"
         }
       },
@@ -672,7 +672,7 @@
         "error": false,
         "headers": {
           "x-rate-limit-limit": "450",
-          "x-rate-limit-reset": "1798167860",
+          "x-rate-limit-reset": "1798253762",
           "x-rate-limit-remaining": "449"
         }
       },
@@ -681,7 +681,7 @@
         "error": false,
         "headers": {
           "x-rate-limit-limit": "75",
-          "x-rate-limit-reset": "1798167860",
+          "x-rate-limit-reset": "1798253763",
           "x-rate-limit-remaining": "74"
         }
       },
@@ -690,8 +690,17 @@
         "error": false,
         "headers": {
           "x-rate-limit-limit": "75",
-          "x-rate-limit-reset": "1798167860",
+          "x-rate-limit-reset": "1798253763",
           "x-rate-limit-remaining": "73"
+        }
+      },
+      {
+        "method": "session",
+        "error": false,
+        "headers": {
+          "x-rate-limit-limit": "75",
+          "x-rate-limit-reset": "1798253763",
+          "x-rate-limit-remaining": "72"
         }
       }
     ],
