@@ -1,0 +1,43 @@
+{
+  "story_id": "2026-12-27-potential-nor-easter-could-6dad2aa179",
+  "headline_seed": "Potential nor'easter could cause another holiday travel headache - CBS News",
+  "brief": {
+    "story_id": "2026-12-27-potential-nor-easter-could-6dad2aa179",
+    "consensus_facts": [],
+    "disagreements": [],
+    "framing_analysis": {
+      "CBS News": "Two CBS entries appear in the dossier. The headline-only entry (Article 1) frames a potential nor'easter as a 'holiday travel headache,' emphasizing disruption and recency ('another'). The full-text CBS Minnesota forecast (Article 3) by Brogan Maxwell leads with mild, above-average temperatures for Minnesota \u2014 an afternoon high near freezing Sunday, isolated slick spots possible during the Monday evening commute with improvement expected Tuesday, and New Year's temperatures in the upper 30s nearing 40. Only in its appended 'More from CBS News' links does the Minnesota piece reference the Monday nor'easter, wind and flood watches in the Philadelphia area, and a NEXT Weather Alert \u2014 framing the storm as a regional (Northeast) event distinct from the comparatively calm Minnesota outlook.",
+      "The New York Times": "The only NYT entry (Article 2) is headline-only and entirely off-topic \u2014 an Athletic sports feature about elite soccer clubs and strikers obsessed with 'potential over potency.' It shares the keyword 'potential' with the story seed but has no bearing on the nor'easter and contributes no relevant reporting."
+    },
+    "primary_source_alignment": [
+      "No primary source was located for this story (no NWS advisory, bulletin, or official forecast product). No alignment assessment is possible."
+    ],
+    "missing_context": [
+      "Single-relevant-source limitation: Of three dossier articles, only one (CBS Minnesota, Article 3) has substantive body text, and it is a localized Minnesota forecast rather than coverage of the headline nor'easter itself. The seed headline's claim about a holiday-travel-disrupting nor'easter is not corroborated by any retrievable body text; it exists only as a headline label.",
+      "The NYT entry (Article 2) is an unrelated sports article mistakenly included in the dossier and provides no corroboration.",
+      "No storm track, timing, affected regions, snowfall/rain totals, or travel-impact figures for the nor'easter are present in any body text \u2014 only passing references in the Minnesota piece's related-links footer to Philadelphia-area wind/flood watches and a Monday nor'easter.",
+      "No official source (National Weather Service, FAA/airline advisories, or state emergency declarations) is quoted or linked in any article body.",
+      "No apparent instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "Only one dossier article carries substantive body text, and it is a tangential Minnesota forecast rather than direct reporting on the headline nor'easter; the core claim is time-sensitive but single-sourced at the headline level, warranting a hedged same-day bulletin rather than a full REPORT or META.",
+    "confidence": 0.3
+  },
+  "articles": [
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+      "title": "Potential nor'easter could cause another holiday travel headache - CBS News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTdCam9KdWhOVTRqTm01d0tjbmljTVJXcEE2emtiNTZuNjlNd084VUpUWUsyWnE0c2ZZcl9ROUdiWXNTeEsyNDJkMTZmWWUzOHRYT0p5Tk84bW5UZmluZmNGQW4xYUhvR1NWYVZlUHZDTEpsdHh1ODdUOTRqSTVRaEczd05NWkhHUWVhUjhGTkxLeHJkX3dGa2NySU5wSW1uWnc?oc=5",
+      "title": "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic - The New York Times"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjJmc1pxTkFFM1U1eHJ6a2xLUmZ5Sk52TzRuNENXd1I5Y3JGaktILVRyY1dhM2FOTENwSEVTXzhFOUVuWVRqYWJMaXllUU1RVEE1eFZMVkFQSFpTbXozMjljT2FLN29RUGRRX0Z0YktmTnl6SEhqbHh0Y2ozcGljcTdwb2pCUF9HOGs2TDEzeGNIeHJuZnMzOWRvVllwcjBpQVQxTg?oc=5",
+      "title": "Above-average temperatures Sunday, potential slick spots Monday - CBS News"
+    }
+  ]
+}
