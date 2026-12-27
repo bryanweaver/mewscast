@@ -1,0 +1,90 @@
+{
+  "story_id": "2026-12-26-lawmakers-warn-trump-administration-cfff63f5f0",
+  "headline_seed": "Lawmakers warn Trump administration against military intervention in Cuba - Politico",
+  "brief": {
+    "story_id": "2026-12-26-lawmakers-warn-trump-administration-cfff63f5f0",
+    "consensus_facts": [
+      "A growing, bipartisan group of US lawmakers is warning the Trump administration against military intervention in Cuba; this framing appears in the full-text bodies of Al Jazeera and Bloomberg and across the headlines of CBS News, Politico, USA Today, and The Washington Post.",
+      "Mike Waltz, the outgoing US ambassador to the United Nations and Trump's newly appointed White House press secretary, described Cuba's communist government as 'shaky' and the most diplomatically isolated it has ever been in a video posted to X on Saturday (confirmed by both Al Jazeera and Bloomberg body text).",
+      "The warnings come as the Trump administration escalates pressure on Cuba through economic sanctions, diplomatic isolation, and increasingly forceful rhetoric (reported by Al Jazeera; echoed at headline level by multiple outlets referencing military buildup)."
+    ],
+    "disagreements": [
+      {
+        "topic": "How the escalation is characterized in headlines",
+        "positions": {
+          "The Washington Post": "Frames it as a potential 'preemptive strike' on Cuba.",
+          "Politico": "Frames it as 'military intervention.'",
+          "CBS News": "Frames it as a 'military operation against Cuba.'",
+          "Al Jazeera English": "Frames it as 'military action,' emphasizing a 'growing and bipartisan' group of lawmakers.",
+          "USA Today": "Uses two framings: one headline on lawmakers warning against 'military action,' a separate headline emphasizing 'Military tankers, warship stoke fears of Trump invasion of Cuba.'"
+        }
+      },
+      {
+        "topic": "Whether opposition to intervention is universal",
+        "positions": {
+          "Al Jazeera English": "Reports opposition is NOT universal, citing Republican Rep. Carlos Gimenez of Florida signaling support for an aggressive approach and calling Cuba a national security threat.",
+          "Bloomberg": "Body text notes some Republican lawmakers warn against an attack but does not detail the pro-intervention camp (truncated body)."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg": "Only a short usable snippet survives the page boilerplate. Leads on Waltz calling Cuba 'shaky' and 'isolated' and frames the story around escalating US pressure and military buildup, noting 'some Republican lawmakers warn against an attack.' Wire-neutral tone; centers the administration's messaging (Waltz's video) rather than the congressional pushback.",
+      "CBS News (lean-left)": "Headline-only in this dossier. Frames the story as lawmakers warning against a 'military operation against Cuba' \u2014 emphasizes the congressional warning as the lead.",
+      "Al Jazeera English (international)": "The richest body text. Leads on the 'growing and bipartisan' lawmaker opposition, foregrounding the argument that force without congressional authorization would be 'blatantly illegal.' Quotes named critics across parties: Republican Sen. Bill Cassidy, Democratic Rep. Jim Himes, Democratic Sen. Ruben Gallego, and former Trump official Joe Kent. Notably provides balance by also quoting pro-intervention Rep. Carlos Gimenez and Cuba's charge d'affaires Lianys Torres Rivera. Contextualizes against prior 2026 US interventions in Venezuela and Iran.",
+      "Politico (specialized)": "Headline-only in this dossier (the headline seed). Frames the story as lawmakers warning 'against military intervention in Cuba' \u2014 congressional-warning lead.",
+      "USA Today (lean-left)": "Two headline-only entries. One mirrors the consensus 'lawmakers warn against military action' frame; the second is more alarm-forward, emphasizing physical military assets ('Military tankers, warship') that 'stoke fears of Trump invasion of Cuba.'",
+      "The Washington Post (lean-left)": "Headline-only. Uses the sharpest legal/military characterization: 'preemptive strike,' which connotes an unprovoked first-strike framing more pointed than 'intervention' or 'action.'"
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. The underlying social-media posts referenced (Waltz's X video, and posts by Cassidy, Himes, Gallego, Kent, and Gimenez) and any Trump remarks were not provided as primary documents, so no alignment check against source documents is possible."
+    ],
+    "missing_context": [
+      "Single-substantive-source limitation: Only Al Jazeera English provided a full, detailed body; Bloomberg's body survived only as a short takeaway snippet. The four other outlets (CBS News, Politico, USA Today x2, The Washington Post) are headline-only. Detailed quotes and the named list of lawmakers come essentially from Al Jazeera alone and should not be read as multi-outlet consensus.",
+      "No outlet in the retrievable text quantifies the US military buildup (number of ships, tankers, or troops) despite USA Today's headline referencing 'tankers, warship'; the actual force posture is not detailed in any available body.",
+      "No available body text explains the legal mechanism or specific War Powers / congressional authorization requirements lawmakers are invoking beyond general 'illegal without authorization' assertions.",
+      "The indictment against former Cuban President Raul Castro that Waltz reportedly hinted at as a possible predicate for action is mentioned only by Al Jazeera and is not corroborated or detailed elsewhere.",
+      "No outlet provides the Cuban government's full official position beyond the charge d'affaires quote in Al Jazeera, nor any response from the White House to the lawmaker warnings.",
+      "No official count or roster of how many lawmakers (or which party breakdown) make up the 'growing bipartisan' group is provided by any source."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Six outlets cover the same event but with materially different headline framings ranging from 'military action' to 'preemptive strike' to 'fears of invasion,' while only one outlet (Al Jazeera) supplies substantive body detail \u2014 making the divergence in emphasis, not the facts themselves, the real story.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzY4MXJkUFRwTVk2UE11cUt0a0JTdmVJbG1iV2tXY0ZpS2tZT0YwdjYyTEFFWkJWcmJuR1h3cFd1QW5uUl9ELXpCMHlfcDFTbXkzTnpDWHVLQ05yLWs3S25mUkdTZG5hQkJicW0yTjctancxLU92WGhmbk53eU1NdndRUVFVT2k1NnM5TWxpV1RJeDhidXN4RldfY3dhb3FQV1pYTklSajVDaG5NQTdheFhTbw?oc=5",
+      "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows - Bloomberg.com"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN0ZjMGZlTUUtckhWZERfa0tVcFNGbThYcW9QWVpwTGxHWXFtZUlvQzM2RkJkQ0ZsTGY2dlA1ZHFiYllBNlZ6RFpVRTlfV0tsdVF6TXdTTHo4MlpJX0RNcnp4QjVHWWxoVG9aQ1IyTXFwcG1wamNNbEVsSVNOR1E?oc=5",
+      "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba - CBS News"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT1RGXzhxaXVXTGFnU1lFV0lNS2VQYmRfREdkYWp1RW1JVnFrUXp5UUMtM3gwa2loVmlrMFhEZW03SzJldXZfdTZ4M19neGpBWDIwdkp1Qjh3WjNYTW1xOFd5dzBlbEFrTWJWNDNwT0tsQjExdHZJSXlQYmJTTGJCaA?oc=5",
+      "title": "Lawmakers warn Trump administration against military intervention in Cuba - Politico"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkpJeVBGa1VGeWF2VkNMNksxeUFJMkppZnZSY2pRWFVEUlgyVjJKLVZNX3RJSHltRWdKdWoyemVEMHNOanZXOTlDcGdVSEVGWmJIRDdmMkpVbjVDVGw1WlB4TVhNdV9nQkw3bFgyYUtFWXRkY2ZOcEdhS3VlelpJSlpOVXhaa0szUjB6bGZmcWM1eS1VOU4ydzRQRmFkX1VfNmdJYkhn?oc=5",
+      "title": "Lawmakers warn against military action in Cuba - USA Today"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWi1WMlhxWU1KV3ZQeDVtd2FJcjZINU1Nd1NVME91TFljNktlNmlGbldIamZnU29SUFJXRWtJMHQ1OWNvbDF3QVJNMHlER0Vqb3pZMmVXQWJ2dWxtcUM3OFZEaGRHNVN5cU9nMFlqNVFvQUJ3Q05ybDZMb3Z2TjJFWm82dDhmSW1TV1d2QzE5ZnRyRnZjNTBnVVEzZWo1S3J3a0VaVzNxbkFGcWhBWkhqUGo3X2pudzA2Wkc5TE5BZjlyNVpmNWc?oc=5",
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba - The Washington Post"
+    },
+    {
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalMwTFd1Zmo0cUFqeGNNb3poclAxODFwbkZOeWlqM2E0VXZzTUg5S1Bna1pvRkpCSEVucFpWS25mdkdJT3N5d2VYWkxaVlkwd21KREJFcHBXX1ZsZE9McUVkc1kyNzBrLVVVTWNSckJyZVhteGl0Nl9LWXlyVjlCdm42TzdaYnplWVVRekpQeFFxcjdhOWhIZWRGQ0N1bllJN0E?oc=5",
+      "title": "Military tankers, warship stoke fears of Trump invasion of Cuba - USA Today"
+    }
+  ]
+}
