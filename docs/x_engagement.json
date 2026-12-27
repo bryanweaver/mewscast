@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-26T02:41:02.296619+00:00",
+  "last_updated": "2026-12-27T02:03:00.069083+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2136676639732007326",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-26T04:13:03.467567+00:00",
+      "created_at": "2026-12-26T04:13:03+00:00",
+      "topic": "Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News",
+      "dossier_id": "2026-12-25-flights-canceled-and-thousands-b693bbaaa5",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 16
+    },
     {
       "x_tweet_id": "2136544634457428457",
       "post_type": "REPORT",
@@ -14,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 22
+      "impressions": 24
     },
     {
       "x_tweet_id": "2135858981793083718",
@@ -379,55 +392,16 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 4
-    },
-    {
-      "x_tweet_id": "2131741301410267310",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-12T13:21:47.160076+00:00",
-      "created_at": "2026-12-12T13:21:46+00:00",
-      "topic": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
-      "dossier_id": "2026-12-12-russia-s-putin-agrees-32b33f899a",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 6
-    },
-    {
-      "x_tweet_id": "2131674814058582221",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-12T08:57:35.321118+00:00",
-      "created_at": "2026-12-12T08:57:34+00:00",
-      "topic": "Massive explosion rocks Serbian town home to explosives manufacturer - CNN",
-      "dossier_id": "2026-12-12-massive-explosion-rocks-serbian-f274724f43",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 81
-    },
-    {
-      "x_tweet_id": "2131641381336522761",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-12T06:44:44.357275+00:00",
-      "created_at": "2026-12-12T06:44:43+00:00",
-      "topic": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
-      "dossier_id": "2026-12-12-gunman-bearing-a-swastika-a9776aa4f8",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 9
     }
   ],
   "averages": {
     "REPORT": {
-      "count": 26,
+      "count": 24,
       "likes": 0.12,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 21.88
+      "impressions": 20.46
     },
     "BULLETIN": {
       "count": 6,
@@ -438,12 +412,12 @@
       "impressions": 8.67
     },
     "ALL": {
-      "count": 32,
-      "likes": 0.09,
+      "count": 30,
+      "likes": 0.1,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 19.41
+      "impressions": 18.1
     }
   }
 }
