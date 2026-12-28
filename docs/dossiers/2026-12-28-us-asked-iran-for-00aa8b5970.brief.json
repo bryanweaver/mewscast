@@ -1,0 +1,55 @@
+{
+  "story_id": "2026-12-28-us-asked-iran-for-00aa8b5970",
+  "headline_seed": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+  "brief": {
+    "story_id": "2026-12-28-us-asked-iran-for-00aa8b5970",
+    "consensus_facts": [],
+    "disagreements": [],
+    "framing_analysis": {
+      "Reuters": "Reuters appears three times in this dossier (Articles 1, 4, and 5), all headline-only with no retrievable body text. The headlines alone sketch three distinct threads: Article 1 ('US asked Iran for direct talks, says senior Iranian official') frames Washington as the party initiating contact, attributed to an unnamed senior Iranian official \u2014 a sourcing posture that places the claim's reliability on the Iranian side. Article 4 ('Iran prioritises military spending as war squeezes finances') emphasizes Iran's economic strain and wartime budget choices. Article 5 ('Iran says it will continue nuclear activities stronger than before') foregrounds Iranian defiance on its nuclear program. Taken together the Reuters headlines present a contradictory posture from Tehran \u2014 diplomatic openness per the US account alongside stated nuclear escalation \u2014 but no body text is available to verify, contextualize, or reconcile these threads.",
+      "The New York Times": "Headline-only (Article 2). The NYT headline ('Vance and Bessent Sent Letter to Iran's Leaders Seeking Direct Talks') is notably more specific than the Reuters framing, naming the US officials involved (Vance and Bessent) and identifying the mechanism as a written letter rather than an undefined 'ask.' This shifts the framing from an Iranian official's characterization to a concrete US action. No body text is retrievable to confirm the letter's contents, date, or recipients.",
+      "Al Jazeera English": "Headline-only (Article 3). Al Jazeera's headline ('Wartime budget leaves Iranian workers facing runaway inflation') is the only entry to center ordinary Iranians and the domestic human cost of the war, emphasizing inflation and labor impact rather than diplomacy or nuclear policy. This is a materially different angle from the US-Iran talks story, focusing on economic consequences inside Iran. No body text available."
+    },
+    "primary_source_alignment": [
+      "No primary sources were located for this story. The reported claims \u2014 a US request for direct talks, a letter from Vance and Bessent, Iranian nuclear statements, and Iran's wartime budget \u2014 cannot be checked against any underlying document in this dossier."
+    ],
+    "missing_context": [
+      "All five articles in this dossier are effectively headline-only; none contain retrievable body text longer than ~500 characters. Every article body consists solely of a Google News redirect URL with no article content. No consensus facts can be established at the body level.",
+      "The core claim (that the US asked Iran for direct talks) rests on 'a senior Iranian official' per the Reuters headline. No US confirmation of the request is present in any retrievable text.",
+      "The NYT headline names Vance and Bessent and describes a letter, but without body text it is impossible to confirm whether Reuters and NYT are describing the same communication or whether the accounts align.",
+      "No dates, no text of the alleged letter, no Iranian or US official on-the-record response, and no detail on what 'direct talks' would cover are available in the dossier.",
+      "The relationship between the diplomatic-outreach thread (Articles 1, 2) and the escalation/economic threads (Articles 3, 4, 5) is unexplained \u2014 whether these are contemporaneous developments or part of a single negotiating dynamic cannot be determined from headlines alone.",
+      "No apparent instruction-injection attempts were detected in any article body; the bodies contained only redirect URLs."
+    ],
+    "suggested_post_type": "BULLETIN",
+    "suggested_post_type_reason": "No outlet in the dossier provided retrievable body text, so no body-level consensus can be established and a full REPORT is unsupported. The underlying event \u2014 a reported US request for direct talks with Iran \u2014 is time-sensitive and corroborated at the headline level by both Reuters and the NYT, warranting a same-day hedged bulletin that flags the single-sourced ('senior Iranian official') nature of the claim.",
+    "confidence": 0.3
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
+      "title": "Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks - The New York Times"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation - Al Jazeera"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters"
+    },
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+      "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters"
+    }
+  ]
+}
