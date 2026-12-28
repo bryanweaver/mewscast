@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-27T02:03:00.069083+00:00",
+  "last_updated": "2026-12-28T02:28:35.496011+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2137300738413838784",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-27T21:33:00.214135+00:00",
+      "created_at": "2026-12-27T21:32:59+00:00",
+      "topic": "Potential nor'easter could cause another holiday travel headache - CBS News",
+      "dossier_id": "2026-12-27-potential-nor-easter-could-6dad2aa179",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 38
+    },
+    {
+      "x_tweet_id": "2137256531707969817",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-27T18:37:20.524610+00:00",
+      "created_at": "2026-12-27T18:37:20+00:00",
+      "topic": "Israel kills Hezbollah military chief in major attack in Lebanon - NPR",
+      "dossier_id": "2026-12-27-israel-kills-hezbollah-military-a488e598d0",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 29
+    },
+    {
+      "x_tweet_id": "2137034717048226135",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-27T03:55:55.803147+00:00",
+      "created_at": "2026-12-27T03:55:55+00:00",
+      "topic": "Lawmakers warn Trump administration against military intervention in Cuba - Politico",
+      "dossier_id": "2026-12-26-lawmakers-warn-trump-administration-cfff63f5f0",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 79
+    },
     {
       "x_tweet_id": "2136676639732007326",
       "post_type": "REPORT",
@@ -14,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 16
+      "impressions": 20
     },
     {
       "x_tweet_id": "2136544634457428457",
@@ -353,63 +392,24 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 17
-    },
-    {
-      "x_tweet_id": "2132071341922594983",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-13T11:13:14.965739+00:00",
-      "created_at": "2026-12-13T11:13:14+00:00",
-      "topic": "Judge orders Trump admin to resume operation of East Potomac golf course - Politico",
-      "dossier_id": "2026-12-13-judge-orders-trump-admin-7877739ed8",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 7
-    },
-    {
-      "x_tweet_id": "2132007957340860492",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-13T07:01:22.858970+00:00",
-      "created_at": "2026-12-13T07:01:22+00:00",
-      "topic": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News",
-      "dossier_id": "2026-12-13-family-of-slain-nyc-26e10bca03",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 10
-    },
-    {
-      "x_tweet_id": "2131983332741132505",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-13T05:23:32.030002+00:00",
-      "created_at": "2026-12-13T05:23:31+00:00",
-      "topic": "Midterms End With Republican Victories in Louisiana House Runoffs - The New York Times",
-      "dossier_id": "2026-12-13-midterms-end-with-republican-819320d08f",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 4
     }
   ],
   "averages": {
-    "REPORT": {
-      "count": 24,
-      "likes": 0.12,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 20.46
-    },
     "BULLETIN": {
       "count": 6,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 8.67
+      "impressions": 14.33
+    },
+    "REPORT": {
+      "count": 24,
+      "likes": 0.12,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 24.42
     },
     "ALL": {
       "count": 30,
@@ -417,7 +417,7 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 18.1
+      "impressions": 22.4
     }
   }
 }
