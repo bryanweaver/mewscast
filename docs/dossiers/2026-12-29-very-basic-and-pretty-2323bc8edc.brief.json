@@ -1,0 +1,56 @@
+{
+  "story_id": "2026-12-29-very-basic-and-pretty-2323bc8edc",
+  "headline_seed": "\u2018Very basic and pretty old\u2019: images of alleged Cuban drones leave experts sceptical over threat to US - The Guardian",
+  "brief": {
+    "story_id": "2026-12-29-very-basic-and-pretty-2323bc8edc",
+    "consensus_facts": [
+      "The U.S. military conducted a strike on Cuba in late December 2026, described by President Trump as targeting Cuba's 'offensive drone and missile program' (The Washington Post, CNBC, ABC News).",
+      "The strike prompted significant international and domestic reaction, including criticism at the UN and celebration among some Cuban Americans (The Washington Post, ABC News)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Evidence of a Cuban threat",
+        "positions": {
+          "ABC News": "Explicitly states U.S. officials 'have not yet provided any evidence that Cuba intended to carry out an imminent attack or posed any immediate threat to the U.S.'",
+          "The Washington Post": "Frames Washington as facing 'mounting pressure to justify the attack' but does not resolve the evidence question in available body text.",
+          "CNBC": "Does not address the threat-evidence question; reports the strike as a given operational fact affecting air travel."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "The Washington Post": "Leads on diplomatic fallout \u2014 the UN Secretary General's renewed condemnation and an emergency Security Council meeting where U.S. allies and adversaries criticized the strike. Frames the U.S. as on the defensive ('mounting pressure to justify'). Note: the retrievable body text is truncated/paywalled, with most of the page consisting of navigation and unrelated 'Most Read' links; only the lede paragraph is substantive. The outlet also references its own polling showing most Americans oppose the strikes.",
+      "CNBC": "Specialized/business angle. Ignores the geopolitics and casualties entirely, focusing on aviation and commercial impact: the FAA's closure of Cuban airspace to commercial flights, American Airlines pausing flights through Jan. 2 and canceling 24 flights, Southwest and Delta cancellations, and analyst commentary on fuel costs and retaliation risk. CNBC reports the strike was described by the U.S. as a 'precision strike' and provides flight data (941 flights scheduled this month vs. 1,688 a year earlier). Treats the military action as settled background context for market/operational effects.",
+      "ABC News": "Human-interest framing centered on the Cuban American community. Leads with reactions \u2014 celebrations in Miami's Little Havana ('USA! USA!' chants, flag-waving) balanced against caution from a UF historian urging restraint on regime change and noting fear among Cubans on the island. Prominently flags the absence of U.S. evidence of an imminent threat. Includes protest imagery outside the U.S. Embassy in Havana and damage photos of Havana's Shipyard military-industrial complex."
+    },
+    "primary_source_alignment": [
+      "No primary source was located for this story. The underlying claim in the headline seed \u2014 that images of alleged Cuban drones have left experts skeptical of a genuine threat \u2014 is not substantiated by any document or expert quote within the provided dossier; none of the three articles contain the drone-image analysis referenced in the headline seed."
+    ],
+    "missing_context": [
+      "The headline seed centers on expert skepticism over images of 'very basic and pretty old' alleged Cuban drones (The Guardian), but that Guardian article is NOT in the dossier \u2014 none of the three provided outlets address the drone-image analysis or expert assessments of the actual threat capability.",
+      "No outlet in the dossier provides casualty figures or confirmed physical damage assessments beyond ABC's single photo caption of the Havana Shipyard complex.",
+      "Single-source limitation: Only ABC News and CNBC provide substantial body text; the Washington Post article is almost entirely paywalled/navigation with only a one-paragraph lede, limiting corroboration. Several key details (airspace closure specifics, airline cancellation counts, Little Havana celebrations) are single-sourced and are reported in framing_analysis under the respective outlet rather than as consensus.",
+      "No outlet details what specific evidence, if any, the U.S. has offered for the 'drone and missile program' justification \u2014 a central question given the skepticism framing of the headline seed.",
+      "No legal or congressional-authorization context for the strike is provided by any outlet."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Three outlets covered the same Cuba strike through markedly different lenses \u2014 diplomatic fallout (Washington Post), aviation/commercial disruption (CNBC), and community/human reaction plus the evidence gap (ABC News) \u2014 making this a coverage-divergence story. Notably, the dossier's own headline seed about skepticism over the drone images is unsupported by any article present, which is itself worth surfacing.",
+    "confidence": 0.5
+  },
+  "articles": [
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5",
+      "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post"
+    },
+    {
+      "outlet": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VRGhPejNEYndkQWJZcFhLM3ZvdUFwbERkeGVTVG1jQjB4czlVTXVBSGFxd2VwTW5MNnVJUXo3YTBCd2FKQnJiWDlnQkptdl9GU0k2UFRBNzJDYVNnTjdlTktvT29CYnQ0VXBKZkxrcU8za2pXeUlMTzFFWUjSAYIBQVVfeXFMTzZybU9SYnE4a0pULUhLdWNQclZNZ2dvU3ZBS3YtdlZFTXI3ZUdwTTNFSjNCdXBwRE5KbWNvR2hqM3VIUnZXOFJQM1pqX3R3VUY2dWVOSDc4X2JWeDFudmhaZ2FuRnpkWl9fY01CTExPbnNVeGdJVFpnMHNEbXo1STN4dw?oc=5",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA - CNBC"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVNyRm5WNFRCSlJ2RXFKbkx4dnREOW1HcnphT3lCSVdsM1BPMnBqWXVacXpuaGhPbUpYaUYtVUhOWERKZDJTUkU2MmRMMDhoeU9rMmZFY0pwdlROQjlUeFdZVElSTmlsRkRNWXFEUURLbnVROS1VcUttLWp2cVM0UWk5UFFaNGlFV3BGbkloblFLd3JRd24yZtIBngFBVV95cUxNNDd2eXc0M3RLdHhtMVNXRkFMLVV2anl1Ukx6bTU1TEN5bXJQWGcwbUM1clZwUUZoMkpyaUhGR3V0MkJsX3ZReUowS2xlcDk2NlJ0TEZJc3NxUlZMcjFaRnBibXZkdUFnLXp2SkE2bXpJSFpYM0hWYklaMUNHU2hBejRMOWt4bjhDWlZxLUNta2paemxPVFFybnRMcG9BUQ?oc=5",
+      "title": "Cuban Americans speak out following US military strike on Cuba - ABC News - Breaking News, Latest News and Videos"
+    }
+  ]
+}
