@@ -1,0 +1,114 @@
+{
+  "story_id": "2026-12-29-live-updates-us-faces-3f785d5dc1",
+  "headline_seed": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action - AP News",
+  "brief": {
+    "story_id": "2026-12-29-live-updates-us-faces-3f785d5dc1",
+    "consensus_facts": [
+      "The UN Security Council held an emergency meeting on Tuesday, Dec. 29, 2026, to address US military strikes on Cuba.",
+      "US Ambassador to the UN Mike Waltz (also incoming White House Press Secretary) defended the strikes, saying President Trump 'was damn right' to order them.",
+      "Waltz characterized the strikes as targeting Cuba's offensive drone and missile capability posing a threat to the US homeland.",
+      "Cuba's UN Ambassador Ernesto Sober\u00f3n Guzm\u00e1n condemned the attack as 'totally illegal, unjustified, and unprovoked military aggression' and denied Cuba possessed or sought offensive weapons to attack the US.",
+      "The United Kingdom said it had not seen evidence that would justify the US military action and therefore could not support it.",
+      "France maintained its position that the strikes were a violation of international law.",
+      "China and Russia condemned the US action.",
+      "Outgoing UN Secretary-General Ant\u00f3nio Guterres characterized the strikes as a violation of international law/the UN Charter and warned of unintended consequences.",
+      "Colombia was among the few countries welcoming or defending the US strikes.",
+      "The US was isolated among the Security Council's permanent members, with its closest allies declining to defend the legality of the strikes."
+    ],
+    "disagreements": [
+      {
+        "topic": "Identity of the British Prime Minister cited",
+        "positions": {
+          "NPR": "Attributes a statement that Britain 'can't support' the strikes to Prime Minister Andy Burnham.",
+          "Axios": "Does not name a UK Prime Minister; attributes the UK position to its UN ambassador.",
+          "Bloomberg": "Does not name a UK Prime Minister (body text largely unavailable)."
+        }
+      },
+      {
+        "topic": "Number of nations expressing a position at the meeting",
+        "positions": {
+          "Bloomberg": "States the US found scant support among 31 nations that spoke.",
+          "NPR": "Does not give a total count; lists specific countries.",
+          "Axios": "Does not give a total count; refers to the 15-member Security Council."
+        }
+      },
+      {
+        "topic": "Breadth of allied/NATO opposition",
+        "positions": {
+          "Axios": "Names additional NATO/European critics \u2014 Denmark called the strikes unlawful, Greece and Latvia urged restraint.",
+          "NPR": "Focuses on UK, France, China, Russia, plus Brazil and Mexico, without listing Denmark, Greece, or Latvia.",
+          "Bloomberg": "Body text unavailable; headline frames broad criticism isolating Trump."
+        }
+      },
+      {
+        "topic": "Origin of the draft resolution",
+        "positions": {
+          "Axios": "Reports a draft resolution submitted by Columbia University economist Jeffrey Sachs calling for an end to US use/threat of force against Cuba.",
+          "NPR": "Reports the Security Council took no action; does not mention a Sachs-submitted draft.",
+          "ABC News": "Does not mention a draft resolution."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in this dossier (body returned a 503 error). Frames the story as France and the UK making a 'rare break with NATO-ally US,' emphasizing the alliance fracture angle. No body text available to analyze.",
+      "NPR": "Full body text. Leads on the Security Council 'largely condemning' the strikes and Guterres calling them a violation of international law. Gives substantial space to the human dimension \u2014 celebrations in Miami's Little Havana, protests in Havana, and a shaken Havana resident ('Juan Alberto'). Also expands into US domestic politics: Democratic fury over lack of consultation, Schumer and Kaine quotes, and Democrats' pledge to pass war powers resolutions. Presents Waltz's 'damn right' and 'Houthis of the Caribbean' framing but surrounds it with the condemnation and the human cost.",
+      "BBC News": "Headline-only (body returned a 503 error). Frames the US as defending an attack on a 'growing threat' Cuba, foregrounding fierce criticism from China and Russia. Marked wire-derived. No body text available to analyze.",
+      "Axios": "Full body text. Sharpest 'US isolated' framing: leads with the US standing 'alone among' the Security Council's five permanent members and a 'defiant' ambassador 'lashing out.' Emphasizes 'allies and foes unite.' Most detailed on the breadth of opposition (adds Denmark, Greece, Latvia) and uniquely surfaces the Jeffrey Sachs draft resolution and the General Assembly veto-override path. Includes the combative Waltz\u2013Cuba exchange ('the truth hurts'; Cuba invoking US history of arming Nicaraguan rebels deemed unlawful by the ICJ). 'Why it matters' frame warns of a 'wider war in America's backyard.'",
+      "Bloomberg": "Body text almost entirely boilerplate/navigation chrome; only a short lede is usable. That lede frames the US as having 'scant support' among 31 nations that spoke, 'further isolating the president' hours before he was to meet Western Hemisphere leaders. Headline emphasizes Trump being 'Isolated.' Limited substantive body content to analyze.",
+      "ABC News": "Full body text, live-blog format. Leads with Trump's own social-media framing of a 'precision strike' and his 'locked and loaded' warning. Uniquely surfaces that Waltz conceded there was no 'red-hot letter' signaling an imminent threat and that he cited only long-term surveillance when pressed for evidence. Also uniquely includes Nikki Haley's X post criticizing the strike from within Trump's own party. Balances Waltz's defense with Cuba's condemnation and the evidence gap.",
+      "The Washington Post": "Headline-only in this dossier (body is just an RSS link stub). Headline frames the UN chief, US allies, and rivals all criticizing the strikes at the emergency meeting. No body text available to analyze."
+    },
+    "primary_source_alignment": [
+      "No primary source (official UN meeting transcript, draft resolution text, or State Department report) was located for this story. Waltz was photographed holding a State Department report (per NPR/AP caption), but its contents are not in the dossier and cannot be verified against reporting.",
+      "The Jeffrey Sachs draft resolution referenced by Axios is not included as a primary source and could not be cross-checked."
+    ],
+    "missing_context": [
+      "No outlet in the dossier provides a casualty count or damage assessment from the strikes themselves \u2014 the UN diplomatic reaction is covered, but the human/physical toll of the Monday strikes is not quantified.",
+      "No outlet publishes or details the contents of the State Department report Waltz brandished; the actual evidence the US claims to have remains undisclosed in these sources.",
+      "The strikes' legal authorization under US domestic law is referenced only via Democratic objection (NPR); no outlet details any administration legal justification memo.",
+      "Reporting references a prior 'Iran war' that started in February after similar unconsulted strikes (NPR), but no outlet provides context on that precedent or its outcome.",
+      "Only Axios names the Denmark/Greece/Latvia positions and the Sachs resolution; with Reuters, BBC, and Washington Post body text unavailable, these details are effectively single-sourced and could not be corroborated.",
+      "No primary source (UN transcript or resolution text) was available, so all quotes and vote/action status rely on secondhand outlet summaries."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple full-text outlets (NPR, Axios, ABC, plus Bloomberg's lede) covered the same emergency meeting with materially different emphases \u2014 NPR foregrounds human cost and US domestic fallout, Axios the allied isolation and resolution mechanics, ABC the evidence gap and Haley's intra-party dissent \u2014 making this a coverage-comparison story rather than a straight REPORT. Three of seven outlets were headline-only, so the brief must flag which striking details (Sachs resolution, extra NATO critics) are effectively single-sourced.",
+    "confidence": 0.72
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN - Reuters"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting - NPR"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tb0Y5YVFMaFVRenprRFFiMW43MGZ2X3pMMFdEVUc3Wjd3MU90TkxkUDlrX245RGg5TWF4eUxQRGNfelo1NmxFd2taQ0pMd21PR2NwWnNR?oc=5",
+      "title": "US defends attack on 'growing threat' Cuba after fierce criticism from China and Russia at UN - BBC"
+    },
+    {
+      "outlet": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkhIM25URE5zelZMX2gyX1A0N1VRVUhSTVVDaDFCZkI3RXBlQWgybjhWTFJidmFKZzZDRkpfczVJRU9RVEpPOFdZY3VQcEFmWmgwWkhtTFBZcVJxSW93S21EZGUySngxNjY1c2NldEpRall4bWQzOHZEVFZPcnFiZlhBYy1LOXdHamc?oc=5",
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes - Axios"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzQ5YlN4VnBWYThiX2piTGhXbHg3MHpVUFdUS1UwdVY4c2JYY196bk9NVkxZNG5aY0dNX3RrWDZTV0hYbFRKWmh0NWkyaENiWkVpZ3JNY0dpVXc3TnN6eGg4VnJiYVZJb2VNYXlWckJjNDZrT3FQQ1RoZFpsLTRxVEE5M1RVQTdzbjlZSzZIQWtGZ1JiMEN0NGctZGd5ZDU4cWE4S3hEZXRMbUN5S3UwSw?oc=5",
+      "title": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated - Bloomberg.com"
+    },
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFhyZlVzdlJ4S0xISDZyZmFjTnBCZEkyNmtUcWxYRm5SRDQzUFkzeTRQdElKXzN6YXY5TDViM2t3VDVScUJ3Ym53MGFVOHRpTXB0RlpCR21fMmtYcnQ1VWE2TW5jN05jMHF5WkNQcU5USGpPTkE5dXh0ZGp3Qi13STVRWTZTR0J6SU5HT0tMVWVqSWRBQmdsbFNGdG1sMDJBOGpkTlVXRFFXUGg5VHc?oc=5",
+      "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5",
+      "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post"
+    }
+  ]
+}
