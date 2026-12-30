@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-29T04:28:25.847163+00:00",
+  "last_updated": "2026-12-30T03:06:21.232974+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2138044939644633561",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-29T22:50:11.676901+00:00",
+      "created_at": "2026-12-29T22:50:11+00:00",
+      "topic": "Live updates: US faces criticism at UN over Cuba strike, but Security Council takes no action - AP News",
+      "dossier_id": "2026-12-29-live-updates-us-faces-3f785d5dc1",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 9
+    },
+    {
+      "x_tweet_id": "2138016825145250187",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-29T20:58:28.670560+00:00",
+      "created_at": "2026-12-29T20:58:28+00:00",
+      "topic": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US - The Guardian",
+      "dossier_id": "2026-12-29-very-basic-and-pretty-2323bc8edc",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 12
+    },
     {
       "x_tweet_id": "2137402978571079822",
       "post_type": "BULLETIN",
@@ -66,7 +92,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 21
+      "impressions": 22
     },
     {
       "x_tweet_id": "2136544634457428457",
@@ -340,50 +366,24 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 18
-    },
-    {
-      "x_tweet_id": "2132829491705606541",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-15T13:25:51.974179+00:00",
-      "created_at": "2026-12-15T13:25:51+00:00",
-      "topic": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
-      "dossier_id": "2026-12-15-india-us-agree-to-33d5861aef",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 5
-    },
-    {
-      "x_tweet_id": "2132792934559060121",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-15T11:00:36.032556+00:00",
-      "created_at": "2026-12-15T11:00:35+00:00",
-      "topic": "Judge tosses charges against James Comey - Axios",
-      "dossier_id": "2026-12-15-judge-tosses-charges-against-302509f182",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 10
     }
   ],
   "averages": {
-    "BULLETIN": {
-      "count": 7,
-      "likes": 0.0,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 12.86
-    },
     "REPORT": {
-      "count": 21,
+      "count": 22,
       "likes": 0.14,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 25.9
+      "impressions": 25.27
+    },
+    "BULLETIN": {
+      "count": 6,
+      "likes": 0.0,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 14.17
     },
     "ALL": {
       "count": 28,
@@ -391,7 +391,7 @@
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 22.64
+      "impressions": 22.89
     }
   }
 }
