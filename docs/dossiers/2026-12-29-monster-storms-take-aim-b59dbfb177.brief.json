@@ -1,0 +1,73 @@
+{
+  "story_id": "2026-12-29-monster-storms-take-aim-b59dbfb177",
+  "headline_seed": "Monster storms take aim at California with huge amounts of rain and snow possible - AP News",
+  "brief": {
+    "story_id": "2026-12-29-monster-storms-take-aim-b59dbfb177",
+    "consensus_facts": [
+      "A series of storms described as atmospheric rivers was forecast to bring several days of heavy rain and snow to California starting Tuesday, Dec. 29, 2026.",
+      "By late in the week, some California locations could see 6 to 12 feet of snow, per the National Weather Service.",
+      "NWS meteorologist Zack Taylor said some mountain communities would be effectively cut off for a week after the storm due to the snow amount and duration.",
+      "Southern California faced a considerable flood risk, with rainfall predicted up to 7 inches in parts of the state.",
+      "Mudslides were possible along hillsides with burn scars from previous wildfires, per Taylor.",
+      "Death Valley National Park was under a flood watch, with 1 to 2 inches of rain possible against an annual average precipitation of about 2.2 inches.",
+      "On Monday, just north of the Northern California town of Weed, about a dozen empty railcars derailed and several toppled off a bridge amid high winds, with no injuries.",
+      "A nor'easter hit the East Coast, leaving residents from North Carolina to Maine with power outages, floods and hours stuck on frozen highways; the system moved into the Canadian Maritimes.",
+      "Hundreds of thousands of customers remained without power, including many in Virginia, where Gov. Abigail Spanberger declared a state of emergency.",
+      "Flash floods inundated some New Jersey communities on Monday, Dec. 28, 2026.",
+      "Both articles are AP-sourced and share bylines (John Raby appears in both)."
+    ],
+    "disagreements": [
+      {
+        "topic": "East Coast storm death toll",
+        "positions": {
+          "ABC News": "at least four people dead, all from falling trees",
+          "news.google.com (AP)": "at least five people dead"
+        }
+      },
+      {
+        "topic": "Peak wind gusts in the Bay Area / Sierra",
+        "positions": {
+          "ABC News": "widespread gusts over 50 mph, with Sierra Nevada gusts approaching hurricane strength",
+          "news.google.com (AP)": "gusts reaching 90 mph possible in the San Francisco Bay Area"
+        }
+      },
+      {
+        "topic": "Power outage figures",
+        "positions": {
+          "ABC News": "more than 500,000 customers without power Tuesday afternoon; more than 160,000 in Virginia",
+          "news.google.com (AP)": "hundreds of thousands without power, no specific national figure given"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "ABC News": "Carries the AP story (byline John Raby) with a human-interest lean, dedicating significant space to the Kwiatkowski family stranded over 10 hours on a West Virginia interstate. Leads with the dual-coast threat, emphasizes East Coast recovery and casualties (four dead from falling trees, itemized by county), and the frozen-highway ordeal. Reports national power outage figure of 500,000+. Text appears truncated and includes site navigation cruft.",
+      "news.google.com (AP)": "Carries a later-updated AP version (bylines Christopher Weber and John Raby) that leads more squarely on California. Emphasizes concrete local impacts: cancellation of the downtown LA New Year's celebration, the Rose Parade/Rose Bowl proceeding as planned, closure of a 50-mile stretch of Highway 1 in Big Sur, LA Mayor Nithya Raman's evacuation warnings for Palisades/Hurst/Sunset burn areas, and an avalanche watch for the eastern Sierra. Includes a 'business as usual' angle via Caples Lake Resort owners in Kirkwood. Reports five dead and 90 mph Bay Area gusts."
+    },
+    "primary_source_alignment": [
+      "No primary source (e.g., official NWS bulletin or state emergency declaration text) was located for this story. Both articles attribute forecast details to the National Weather Service and meteorologist Zack Taylor, but the underlying NWS products are not in the dossier."
+    ],
+    "missing_context": [
+      "Both dossier articles are AP-sourced (shared byline John Raby), so this is effectively a single wire source carried by two outlets, not two independent reports; discrepancies (four vs. five dead, outage figures) reflect different update timestamps of the same wire rather than independent reporting.",
+      "The death toll difference is likely a function of the ABC version being earlier and the Google/AP version being updated (2:11 AM UTC Dec. 30); neither explains the revision.",
+      "No independent, non-AP outlet is present in the dossier to corroborate any California or East Coast figures.",
+      "Neither article quantifies how many people are under evacuation orders versus warnings in Los Angeles beyond the '200 particularly vulnerable properties' figure.",
+      "No casualty or damage totals from the California storm itself (as opposed to the East Coast nor'easter) are reported, consistent with the storm being incoming/ongoing at publication.",
+      "The ABC News article body appears truncated mid-sentence ('In Maine, the U.S.'), so some East Coast details may be cut off."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Both dossier items are the same AP wire story carried by two outlets with only minor update-driven discrepancies and no materially divergent framing or primary-source conflict, making this a straightforward REPORT rather than a META coverage-analysis piece.",
+    "confidence": 0.6
+  },
+  "articles": [
+    {
+      "outlet": "ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFBZc0NfLTF6TVFuZlJ3UkNPQ2xOb2s4eTFuNGw0TnMtLU5nSHI4UkFabHhuVHNIVzR6Um9DUS1RbVdDRXZXalFLOE1IUTdTUi1uWlZpUjJNSzY1X3MwaVRGMWx3SmhwLWhObWp5bGZqVVBVWTQtTkFkV1B4T2xRcVlFQlR6TGxiNmpWVm1fVlFXZ0ZKMEhyaFAwONIBoAFBVV95cUxOcFQwaHpsRXNMQ3lOY0Z6ZHlJQVN2NUo3bHNhdllIX3RmYW9oaXRjYkl3alhkTmhUNWNIM2N0OGtQQk1mc0RaYXdzRHdJVUFoeTlTdmswUTRmOUQwVGlsSDUxZXhwbUc1TW5pcE5uLVlRS0NWbG94TkYwcUNaS3UyTWJXY3RZTDJYdzVKelZtUFd4Mk5EMEpIOEp0QU9wdDBo?oc=5",
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "outlet": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGRTUWlzM3l5Uk9aYmxqMTdmdlZLLUs0aENtaFE1ZXV5ZzdWdjB0cU9sWnRkYVpXWTUzbF95eFFiZnpudHdYaHhFVUtmamsyeGNELWxGWWN0Q0pBTjBkdmdOSWVqRzZjdlNjcWRCWkdDT1E3TE55R3pSQjl1dng5RW9nYk9wUnN0MXhPdU9CSEFCNVk0N1VNQXBQWnY?oc=5",
+      "title": ""
+    }
+  ]
+}
