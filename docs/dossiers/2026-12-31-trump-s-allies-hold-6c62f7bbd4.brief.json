@@ -1,0 +1,90 @@
+{
+  "story_id": "2026-12-31-trump-s-allies-hold-6c62f7bbd4",
+  "headline_seed": "Trump\u2019s allies hold New Year\u2019s Eve session to rush president\u2019s projects - The Washington Post",
+  "brief": {
+    "story_id": "2026-12-31-trump-s-allies-hold-6c62f7bbd4",
+    "consensus_facts": [
+      "The National Capital Planning Commission (NCPC) held an unusual special meeting on New Year's Eve, Thursday, Dec. 31, 2026, starting at 10 a.m. ET, to consider several of President Trump's proposed D.C. construction projects.",
+      "The meeting was conducted via Zoom and was expected to potentially stretch on for days.",
+      "Among the projects under consideration were the renovation of the East Potomac Park public golf course into a championship-style course and a proposal to paint the Eisenhower Executive Office Building white.",
+      "Several hundred members of the public signed up to speak at the meeting.",
+      "The meeting's timing comes just before Democrats take control of Congress and gain seats on the commission, shifting its political balance.",
+      "The projects and/or the meeting face ongoing legal challenges by the District of Columbia government and others."
+    ],
+    "disagreements": [
+      {
+        "topic": "Full list of projects on the agenda",
+        "positions": {
+          "NPR": "Lists four big-ticket items: the East Potomac Park golf course, a promenade connecting the Lincoln Memorial and Potomac River, painting the Eisenhower Executive Office Building white, and overhauling West Potomac Park for a sculpture garden.",
+          "NBC News": "Describes 'a quartet of proposals' but names specifically only the East Potomac Park golf course and painting the Eisenhower Executive Office Building white."
+        }
+      },
+      {
+        "topic": "Scheduled end time / deadline of the meeting",
+        "positions": {
+          "NPR": "Officially scheduled 10 a.m. to 11 p.m. ET, but could conclude 'no later than the morning of Sunday, January 3' \u2014 the day Democrats take control of Congress.",
+          "NBC News": "States the meeting started at 10 a.m. ET and 'could ultimately stretch on for days' without specifying a hard end date."
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Reuters": "Headline-only in the dossier; no body text retrievable. Frames the event as a 'showdown' over Trump's 'Washington makeover' \u2014 conflict-oriented wire framing.",
+      "The Washington Post": "Headline-only in the dossier; no body text retrievable. Frames via 'Trump's allies' who 'rush president's projects' \u2014 emphasizes partisan motive and haste.",
+      "BBC News": "Body returned a 503 error; no content retrievable. Headline frames a 'dramatic New Year's Eve vote' to 'reshape Washington.'",
+      "NPR": "Most detailed account in the dossier. NPR reports the commission 'has bucked tradition to help Trump,' emphasizes the unprecedented nature of the special meeting, quotes D.C. Attorney General Brian Schwalb calling it an effort to 'run roughshod over the law,' and highlights Judge Ana Reyes's ruling allowing the meeting while expressing skepticism about its timing. Leads on public outrage, legal challenges, and the strategic timing before the commission's membership changes.",
+      "NBC News": "Reports the commission is 'expected to approve' the projects 'amid ongoing legal challenges.' Notes the effort is 'celebrated by his allies and decried by Democrats,' includes a live-coverage note that early speakers all opposed the golf course plan, and references a video on Trump's plan to finance projects with TikTok settlement funds. More event-focused and procedural than NPR.",
+      "CNN": "Headline-only in the dossier; body returned a 503 error. Headline frames a 'last-ditch' meeting 'expected to OK Trump projects before Democrats take control of Congress.'",
+      "CBS News": "Headline-only in the dossier; no body text retrievable. Headline emphasizes the 'Lincoln Memorial makeover' and 'D.C. golf course' facing a 'New Year's Eve hearing.'"
+    },
+    "primary_source_alignment": [
+      "No primary sources (court filings, the NCPC agenda, or Judge Reyes's ruling) were provided in the dossier. NPR references a Monday court filing in which commission and administration lawyers acknowledged the timing is strategic but maintained in a footnote that 'there is nothing nefarious about NCPC's scheduling decision,' and Judge Ana Reyes's late-Wednesday ruling allowing the meeting to proceed \u2014 but these documents were not available for direct verification."
+    ],
+    "missing_context": [
+      "No primary sources were included in the dossier \u2014 the NCPC agenda, the lawsuit filed by AG Brian Schwalb and Council Chair Phil Mendelson, and Judge Reyes's ruling are all referenced only secondhand via NPR.",
+      "Only two of the seven dossier articles (NPR and NBC News) had retrievable full body text; Reuters, The Washington Post, BBC, CNN, and CBS were headline-only or returned errors (503/empty), limiting cross-outlet corroboration.",
+      "No outlet in the retrievable text quantifies the estimated total cost of the projects or who ultimately funds them, though NBC references a TikTok-settlement financing angle without detail.",
+      "The exact current and future partisan vote composition of the 12-member commission is detailed only by NPR (future votes likely 6-6 ties); NBC does not independently corroborate the mechanics.",
+      "No outlet reports Trump administration or Republican commissioner on-record defense of the substance of the projects beyond the procedural 'nothing nefarious' footnote cited by NPR."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Seven outlets across the slant matrix covered the same NCPC New Year's Eve meeting with materially different emphasis \u2014 from 'showdown' and 'last-ditch' framings to NPR's detailed legal/procedural account \u2014 but only two had retrievable body text, making the coverage pattern itself the story rather than any single confirmable set of facts.",
+    "confidence": 0.55
+  },
+  "articles": [
+    {
+      "outlet": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+      "title": "Trump's Washington makeover embroiled in New Year's Eve showdown - Reuters"
+    },
+    {
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5",
+      "title": "Trump\u2019s allies hold New Year\u2019s Eve session to rush president\u2019s projects - The Washington Post"
+    },
+    {
+      "outlet": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2QkF1Mm5NYmJVUHUxQU43T19STFdyTV9sUGtrTDNqYXdlSTB5S1hjUW5VZHVoQXFBXzhFME9EbFZwdVRXOUhrYS12UGstS0g3cWlFRXFBNURRY1U?oc=5",
+      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote - BBC"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1JEd1g0THFTNVhMbmRhYy1WZHNKUHlQMDZHaUhxR0ZObGpaT29rSGt3YXd1QVhlWWhYQlFpYkUyeXM0c2hiclFhM3FQSDNYOXBtTFY2b2lVdzV6RWlrc0N2TDJidTljY0lTSDRMOUtaR1Jqb3AtNi12cHFPVlp2LWN5MW5ONUxfV2JVeGNWRFM2SXhscXZ1RzVR?oc=5",
+      "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days - NPR"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUxBazN0a3NWemYzVXlhZDZxNUdUTmJJQWZ3WHF6dDdjZnZUOU5MTnJpb3NsQW5pcVRoOUFiSS0xLXI0UHdWcWZYeURkcmtRRDZJZ2Naa3UtOFU1V0tlbTM5bjAwRFFaQnpYLTRuMmpoMS1ZeGRqR05hSGctbHItNnM4RDNvRlJKcHRRcFhhV2VnZlk5bFZBa3BhckVhRG11akw1dlJhZzllVG1RdzJnWmdrOXl6TmVVSWZIMkphWEQyaHBxRmxKSl9ubw?oc=5",
+      "title": "Four of Trump\u2019s D.C. construction projects up for vote at unusual New Year\u2019s Eve planning meeting - NBC News"
+    },
+    {
+      "outlet": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkRTcWlkQVNIQ20xazVTN2x2enZ3TmFrMm9IeTJiYms2OEdYdWFoQWNWVlhuUUFhMVdnc2lQTW1GNVR2aDNTenMzSU5iUk0xU20xQThPMHR3N1JicFNZT1pSOXI5elFEamZZNUdmSVFJSHZLTEtLM29UQVpzeTdORm1RODF5TWFpN0I3YWF3QjlmV2toWUVZZw?oc=5",
+      "title": "Last-ditch New Year\u2019s Eve meeting expected to OK Trump projects before Democrats take control of Congress - CNN"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5",
+      "title": "Trump's Lincoln Memorial makeover, D.C. golf course face New Year's Eve hearing - CBS News"
+    }
+  ]
+}
