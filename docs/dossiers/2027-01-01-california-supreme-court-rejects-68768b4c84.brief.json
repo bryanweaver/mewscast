@@ -1,0 +1,99 @@
+{
+  "story_id": "2027-01-01-california-supreme-court-rejects-68768b4c84",
+  "headline_seed": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences - NBC News",
+  "brief": {
+    "story_id": "2027-01-01-california-supreme-court-rejects-68768b4c84",
+    "consensus_facts": [
+      "The California Supreme Court rejected Governor Gavin Newsom's request to commute California's death sentences (corroborated by Al Jazeera and Bloomberg Law body text).",
+      "The decision rested on a 3-2 vote from a December 14 proceeding, one vote short of the four-vote majority the California Constitution requires to recommend clemency for twice-convicted felons (corroborated by Al Jazeera and Bloomberg Law).",
+      "Chief Justice Patricia Guerrero issued/communicated the outcome (corroborated by Al Jazeera and Bloomberg Law).",
+      "Newsom's request sought to commute the sentences of all 548 people on California's death row, replacing them with life imprisonment without the possibility of parole (corroborated by Al Jazeera and Bloomberg Law).",
+      "The court's approval was constitutionally required for roughly 381-382 of those inmates because they had more than one felony conviction (Al Jazeera cites 382; Bloomberg Law cites at least 381).",
+      "Newsom stated he will proceed with commuting the remaining death sentences that do not require court approval (Al Jazeera says 166 remaining; Bloomberg Law says 167) (corroborated by both outlets).",
+      "Newsom is a Democrat leaving office in January after eight years as governor (corroborated by Al Jazeera and Bloomberg Law)."
+    ],
+    "disagreements": [
+      {
+        "topic": "Number of remaining sentences Newsom will commute on his own authority",
+        "positions": {
+          "Al Jazeera English": "166 prisoners",
+          "Bloomberg (Bloomberg Law)": "167 death sentences"
+        }
+      },
+      {
+        "topic": "Number of death sentences requiring the court's sign-off",
+        "positions": {
+          "Al Jazeera English": "382 of the 548 on death row (per Newsom's office via AP)",
+          "Bloomberg (Bloomberg Law)": "at least 381 of the death sentences"
+        }
+      },
+      {
+        "topic": "Date Newsom leaves office",
+        "positions": {
+          "Al Jazeera English": "States Newsom is leaving in January; names successor Xavier Becerra who will extend the moratorium",
+          "Bloomberg (Bloomberg Law)": "Specifies Jan. 4, 2027; does not name a successor"
+        }
+      }
+    ],
+    "framing_analysis": {
+      "Bloomberg (wire)": "Two dossier entries \u2014 one headline-only ('California Supreme Court Denies Newsom's Final Clemency Bid') and one with full body text ('Denies Newsom's Final Clemency Request'). The full-text version leads on procedural finality: the 3-2 vote being 'memorialized,' Guerrero's docket order, and the unusual extra round of briefing. Uniquely reports the recusals of Justice Kelli M. Evans (2019 moratorium work) and newly confirmed Justice Darrell Steinberg (stepped aside after opponents objected), the short-handed five-justice bench, Newsom's objection to that bench and his request to seat seven justices, his proposed alternative preliminary-approval path, and the case citation (No. S299513). Also carries Newsom's pointed statements criticizing the court ('a court minority'). Neutral, legalistic wire phrasing; heaviest on court mechanics.",
+      "The New York Times (lean-left)": "Headline-only in this dossier ('Rejects Newsom's Request to Clear Death Row'). Framing 'clear death row' emphasizes the sweeping scale of the rejected request. No body text available to assess lead or emphasis.",
+      "Al Jazeera English (international)": "Full body text. Leads on the human/scale angle \u2014 'the largest death row in the Western Hemisphere' and the 548 figure. Foregrounds Newsom's moral argument, quoting his open letter ('justice and human decency') and the failure of reform to prevent wrongful convictions. Adds international/comparative context (Oregon and Colorado granting clemency to all death-row prisoners) and historical context (no execution since 2006, 2019 moratorium, San Quentin chamber closure). Includes the opposing view via LA County DA Nathan Hochman ('trying to do something that is reserved to the people'). Sympathetic-to-Newsom framing overall, but presents both sides.",
+      "Politico (specialized)": "Headline-only ('rejects Newsom commutation push'). Neutral procedural framing ('commutation push'). No body text available to assess.",
+      "NBC News (lean-left)": "Headline-only and the headline seed for this story ('rejects Newsom's request to commute all death sentences'). Emphasizes the 'all death sentences' scope. No body text available to assess.",
+      "Los Angeles Times (lean-left)": "Headline-only ('rejects Newsom's request to commute hundreds of death sentences'). Uses 'hundreds' rather than 'all,' subtly tracking the reality that court approval applied only to the twice-convicted subset. No body text available to assess."
+    },
+    "primary_source_alignment": [
+      "No primary source (docket order, statements, or vote record) was located for this story. Bloomberg Law quotes directly from Chief Justice Guerrero's docket order and from Newsom's written statements, but the underlying documents themselves were not in the dossier, so report-to-source alignment cannot be independently verified."
+    ],
+    "missing_context": [
+      "Only two of the seven dossier articles (Al Jazeera English and Bloomberg Law) contained retrievable body text; the other five (both Bloomberg headline entries aside, plus NYT, Politico, NBC News, LA Times) were headline-only. Consensus here is therefore built from two full-text outlets, not seven.",
+      "Al Jazeera attributes its 382 figure to Newsom's office via the Associated Press, and both full-text outlets describe the same December 14 vote and Guerrero docket order \u2014 meaning the core account may trace to a limited set of originating sources rather than fully independent reporting.",
+      "No outlet in the available body text explains the legal basis or precedent for why Newsom can unilaterally commute the ~166-167 single-felony sentences without court approval beyond citing the constitutional two-felony rule.",
+      "The pending legal challenge by an opponent referenced in Bloomberg Law's account of Newsom's alternative proposal is not explained \u2014 who the opponent is, or the status of that challenge.",
+      "No outlet provides detail on the identities or reasoning of the three justices who voted in favor versus the two against, beyond Guerrero's role and the recusals of Evans and Steinberg.",
+      "No outlet breaks down the victims'-rights or prosecutorial perspective in depth beyond the single Hochman quote in Al Jazeera.",
+      "No instruction-injection attempts were detected in any article body."
+    ],
+    "suggested_post_type": "REPORT",
+    "suggested_post_type_reason": "Multiple outlets covered the same event with materially different framings (Al Jazeera's moral/scale angle versus Bloomberg Law's court-mechanics angle, plus notable headline word choices across NYT, NBC, and LA Times), but only two outlets supplied body text \u2014 making the coverage differential itself the story worth documenting rather than a straight REPORT.",
+    "confidence": 0.6
+  },
+  "articles": [
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbm1OZEUyN2VmQ0ZsRG1rU2FtQ2VId0EweVBQbEROZGtSbHZOVTJLVHFhUk9mdlRkR1RSV0F4bmJxcGtMSGJfX2VhRk5WOERQZzdoRW5aN1VKREI3ZEhRcTdVRlA0Yl8zTzFheFJjTEhFMTFMMUdVREtFei1QOEthOWhUdFNKMlhaeU95czlMRHpfS0tTQlVPSFYzck43Z2RZdVZYZFlR?oc=5",
+      "title": "California Supreme Court Denies Newsom\u2019s Final Clemency Bid (1) - Bloomberg Law News"
+    },
+    {
+      "outlet": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2lyS0V4YzF6WU5WOXMtd05KYjZvS0JscjU3WXpsZ1I4M1FSMnlwOG14eDkxNGFkbm5GaFlJa0VOMkFYSWljYTNDWlQyWGtPQWpIYUFtMDY4d3BTXzhEMVBVNmJHMmt5bTRSdWZCTDBsVmRuWENIZE96UUxqY19yb2VuNjhtcVRxV0lrNEdSaE0?oc=5",
+      "title": "California Supreme Court Rejects Newsom\u2019s Request to Clear Death Row - The New York Times"
+    },
+    {
+      "outlet": "Al Jazeera English",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajFpSnQ0TTVJOEc2aHVDM0F0TGVVWmFxLWNBbU5FdjBDQUN3bXQ1djliZ1RoNU5ZTEJVLTRQSTJ3SlNJZWFzVFB2SWthS0luY0Frb0E5VXI5ei01QkNWSUlweUxKT1NQR2NEajZNZGljbWVVVG93OFd0WXVmV2RFYTZ2YThBVmlLVjVGVkoxUE42bTRjTHZ1bFdoRjBZT3FyWXZka25mcnBoWDdQc0w4bTI0R0fSAboBQVVfeXFMUGZBNWxabW54MGxpem5yY0Iwb1pWQ0daMzhqOUI4MkItMWtOZTJsU2JESzFaM3JsRmtQei1RNjdKd1FnY2RkUU1xbjBDd3pka09oRVJPc2xyZGN2R01vVEd5N2dDRHFaMkowN3pJRTlhN1hzLV8zWG5TOXh5UDNmVGdzUWtwbnVVTllxU3FmWkpkT3oyZUZteHd3dFhycHc4ZUllb05pRzd2cUpjbW0tVkZ3cHQzRzA4V2dB?oc=5",
+      "title": "California Supreme Court blocks Newsom\u2019s bid to commute all death sentences - Al Jazeera"
+    },
+    {
+      "outlet": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWko3a2ItM0VVQUloRm9EcW9aSDVHb3ZDWkhKMDRhR091UVppUEEteDhaNWhjMG9Fcmk2djBoZHpyby12Q2ZqanZjYXhnZjAzOUVaWmMtZlptLUxfa0hpaXhqdWNSOHFjTFJtWmNxR25XZGl0U1VrMTFkZkNvWnBBTVRnZllRN2poTTlDa0NXS19FcEQyRlMzN1hPMExTQnl4T0oxTzlJQ2R1dw?oc=5",
+      "title": "California Supreme Court rejects Newsom commutation push - Politico"
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXhPYmRkRzRsTFloVHV3NDd0NVFURWxoNHdiQURNbElpdkdvUlJtbHhzSjlKZ3l5eVFXRGpXaEtaTnFOeXd6V0VhYlJ6Q2xfRG1ZQW1QZDdJcHEtdU5GeFV4bG84ODM5T0ZMYTBEYUpWajV1cWxiSzJybmpmZzFYOVdabjBpcmkydkp2WEpNLXVtQ0pWR2pJWS1RQ1V6ZU1LZmxMaktGZjc2WEZTM0d3TFhxeFk?oc=5",
+      "title": "California Supreme Court Denies Newsom\u2019s Final Clemency Request - Bloomberg Law News"
+    },
+    {
+      "outlet": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGhxeDZzRjdzeVdBeGdmdjVOYUtxMDNiZloydG9GN055M2JnMzNNLXZDdW55NzgzZG8tSzN5cDJ0SXlSdHJ6ZDN5NG8wbjZLT3pnaUwxSnF0OVFLUXFWaENhazIwUHRWZUphWVljVVFrNTBfd2lDOE92VTdEWlRhUkNhS2tybHQwSEYzaG1aSnNoTGpuMkh5eThUVUF1NnJYbndIdm5PMlU2bjdwMWdfeFJPWU4?oc=5",
+      "title": "California Supreme Court rejects Newsom\u2019s request to commute all death sentences - NBC News"
+    },
+    {
+      "outlet": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+      "title": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences - Los Angeles Times"
+    }
+  ]
+}
