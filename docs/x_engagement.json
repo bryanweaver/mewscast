@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-31T03:12:39.622253+00:00",
+  "last_updated": "2027-01-01T03:21:28.636714+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2138769253889093633",
+      "post_type": "BULLETIN",
+      "posted_at": "2026-12-31T22:48:21.608534+00:00",
+      "created_at": "2026-12-31T22:48:21+00:00",
+      "topic": "Trump increases tariffs on Canadian autos and auto parts - Politico",
+      "dossier_id": "2026-12-31-trump-increases-tariffs-on-90e73befc1",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 13
+    },
+    {
+      "x_tweet_id": "2138737851269320972",
+      "post_type": "REPORT",
+      "posted_at": "2026-12-31T20:43:34.674021+00:00",
+      "created_at": "2026-12-31T20:43:34+00:00",
+      "topic": "Trump’s allies hold New Year’s Eve session to rush president’s projects - The Washington Post",
+      "dossier_id": "2026-12-31-trump-s-allies-hold-6c62f7bbd4",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 19
+    },
     {
       "x_tweet_id": "2138132048816591229",
       "post_type": "BULLETIN",
@@ -14,7 +40,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 29
+      "impressions": 35
     },
     {
       "x_tweet_id": "2138044939644633561",
@@ -27,7 +53,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 11
+      "impressions": 12
     },
     {
       "x_tweet_id": "2138016825145250187",
@@ -40,7 +66,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 12
+      "impressions": 13
     },
     {
       "x_tweet_id": "2137402978571079822",
@@ -275,71 +301,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 10
-    },
-    {
-      "x_tweet_id": "2133675418460823635",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-17T21:27:16.629660+00:00",
-      "created_at": "2026-12-17T21:27:16+00:00",
-      "topic": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates - CNBC",
-      "dossier_id": "2026-12-17-lutnick-defends-commerce-s-964c133e97",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 15
-    },
-    {
-      "x_tweet_id": "2133632790688092573",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-17T18:37:53.410821+00:00",
-      "created_at": "2026-12-17T18:37:52+00:00",
-      "topic": "What to Know About Trump’s Epstein Files Veto and a Possible Override - The New York Times",
-      "dossier_id": "2026-12-17-what-to-know-about-de1ad90353",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 98
-    },
-    {
-      "x_tweet_id": "2133416532189278320",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-17T04:18:33.404287+00:00",
-      "created_at": "2026-12-17T04:18:32+00:00",
-      "topic": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals - CNN",
-      "dossier_id": "2026-12-16-learjet-that-plummeted-into-5ce474141b",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 68
     }
   ],
   "averages": {
     "BULLETIN": {
-      "count": 7,
+      "count": 8,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 16.29
+      "impressions": 16.62
     },
     "REPORT": {
-      "count": 17,
-      "likes": 0.06,
+      "count": 15,
+      "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 25.94
+      "impressions": 18.73
     },
     "ALL": {
-      "count": 24,
-      "likes": 0.04,
+      "count": 23,
+      "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 23.12
+      "impressions": 18.0
     }
   }
 }
