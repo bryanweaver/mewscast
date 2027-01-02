@@ -1,8 +1,21 @@
 {
-  "last_updated": "2027-01-01T03:21:28.636714+00:00",
+  "last_updated": "2027-01-02T02:58:45.590891+00:00",
   "window_days": 14,
   "request_count": 1,
   "posts": [
+    {
+      "x_tweet_id": "2138862817461621066",
+      "post_type": "REPORT",
+      "posted_at": "2027-01-01T05:00:08.925669+00:00",
+      "created_at": "2027-01-01T05:00:08+00:00",
+      "topic": "California Supreme Court rejects Newsom’s request to commute all death sentences - NBC News",
+      "dossier_id": "2027-01-01-california-supreme-court-rejects-68768b4c84",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impressions": 6
+    },
     {
       "x_tweet_id": "2138769253889093633",
       "post_type": "BULLETIN",
@@ -14,7 +27,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 13
+      "impressions": 19
     },
     {
       "x_tweet_id": "2138737851269320972",
@@ -92,7 +105,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 38
+      "impressions": 39
     },
     {
       "x_tweet_id": "2137256531707969817",
@@ -105,7 +118,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 30
+      "impressions": 31
     },
     {
       "x_tweet_id": "2137034717048226135",
@@ -131,7 +144,7 @@
       "reposts": 0,
       "replies": 1,
       "quotes": 0,
-      "impressions": 22
+      "impressions": 23
     },
     {
       "x_tweet_id": "2136544634457428457",
@@ -262,71 +275,32 @@
       "replies": 1,
       "quotes": 0,
       "impressions": 15
-    },
-    {
-      "x_tweet_id": "2134035502818824442",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-18T21:18:07.463839+00:00",
-      "created_at": "2026-12-18T21:18:06+00:00",
-      "topic": "Indiana appeals court overturns 130-year sentence of man in teen murder case - The Guardian",
-      "dossier_id": "2026-12-18-indiana-appeals-court-overturns-99d0b3d235",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 3
-    },
-    {
-      "x_tweet_id": "2133991018999803942",
-      "post_type": "REPORT",
-      "posted_at": "2026-12-18T18:21:21.673205+00:00",
-      "created_at": "2026-12-18T18:21:21+00:00",
-      "topic": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
-      "dossier_id": "2026-12-18-congress-passes-long-awaited-3f84e0ee4e",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 2
-    },
-    {
-      "x_tweet_id": "2133768697319956765",
-      "post_type": "BULLETIN",
-      "posted_at": "2026-12-18T03:37:55.976951+00:00",
-      "created_at": "2026-12-18T03:37:55+00:00",
-      "topic": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
-      "dossier_id": "2026-12-18-defiant-lutnick-deflects-blame-9bfe6a0542",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impressions": 10
     }
   ],
   "averages": {
-    "BULLETIN": {
-      "count": 8,
-      "likes": 0.0,
-      "reposts": 0.0,
-      "replies": 1.0,
-      "quotes": 0.0,
-      "impressions": 16.62
-    },
     "REPORT": {
-      "count": 15,
+      "count": 14,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 18.73
+      "impressions": 20.29
+    },
+    "BULLETIN": {
+      "count": 7,
+      "likes": 0.0,
+      "reposts": 0.0,
+      "replies": 1.0,
+      "quotes": 0.0,
+      "impressions": 18.57
     },
     "ALL": {
-      "count": 23,
+      "count": 21,
       "likes": 0.0,
       "reposts": 0.0,
       "replies": 1.0,
       "quotes": 0.0,
-      "impressions": 18.0
+      "impressions": 19.71
     }
   }
 }
